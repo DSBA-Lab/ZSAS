@@ -62,15 +62,6 @@ window.ZSAS_DATA = {
     ["TN3K",          "medical",    81.0, 44.5, 42.4, 43.2, 28.6, 47.9, 46.0, 1.0]
   ],
 
-  // Ablation on VisA with the weights trained on MVTec AD: CSTP, residual adapters, alternating learning, then R..mAD.
-  ablation: [
-    [false, false, false, 68.8,  5.2,  2.5, 47.6,  2.8, 25.4],
-    [true,  false, false, 69.8,  8.6,  5.1, 52.1,  4.8, 28.1],
-    [false, true,  false, 88.6, 25.2, 19.0, 71.5, 16.2, 44.1],
-    [true,  true,  false, 92.8, 29.5, 22.5, 76.6, 19.0, 48.1],
-    [true,  true,  true,  94.6, 32.3, 25.9, 87.6, 20.8, 52.2]
-  ],
-
   // Cost of writing the CSTPs of one class: model, input and output tokens, total in US dollars.
   cost: [
     ["GPT-5",                  "880 / 632",   "0.0074"],

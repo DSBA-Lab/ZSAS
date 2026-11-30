@@ -8,7 +8,7 @@ Junyeong Son<sup>1*</sup>, Woojun Lee<sup>2*</sup>, Siyul Sung<sup>1</sup>, Pils
 
 IEEE Transactions on Automation Science and Engineering, 2026
 
-[Paper](https://doi.org/10.1109/TASE.2026.3752260) · [Project page](https://dsba-lab.github.io/ZSAS/)
+[Paper](https://doi.org/10.1109/TASE.2026.3752260) · [Project page](https://dsba-lab.github.io/ZSAS/) · [Weights](https://huggingface.co/datasets/dsba-lab/ZSAS)
 
 ZSAS segments anomalies in classes it has never seen. A multimodal large language model (MLLM) writes text prompts for
 each class, and a frozen CLIP compares them with the patch features of the image. Only small adapters in the first
@@ -32,11 +32,12 @@ and training was run on one 32 GB GPU. Run the commands below from the repositor
 ```bash
 git clone https://github.com/dsba-lab/ZSAS.git && cd ZSAS
 pip install -r requirements.txt
-hf download dsba-lab/ZSAS --local-dir ./weights
+hf download dsba-lab/ZSAS --repo-type dataset --local-dir ./weights
 ```
 
 The backbone is CLIP ViT-L/14@336px with the OpenAI weights, which the bundled `open_clip/` downloads on first use.
-The released weights contain only the adapters, about 45 MB per checkpoint and about 2 GB in total. They are stored as
+The released weights are in the dataset repository [dsba-lab/ZSAS](https://huggingface.co/datasets/dsba-lab/ZSAS) on
+Hugging Face. They contain only the adapters, about 45 MB per checkpoint and about 2 GB in total. They are stored as
 `weights/<MLLM>/<aux>_seed<seed>.pth`, where `<aux>` is the auxiliary training dataset (`mvtec` or `visa`), and as
 `weights/paper/<dataset>.pth` for the runs reported in the paper. To download a part of them, add
 `--include "gpt-5/*"` or `--include "paper/*"`.
@@ -89,7 +90,7 @@ anomaly maps are saved under `results/images/` with the same sub-path.
 2. Download the weights of the reported runs.
 
    ```bash
-   hf download dsba-lab/ZSAS --local-dir ./weights --include "paper/*"
+   hf download dsba-lab/ZSAS --repo-type dataset --local-dir ./weights --include "paper/*"
    ```
 
 3. Run the evaluation.

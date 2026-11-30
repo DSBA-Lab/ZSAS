@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/charts.css">
 </head>
 <body>
 
@@ -69,6 +70,10 @@
         <a class="btn" data-link="code" href="#">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5"/></svg>
           <span>Code <small></small></span>
+        </a>
+        <a class="btn" data-link="weights" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14"/></svg>
+          <span>Weights <small></small></span>
         </a>
         <a class="btn" href="#cite">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6"/></svg>
@@ -140,19 +145,59 @@
 <section class="block" id="method">
   <div class="wrap">
     <h2>Prompts written for each class, adapters trained in turns</h2>
-    <ol class="trio">
-      <li><div><b>Class-specific text prompts</b><span>An MLLM, GPT-5 by default, reads the class name and one reference image and writes 20 normal and 20 abnormal sentences for the class. They are written once per class and reused for every image.</span></div></li>
-      <li><div><b>Residual adapters</b><span>CLIP ViT-L/14 at 336 px stays frozen. Each adapter is a bias-free linear layer with LeakyReLU, added with weight 0.1 in image layers 1 to 6 and text layers 1 to 3. Together they have 11.8M trainable parameters.</span></div></li>
-      <li><div><b>Alternating learning</b><span>Even epochs train the text adapter and odd epochs train the image adapter, for 16 epochs on an auxiliary dataset whose classes never overlap the test classes. At inference the two anomaly maps are averaged.</span></div></li>
-    </ol>
+    <div class="measure">
+      <p>ZSAS has three parts. An MLLM writes text prompts for each class, small residual adapters adapt a frozen CLIP to these prompts, and the image and text adapters are trained in alternate epochs.<span id="flow-hint" hidden> Play the figure, or select a step or a module.</span></p>
+    </div>
 
-    <figure>
-      <button class="plate" type="button" aria-label="Enlarge the overview figure">
-        <img src="assets/img/fig/overview.webp" width="2399" height="1781" loading="lazy" alt="Pipeline diagram. In training, the MLLM writes CSTPs for the classes of an auxiliary dataset and the image and text adapters of CLIP are updated alternately. In inference, CSTPs of the test class guide both encoders and the two anomaly maps are averaged.">
-      </button>
-      <figcaption class="wide"><b>Training and inference.</b> The MLLM writes CSTPs, the image and text adapters are updated alternately on an auxiliary dataset, and at inference the two anomaly maps are averaged. Select the figure to enlarge it.</figcaption>
+    <figure class="flow" id="flow" hidden>
+      <div class="flow-plate">
+        <div class="flow-ctl">
+          <fieldset>
+            <legend class="visually-hidden">Stage</legend>
+            <div class="seg">
+              <label><input type="radio" name="flow-mode" value="train" checked>Training</label>
+              <label><input type="radio" name="flow-mode" value="infer">Inference</label>
+            </div>
+          </fieldset>
+          <fieldset id="flow-phase">
+            <legend class="visually-hidden">Phase of alternating learning</legend>
+            <div class="seg">
+              <label><input type="radio" name="flow-phase" value="A" checked>Phase A<span> · image adapters</span></label>
+              <label><input type="radio" name="flow-phase" value="B">Phase B<span> · text adapters</span></label>
+            </div>
+          </fieldset>
+          <div class="flow-epochs" id="flow-epochs" role="group" aria-label="Epoch, counted from zero"></div>
+          <p class="flow-ex" id="flow-ex" aria-live="polite"></p>
+        </div>
+        <div class="flow-scroll" id="flow-scroll">
+          <svg class="flow-svg" id="flow-svg" viewBox="0 0 1120 456" role="group" aria-label="Overview of the method"></svg>
+        </div>
+        <ul class="flow-legend" aria-label="Legend">
+          <li><svg viewBox="-8 -8 16 16" class="sq" aria-hidden="true"><g class="flake"><path d="M-6 0h12M-3-5.2l6 10.4M3-5.2l-6 10.4"/></g></svg>frozen</li>
+          <li class="at-train"><svg viewBox="-8 -8 16 16" class="sq" aria-hidden="true"><path class="flame" d="M0.4-7.5C1 -4.6 4.8-2.6 4.8 1.9A4.8 4.8 0 0 1-4.8 1.9C-4.8-0.3-3.6-1.6-2.9-3.2C-2.2-1.9-1.5-1.4-0.9-1.4C-1.2-3.8-0.6-5.9 0.4-7.5Z"/></svg>adapters in training</li>
+          <li><svg viewBox="0 0 30 10" aria-hidden="true"><path class="l" d="M1 5h21"/><path class="h" d="M29 5l-8.5-3.4v6.8z"/></svg>per image</li>
+          <li class="at-train"><svg viewBox="0 0 30 10" aria-hidden="true"><path class="l grad" d="M1 5h21"/><path class="h grad" d="M29 5l-8.5-3.4v6.8z"/></svg>update</li>
+          <li><span class="key normal" aria-hidden="true"></span>normal</li>
+          <li><span class="key abnormal" aria-hidden="true"></span>abnormal</li>
+          <li><b>C</b>cosine similarity</li>
+          <li class="at-infer"><b>A</b>average</li>
+        </ul>
+        <div class="flow-bar">
+          <button class="flow-play" id="flow-play" type="button" aria-label="Play"><svg class="play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.2 2.3v11.4L13.6 8z"/></svg><svg class="pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.6 2.5h3v11h-3zM9.4 2.5h3v11h-3z"/></svg></button>
+          <div class="flow-track"><span class="flow-rail"><i id="flow-fill"></i></span><ol class="flow-steps" id="flow-steps" aria-label="Steps of the method"></ol></div>
+        </div>
+        <div class="flow-detail" id="flow-detail"></div>
+      </div>
+      <figcaption class="wide"><b>Overview of ZSAS.</b> The image branch compares adapted patch features with frozen text features, and the text branch compares frozen patch features with adapted text features. Training updates one adapter per epoch, and inference averages the two maps. The images, maps and masks are taken from the figures of the paper. <button class="linklike" type="button" data-zoom="assets/img/fig/overview.webp" data-w="2399" data-h="1781" data-alt="Pipeline diagram of the paper. In training, the MLLM writes CSTPs for the classes of an auxiliary dataset and the image and text adapters of CLIP are updated alternately. In inference, CSTPs of the test class guide both encoders and the two anomaly maps are averaged.">Show the figure of the paper</button></figcaption>
     </figure>
+    <noscript>
+      <figure>
+        <div class="plate"><img src="assets/img/fig/overview.webp" width="2399" height="1781" alt="Pipeline diagram. In training, the MLLM writes CSTPs for the classes of an auxiliary dataset and the image and text adapters of CLIP are updated alternately. In inference, CSTPs of the test class guide both encoders and the two anomaly maps are averaged."></div>
+        <figcaption class="wide"><b>Training and inference.</b> The MLLM writes CSTPs, the image and text adapters are updated alternately on an auxiliary dataset, and at inference the two anomaly maps are averaged.</figcaption>
+      </figure>
+    </noscript>
 
+    <h3>Why the prompts are written for each class</h3>
     <div class="duo">
       <figure>
         <button class="plate" type="button" aria-label="Enlarge the figure on class-agnostic and class-specific prompts">
@@ -165,20 +210,6 @@
           <img src="assets/img/fig/alignment.webp" width="2400" height="939" loading="lazy" alt="Comparison of how class-agnostic and class-specific text prompts align with patch-level image features.">
         </button>
         <figcaption><b>Alignment with patch features.</b> Class-agnostic and class-specific prompts compared by their alignment with patch-level features.</figcaption>
-      </figure>
-    </div>
-    <div class="duo">
-      <figure>
-        <button class="plate" type="button" aria-label="Enlarge the figure on CSTP generation">
-          <img src="assets/img/fig/cstp.webp" width="2400" height="717" loading="lazy" alt="CSTP generation. An input prompt and one reference image go to the MLLM, which writes normal and abnormal descriptions of the class.">
-        </button>
-        <figcaption><b>CSTP generation.</b> An input prompt and one reference image go to the MLLM, which writes normal and abnormal descriptions.</figcaption>
-      </figure>
-      <figure>
-        <button class="plate" type="button" aria-label="Enlarge the figure on adapters and alternating learning">
-          <img src="assets/img/fig/adapter.webp" width="2400" height="1147" loading="lazy" alt="Residual adapters in the early layers of the CLIP image and text encoders, and the two phases of alternating learning.">
-        </button>
-        <figcaption><b>Adapters and alternating learning.</b> Residual adapters in the early CLIP layers, and the two phases of alternating learning.</figcaption>
       </figure>
     </div>
   </div>
@@ -204,7 +235,12 @@
       <table id="cmp-table"><caption class="visually-hidden">Comparison with existing zero-shot anomaly segmentation methods</caption></table>
     </div>
     <p class="note"><b id="cmp-note"></b> Pixel-level metrics in percent. R is AUROC, F is F1-max, A is AP, P is AUPRO, I is IoU-max, and mAD is the mean of the five. Bold marks the best value of a column, and the bars show the column the table is sorted by.</p>
-    <p class="note">Weights trained on MVTec AD are used for every dataset except MVTec AD, which uses weights trained on VisA, so training and test classes never overlap. Only the test split of each dataset is used.</p>
+    <p class="note">Weights trained on MVTec AD are used for every dataset except MVTec AD, which uses weights trained on VisA, so training and test classes never overlap. Only the test split of each dataset is used. The weights are on <a href="https://huggingface.co/datasets/dsba-lab/ZSAS">Hugging Face</a>.</p>
+
+    <h3>Every dataset, every method</h3>
+    <figure class="chart" id="chart-datasets" data-chart="datasets">
+      <figcaption><b>Where ZSAS is ahead and where it is not.</b> Each row is one dataset and each dot one method. The line joins ZSAS and the method it is compared with, and the number on the right is their difference in points.</figcaption>
+    </figure>
 
     <h3>ZSAS on each dataset</h3>
     <div class="controls">
@@ -304,63 +340,24 @@
 
 <section class="block" id="analysis">
   <div class="wrap">
-    <h2>Ablation, efficiency and hard cases</h2>
-    <div class="pair">
-      <div>
-        <div class="tablewrap">
-          <table id="abl-table">
-            <caption class="visually-hidden">Ablation of the three components on VisA</caption>
-            <thead><tr><th class="mid" scope="col">CSTP</th><th class="mid" scope="col">Residual</th><th class="mid" scope="col">Alternating</th><th scope="col">R</th><th scope="col">F</th><th scope="col">A</th><th scope="col">P</th><th scope="col">I</th><th scope="col">mAD</th></tr></thead>
-          </table>
-        </div>
-        <p class="note">Ablation on VisA with the weights trained on MVTec AD. Residual is the residual adapters and Alternating is alternating learning.</p>
-      </div>
-      <div>
-        <h3>Each component adds to the result</h3>
-        <p>On VisA, mAD rises from 25.4 without any of the three components to 44.1 with the residual adapters, 48.1 when CSTPs are added, and 52.2 with alternating learning as well.</p>
-        <p>The reference image matters too. When the MLLM is given only the class name, mAD drops by 2.0 %p on the industrial data and by 6.4 %p on the medical data.</p>
-      </div>
-    </div>
+    <h2>Ablation, reference image and efficiency</h2>
 
-    <h3>Further analysis</h3>
-    <div class="gallery">
-      <figure class="full">
-        <button class="plate" type="button" aria-label="Enlarge the qualitative comparison">
-          <img src="assets/img/fig/qualitative.webp" width="2400" height="1922" loading="lazy" alt="Grid of anomaly maps for eight classes of industrial and medical datasets: input image, ground truth, four existing methods and ZSAS.">
-        </button>
-        <figcaption class="wide"><b>Qualitative comparison.</b> Anomaly maps across industrial and medical datasets. This is the static version of the viewer above.</figcaption>
-      </figure>
-      <figure>
-        <button class="plate" type="button" aria-label="Enlarge the figure on the reference image">
-          <img src="assets/img/fig/reference.webp" width="2399" height="1197" loading="lazy" alt="Bar chart of the gain in mAD on each dataset when the MLLM receives a reference image in addition to the class name.">
-        </button>
-        <figcaption><b>Effect of the reference image.</b> Gain in mAD on each dataset from giving the MLLM a reference image in addition to the class name.</figcaption>
-      </figure>
-      <figure>
-        <button class="plate" type="button" aria-label="Enlarge the figure on efficiency">
-          <img src="assets/img/fig/efficiency.webp" width="2400" height="1202" loading="lazy" alt="Two charts with the same backbone and input size for all methods: latency against mAD, and maximum VRAM.">
-        </button>
-        <figcaption><b>Efficiency.</b> Latency against mAD, and maximum VRAM, with the same backbone and input size for every method.</figcaption>
-      </figure>
-      <figure>
-        <button class="plate" type="button" aria-label="Enlarge the figure on anomaly size">
-          <img src="assets/img/fig/size.webp" width="2400" height="992" loading="lazy" alt="Charts of the sensitivity to anomaly size on VisA.">
-        </button>
-        <figcaption><b>Anomaly size.</b> Sensitivity to anomaly size on VisA.</figcaption>
-      </figure>
-      <figure>
-        <button class="plate" type="button" aria-label="Enlarge the figure on hard categories">
-          <img src="assets/img/fig/challenging.webp" width="2400" height="1524" loading="lazy" alt="Results and examples on hard categories: the texture classes of MVTec AD and the hardest medical cases.">
-        </button>
-        <figcaption><b>Hard categories.</b> The texture classes of MVTec AD and the hardest medical cases.</figcaption>
-      </figure>
-      <figure>
-        <button class="plate" type="button" aria-label="Enlarge the figure on failure cases">
-          <img src="assets/img/fig/failure.webp" width="2400" height="1042" loading="lazy" alt="Failure cases on VisA and MVTec AD in which a component of the object is missing.">
-        </button>
-        <figcaption><b>Failure cases.</b> Anomalies in which a component is missing, on VisA and MVTec AD.</figcaption>
-      </figure>
-    </div>
+    <h3>Each component adds to the result</h3>
+    <p class="measure">On VisA, mAD rises from 25.4 without any of the three components to 44.1 with the residual adapters, 48.1 when CSTPs are added, and 52.2 with alternating learning as well.</p>
+    <figure class="chart" id="chart-ablation" data-chart="ablation">
+      <figcaption><b>Ablation.</b> On VisA with the weights trained on MVTec AD. Switch a component off to see the six metrics without it.</figcaption>
+    </figure>
+
+    <h3>The reference image matters</h3>
+    <p class="measure">When the MLLM is given only the class name, mAD drops by 2.0 %p on the industrial data and by 6.4 %p on the medical data.</p>
+    <figure class="chart" id="chart-reference" data-chart="reference">
+      <figcaption><b>Effect of the reference image.</b> Gain in mAD on each dataset from giving the MLLM one reference image in addition to the class name.</figcaption>
+    </figure>
+
+    <h3>Speed and memory</h3>
+    <figure class="chart" id="chart-efficiency" data-chart="efficiency">
+      <figcaption><b>Efficiency.</b> The same backbone and input size for every method (ViT-L-14-336, 518 by 518) on one NVIDIA Tesla V100. Bayes-PFL has the higher industrial mAD and takes 599 ms per image.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -397,10 +394,13 @@
   <img id="zoom-img" src="assets/img/fig/overview.webp" width="2399" height="1781" loading="lazy" alt="">
 </dialog>
 
-<noscript><p style="padding:1rem;text-align:center">The tables, the map viewer and the prompt browser need JavaScript. All numbers are in the paper.</p></noscript>
+<noscript><p style="padding:1rem;text-align:center">The interactive figure, the tables, the charts, the map viewer and the prompt browser need JavaScript. All numbers are in the paper.</p></noscript>
 
 <script src="assets/js/config.js"></script>
 <script src="assets/js/data.js"></script>
 <script src="assets/js/site.js"></script>
+<script src="assets/js/flow.js"></script>
+<script src="assets/js/charts-data.js"></script>
+<script src="assets/js/charts.js"></script>
 </body>
 </html>

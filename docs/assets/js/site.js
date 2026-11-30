@@ -45,16 +45,19 @@
   });
 
   var zoom = $("zoom"), zoomImg = $("zoom-img");
+  function enlarge(src, alt, w, h) {
+    zoomImg.src = src; zoomImg.alt = alt; zoomImg.width = w; zoomImg.height = h;
+    zoom.showModal();
+    zoom.scrollTop = 0; zoom.scrollLeft = 0;
+  }
   document.querySelectorAll("button.plate").forEach(function (b) {
     b.addEventListener("click", function () {
       var img = b.querySelector("img");
-      zoomImg.src = img.currentSrc || img.src;
-      zoomImg.alt = img.alt;
-      zoomImg.width = img.getAttribute("width");
-      zoomImg.height = img.getAttribute("height");
-      zoom.showModal();
-      zoom.scrollTop = 0; zoom.scrollLeft = 0;
+      enlarge(img.currentSrc || img.src, img.alt, img.getAttribute("width"), img.getAttribute("height"));
     });
+  });
+  document.querySelectorAll("button[data-zoom]").forEach(function (b) {   // a figure that is not on the page as a plate
+    b.addEventListener("click", function () { enlarge(b.dataset.zoom, b.dataset.alt, b.dataset.w, b.dataset.h); });
   });
   zoom.addEventListener("click", function (e) { if (e.target === zoom) zoom.close(); });
 
@@ -200,22 +203,8 @@
     show(start);
   })();
 
-  // ablation and prompt cost: plain tables
+  // prompt cost: a plain table
   (function plain() {
-    var body = $("abl-table").createTBody();
-    D.ablation.forEach(function (r, n) {
-      var tr = body.insertRow();
-      if (n === D.ablation.length - 1) tr.className = "ours";
-      r.forEach(function (v, k) {
-        var td;
-        if (k < 3) {
-          td = el("td", "mid " + (v ? "yes" : "no"));
-          td.appendChild(el("span", "", v ? "✓" : "–")).setAttribute("aria-hidden", "true");
-          td.appendChild(el("span", "visually-hidden", v ? "yes" : "no"));
-        } else td = el("td", "", f1(v));
-        tr.appendChild(td);
-      });
-    });
     var cost = $("cost-table").createTBody();
     D.cost.forEach(function (r) {
       var tr = cost.insertRow();
