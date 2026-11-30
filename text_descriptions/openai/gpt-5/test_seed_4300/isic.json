@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with even light coloration.",
+            "The skin shows fine vellus hairs without visible lesions.",
+            "The skin has uniform pigmentation and regular texture.",
+            "The skin displays a small symmetric brown mole.",
+            "The skin reveals a flat, evenly colored macule.",
+            "The skin appears hydrated with subtle natural sheen.",
+            "The skin shows a sharply bordered tan freckle.",
+            "The skin presents fine lines and uniform pores.",
+            "The skin exhibits consistent tone across surrounding area.",
+            "The skin bears a symmetric lesion with smooth edge.",
+            "The skin demonstrates homogeneous brown network without streaks.",
+            "The skin shows a clear round surface droplet.",
+            "The skin displays uniform light to tan color gradient.",
+            "The skin appears hair bearing with evenly spaced strands.",
+            "The skin shows no crusting, scaling, or ulceration.",
+            "The skin reveals a flat reticular pigment pattern.",
+            "The skin has an oval mole with even color.",
+            "The skin demonstrates intact surface without fissures.",
+            "The skin appears supple with minimal visible pores.",
+            "The skin bears faint lines following natural tension."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular brown patch with asymmetry.",
+            "The skin displays variegated pigmentation with dark clods.",
+            "The skin reveals jagged borders and uneven coloration.",
+            "The skin presents a bleeding erosive surface.",
+            "The skin exhibits thick yellow crust over a lesion.",
+            "The skin shows shiny translucent vesicles on erythematous base.",
+            "The skin demonstrates scattered pustules with surrounding redness.",
+            "The skin has a nodular growth with ulcerated center.",
+            "The skin appears swollen with pitting finger marks.",
+            "The skin shows purplish bruise spreading irregularly.",
+            "The skin reveals linear excoriations with dried blood.",
+            "The skin bears hyperkeratotic plaque with fissured surface.",
+            "The skin displays satellite papules around a central patch.",
+            "The skin demonstrates a pearly papule with surface telangiectasia.",
+            "The skin shows targetoid lesion with concentric rings.",
+            "The skin appears scaly with diffuse lamellar peeling.",
+            "The skin has black streaks radiating from lesion.",
+            "The skin reveals an atrophic white scar.",
+            "The skin shows serpiginous burrow with tiny papules.",
+            "The skin displays numerous petechiae scattered across."
+        ]
+    }
+}

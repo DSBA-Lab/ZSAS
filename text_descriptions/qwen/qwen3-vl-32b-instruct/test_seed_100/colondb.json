@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon mucosa appears smooth and pink with visible vascular pattern.",
+            "The colon lumen is patent with glistening, moist mucosal surface.",
+            "The colon wall shows uniform coloration and intact epithelial lining.",
+            "The colon displays regular folds and no signs of inflammation.",
+            "The colon surface is shiny with fine capillary network visible.",
+            "The colon has a healthy pink hue and normal mucosal texture.",
+            "The colon exhibits gentle mucosal undulations and clear lumen.",
+            "The colon lining is intact with no erosions or ulcerations.",
+            "The colon shows consistent vascularity and no lesions present.",
+            "The colon mucosa is moist with subtle vascular markings.",
+            "The colon maintains a smooth contour and even surface.",
+            "The colon has a well-defined lumen and normal color.",
+            "The colon appears free of polyps or abnormal growths.",
+            "The colon wall is thin and translucent with normal blood flow.",
+            "The colon displays regular haustral folds and no discoloration.",
+            "The colon mucosa is slightly reflective with natural pink tone.",
+            "The colon shows no signs of bleeding or mucosal disruption.",
+            "The colon has a clean, unobstructed view with normal anatomy.",
+            "The colon surface is uniform with no nodularity or swelling.",
+            "The colon exhibits physiological movement and intact lining."
+        ],
+        "Abnormal": [
+            "The colon mucosa displays a raised, pale pink polypoid lesion.",
+            "The colon shows a sessile growth with irregular surface texture.",
+            "The colon has a protruding mass with smooth, glistening surface.",
+            "The colon exhibits a round, elevated nodule with central depression.",
+            "The colon mucosa contains a sessile polyp with mild erythema.",
+            "The colon displays a pedunculated lesion with stalk and head.",
+            "The colon shows a whitish, firm nodule disrupting normal contour.",
+            "The colon has a friable, reddish growth with irregular borders.",
+            "The colon mucosa reveals a raised lesion with vascular pattern.",
+            "The colon exhibits a dome-shaped protrusion with smooth apex.",
+            "The colon shows a hyperplastic-appearing growth near lumen.",
+            "The colon has a pale, round lesion with surrounding edema.",
+            "The colon mucosa displays a sessile polyp with central ulcer.",
+            "The colon shows a soft, lobulated mass with shiny surface.",
+            "The colon exhibits a submucosal nodule with bluish hue.",
+            "The colon has a pedunculated polyp with narrow stalk.",
+            "The colon mucosa reveals a sessile lesion with erythematous base.",
+            "The colon displays a raised, translucent nodule with capillaries.",
+            "The colon shows a polypoid structure with uneven surface.",
+            "The colon has a firm, whitish growth with slight bleeding."
+        ]
+    }
+}

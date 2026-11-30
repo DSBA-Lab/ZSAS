@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a small, uniformly brown, round pigmented lesion.",
+            "The skin has a light brown, symmetrical, well-defined mole.",
+            "The skin displays a flat, uniform-colored, oval-shaped pigmented spot.",
+            "The skin features a tiny, dark brown, smooth-surfaced macule.",
+            "The skin exhibits a small, evenly pigmented, slightly raised lesion.",
+            "The skin contains a round, dark brown, non-blurred border mole.",
+            "The skin presents a small, consistent-toned, non-irregular pigmented area.",
+            "The skin shows a light brown, circular, flat lesion with even edges.",
+            "The skin has a small, dark, symmetrical, non-variegated spot.",
+            "The skin displays a uniformly colored, smooth, round pigmented patch.",
+            "The skin features a tiny, brown, non-bleeding, non-scaly lesion.",
+            "The skin exhibits a small, well-circumscribed, uniformly pigmented area.",
+            "The skin contains a flat, light brown, regular-shaped mole.",
+            "The skin shows a small, dark brown, non-irritated, non-raised spot.",
+            "The skin has a round, even-toned, non-asymmetrical pigmented lesion.",
+            "The skin displays a small, brown, non-itchy, non-crusted macule.",
+            "The skin features a flat, uniformly pigmented, non-vascular lesion.",
+            "The skin presents a tiny, dark brown, non-fuzzy, smooth mole.",
+            "The skin shows a small, symmetrical, non-irregularly bordered spot.",
+            "The skin has a light brown, non-variegated, non-raised pigmented area."
+        ],
+        "Abnormal": [
+            "The skin shows a dark brown, irregularly shaped, asymmetrical lesion.",
+            "The skin has a pigmented area with uneven, blurred, indistinct borders.",
+            "The skin displays a lesion with multiple shades of brown and black.",
+            "The skin features a raised, rough-surfaced, irregularly pigmented spot.",
+            "The skin exhibits a mole with asymmetrical halves and varied color.",
+            "The skin contains a dark, unevenly pigmented, non-uniform lesion.",
+            "The skin shows a pigmented area with a jagged, poorly defined edge.",
+            "The skin has a lesion with a mix of brown, black, and tan hues.",
+            "The skin displays a large, irregular, multi-toned, asymmetrical mole.",
+            "The skin features a dark, uneven, non-symmetrical pigmented area.",
+            "The skin exhibits a lesion with a fuzzy, blurred, and uneven border.",
+            "The skin contains a pigmented spot with a non-uniform, mottled appearance.",
+            "The skin shows a dark brown, asymmetrical, raised, rough lesion.",
+            "The skin has a mole with a central dark area and lighter periphery.",
+            "The skin displays a lesion with irregular shape and uneven pigmentation.",
+            "The skin features a pigmented area with a scalloped, ill-defined edge.",
+            "The skin exhibits a dark, non-symmetrical, multi-colored macule.",
+            "The skin contains a lesion with a rough, crusted, irregular surface.",
+            "The skin shows a pigmented spot with a non-uniform, variegated tone.",
+            "The skin has a dark, asymmetrical, poorly circumscribed mole."
+        ]
+    }
+}

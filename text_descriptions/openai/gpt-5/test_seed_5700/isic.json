@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light coloration.",
+            "The skin shows fine vellus hairs and tiny pores.",
+            "The skin displays a symmetric mole with even pigment.",
+            "The skin has a flat freckle with sharp borders.",
+            "The skin surface looks dry but intact without lesions.",
+            "The skin exhibits faint pores and minimal hair growth.",
+            "The skin reveals a small circular nevus, evenly brown.",
+            "The skin presents consistent tone without noticeable discoloration.",
+            "The skin glistens under light, showing circular reflection rings.",
+            "The skin contains a tiny milia near a hair.",
+            "The skin is unbroken with no crust or scale.",
+            "The skin demonstrates soft texture and regular follicular openings.",
+            "The skin bears evenly distributed freckles across the area.",
+            "The skin shows a well-circumscribed light brown macule.",
+            "The skin around the mole remains clear and uninflamed.",
+            "The skin displays straight hairs crossing a uniform lesion.",
+            "The skin surface appears hydrated with subtle sheen.",
+            "The skin has a homogeneous tan patch, sharply edged.",
+            "The skin presents normal follicles without surrounding erythema.",
+            "The skin shows consistent pigmentation and symmetrical structures."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular brown patch with fuzzy borders.",
+            "The skin displays asymmetrical pigmentation with multiple shades.",
+            "The skin has a dark mole with uneven edges.",
+            "The skin reveals scattered peripheral streaks around the lesion.",
+            "The skin exhibits a blurred network within the brown area.",
+            "The skin presents surrounding erythema encircling a pigmented spot.",
+            "The skin bears a crusted plaque with adherent scale.",
+            "The skin displays a bleeding fissure adjacent to the lesion.",
+            "The skin shows clustered pustules over reddened background.",
+            "The skin has an ulcer with yellow slough centrally.",
+            "The skin reveals irregular dots and globules throughout.",
+            "The skin demonstrates radial streaming from the pigmented center.",
+            "The skin contains a rapidly enlarging nodule with shiny surface.",
+            "The skin presents mottled brown and black pigmentation.",
+            "The skin exhibits a pearly plaque with telangiectatic vessels.",
+            "The skin shows a purplish bruise with surrounding swelling.",
+            "The skin reveals depigmented patches with sharply demarcated edges.",
+            "The skin displays annular erythema with central clearing.",
+            "The skin has widespread scaling with excoriations and crusts.",
+            "The skin presents thickened lichenified lines over plaques."
+        ]
+    }
+}

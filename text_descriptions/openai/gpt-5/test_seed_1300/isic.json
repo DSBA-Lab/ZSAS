@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform pale coloration.",
+            "The skin shows fine vellus hairs without irritation.",
+            "The skin has evenly distributed light freckles present.",
+            "The skin displays a symmetrical, round, evenly pigmented mole.",
+            "The skin presents intact surface lines without scaling.",
+            "The skin shows normal pores and consistent texture overall.",
+            "The skin has a flat, well-circumscribed tan macule.",
+            "The skin appears hydrated, with no cracks or fissures.",
+            "The skin shows mild pinkness from gentle pressure blushing.",
+            "The skin contains a small, symmetric brown nevus centrally.",
+            "The skin displays a solitary, uniform beige patch.",
+            "The skin appears hair-bearing with follicles evenly spaced.",
+            "The skin shows minimal oil sheen without comedones today.",
+            "The skin has unchanged birthmark with sharp smooth edges.",
+            "The skin displays fine, regular pigment network throughout.",
+            "The skin appears intact overlying subcutaneous structures uniformly.",
+            "The skin shows no swelling, crusts, or scale.",
+            "The skin has consistent pigmentation across adjacent areas.",
+            "The skin displays faint, regular rete lines under dermoscopy.",
+            "The skin appears unbroken with smooth, flexible surface lines."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, asymmetrical dark brown patch.",
+            "The skin has variegated pigmentation with multiple scattered shades.",
+            "The skin displays jagged lesion borders with blurred edges.",
+            "The skin presents central clearing with darker surrounding rim.",
+            "The skin shows blue-gray areas within the lesion.",
+            "The skin has bleeding points and adherent dark crust.",
+            "The skin displays ulceration exposing moist pink tissue.",
+            "The skin presents raised, firm nodule with irregular surface.",
+            "The skin shows radial streaming streaks around lesion.",
+            "The skin has peripheral satellites near the main macule.",
+            "The skin displays heavy scale with fissures and cracking.",
+            "The skin presents widespread redness with patchy edema.",
+            "The skin shows clustered vesicles filled with clear fluid.",
+            "The skin has purpuric spots that do not blanch.",
+            "The skin displays excoriations with linear crusted abrasions.",
+            "The skin presents thick plaques with silvery overlying scale.",
+            "The skin shows hypopigmented patches with sharply demarcated edges.",
+            "The skin has diffuse yellow discoloration throughout the area.",
+            "The skin displays livedo-like mottling with reticular purple network.",
+            "The skin presents atrophic, shiny, scarred depressed plaque."
+        ]
+    }
+}

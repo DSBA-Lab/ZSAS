@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform pale pink tone.",
+            "The skin shows fine pores and even light pigmentation.",
+            "The skin has faint vellus hairs without visible irritation.",
+            "The skin surface looks hydrated with gentle natural sheen.",
+            "The skin displays consistent texture and no focal discoloration.",
+            "The skin shows symmetrical freckles with sharp, regular edges.",
+            "The skin exhibits a small mole with smooth border.",
+            "The skin appears evenly perfused without blotchy red areas.",
+            "The skin presents uniform pores and no visible flaking.",
+            "The skin has consistent color without hyperpigmented macules.",
+            "The skin lies flat without raised papules or nodules.",
+            "The skin appears intact with no crust or scaling.",
+            "The skin shows normal follicular openings with sparse hairs.",
+            "The skin displays subtle lattice pattern under dermoscopic light.",
+            "The skin maintains homogeneous background color across field.",
+            "The skin appears soft with minimal pore prominence.",
+            "The skin bears a uniform tan, without mottling.",
+            "The skin shows smooth lines following relaxed tension.",
+            "The skin reveals evenly spaced hair follicles, no inflammation.",
+            "The skin looks clear with consistent matte appearance."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular reddish patch with blurred borders.",
+            "The skin displays mottled brown and red pigmentation centrally.",
+            "The skin has a scaly plaque with peripheral erythema.",
+            "The skin exhibits crusted erosion with surrounding pink halo.",
+            "The skin reveals telangiectatic vessels radiating from central area.",
+            "The skin presents asymmetric pigmentation with speckled dark foci.",
+            "The skin contains a nonuniform macule with smudged edges.",
+            "The skin shows focal ulceration within a red patch.",
+            "The skin appears inflamed with irregular, blotchy red zones.",
+            "The skin demonstrates central whitening surrounded by rusty redness.",
+            "The skin displays a targetlike lesion with mottled center.",
+            "The skin bears multiple pinpoint hemorrhagic spots within plaque.",
+            "The skin shows irregular network lines and disrupted pigment.",
+            "The skin features central depression with radiating fine vessels.",
+            "The skin has an atrophic patch with shiny surface.",
+            "The skin exhibits flaky scale lifting from erythematous background.",
+            "The skin presents clustered vesicles on a reddened base.",
+            "The skin contains a nodular focus with pearly sheen.",
+            "The skin shows a bleeding point within fragile tissue.",
+            "The skin reveals irregular starburst streaks of darker pigment."
+        ]
+    }
+}

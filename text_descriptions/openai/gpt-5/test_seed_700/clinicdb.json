@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon mucosa appears smooth and glistening without lesions.",
+            "The colon lumen remains open with concentric folding visible.",
+            "The colon wall shows uniform texture along the tunnel.",
+            "The colon displays moist mucosa reflecting light circumferentially.",
+            "The colon haustral folds appear gentle and uninterrupted.",
+            "The colon features a clear lumen without debris obscuring view.",
+            "The colon surface glistens with thin mucus layer.",
+            "The colon cylindrical passage maintains consistent caliber.",
+            "The colon curves smoothly with continuous mucosal pattern.",
+            "The colon shows faint vascular markings without prominence.",
+            "The colon lumen centers within evenly spaced folds.",
+            "The colon appears clean, with irrigation fluid glistening.",
+            "The colon exhibits gradual tapering toward the visible bend.",
+            "The colon mucosa reflects light as smooth highlights.",
+            "The colon lumen shows depth with no obstruction.",
+            "The colon folds drape symmetrically around the lumen.",
+            "The colon ringed walls form a uniform tunnel.",
+            "The colon mucosa remains intact without breaks.",
+            "The colon visual field contains no adherent stool.",
+            "The colon peristaltic rings create gentle circular impressions."
+        ],
+        "Abnormal": [
+            "The colon shows a sessile polyp protruding from mucosa.",
+            "The colon contains a pedunculated polyp swinging within lumen.",
+            "The colon mucosa displays scattered erosions with fibrin.",
+            "The colon lumen pools with fresh blood and clots.",
+            "The colon wall shows circumferential narrowing and stricture.",
+            "The colon exhibits cobblestoning with deep longitudinal ulcers.",
+            "The colon displays multiple diverticular openings along folds.",
+            "The colon mucosa appears granular with contact bleeding.",
+            "The colon shows adherent yellow pseudomembranes patching segments.",
+            "The colon reveals an ulcer crater with heaped margins.",
+            "The colon lumen contains obstructing tumor mass.",
+            "The colon surface demonstrates friable tissue oozing blood.",
+            "The colon exhibits patchy exudate obscuring mucosal details.",
+            "The colon shows irregular nodularity replacing smooth folds.",
+            "The colon contains a foreign body lodged between folds.",
+            "The colon lumen narrows sharply from extrinsic compression impression.",
+            "The colon mucosa appears darkly discolored with necrotic patches.",
+            "The colon shows angiodysplasia with ectatic, branching vessels.",
+            "The colon lumen fills with thick purulent secretions.",
+            "The colon demonstrates a bleeding vessel spurting intermittently."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon mucosa appears smooth and uniformly pink.",
+            "The colon shows a normal, branching vascular pattern.",
+            "The colon has well-defined and regular mucosal folds.",
+            "The colon lumen is patent and completely unobscured.",
+            "The colon surface is intact without any lesions.",
+            "The colon displays a glistening, healthy mucosal surface.",
+            "The colon lining is clear of any inflammation.",
+            "The colon wall shows no signs of ulceration.",
+            "The colon has a consistent and healthy pink color.",
+            "The colon reveals a clear view of haustral folds.",
+            "The colon mucosa is free of any growths.",
+            "The colon shows a uniform texture throughout the lumen.",
+            "The colon presents a normal and unremarkable appearance.",
+            "The colon exhibits a regular and clean mucosal lining.",
+            "The colon's blood vessels are clearly visible and normal.",
+            "The colon surface reflects light in a normal manner.",
+            "The colon is well-distended with clearly visible walls.",
+            "The colon lining shows no evidence of friability.",
+            "The colon's surface appears smooth and entirely healthy.",
+            "The colon has a continuous, uninterrupted mucosal surface."
+        ],
+        "Abnormal": [
+            "The colon displays a large, exophytic mucosal lesion.",
+            "The colon reveals a lesion with a pitted surface.",
+            "The colon shows an area of focal erythema and bleeding.",
+            "The colon has an irregular mass with a bubbly texture.",
+            "The colon's mucosal pattern is disrupted by a growth.",
+            "The colon presents a large, sessile polypoid mass.",
+            "The colon surface has a frothy-appearing lesion with redness.",
+            "The colon wall exhibits a prominent, raised neoplasm.",
+            "The colon shows inflamed mucosa surrounding a large lesion.",
+            "The colon contains a lesion with an uneven surface.",
+            "The colon has a growth obscuring the underlying mucosa.",
+            "The colon shows a large lesion with surface friability.",
+            "The colon presents a mass with a central red spot.",
+            "The colon lumen is partially obstructed by a tumor.",
+            "The colon mucosa is replaced by abnormal, nodular tissue.",
+            "The colon shows a growth with fine, abnormal vasculature.",
+            "The colon wall has a large, erythematous raised area.",
+            "The colon displays a mass with a granular surface.",
+            "The colon lesion shows a small point of active bleeding.",
+            "The colon's normal folds are effaced by a growth."
+        ]
+    }
+}

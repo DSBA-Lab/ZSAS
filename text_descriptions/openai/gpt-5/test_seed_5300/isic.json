@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin is smooth with even light pigmentation.",
+            "The skin shows uniform color without focal lesions.",
+            "The skin has fine hair and minimal visible pores.",
+            "The skin appears hydrated with a healthy matte sheen.",
+            "The skin displays symmetrical freckles with smooth borders.",
+            "The skin is evenly tanned without patchy discoloration.",
+            "The skin shows intact epidermis and no scaling.",
+            "The skin has normal wrinkles following lines of tension.",
+            "The skin exhibits consistent texture without nodules.",
+            "The skin shows closed pores and absent comedones.",
+            "The skin is pink with uniform vascular blush.",
+            "The skin shows a flat symmetrical brown nevus.",
+            "The skin has soft vellus hair evenly distributed.",
+            "The skin displays uniform melanin with no variegation.",
+            "The skin shows natural creases without fissuring.",
+            "The skin is intact with well-defined hair follicles.",
+            "The skin presents clear surface and absent erythema.",
+            "The skin demonstrates stable, round nevus with sharp borders.",
+            "The skin is evenly colored across the photographed field.",
+            "The skin shows normal follicular openings without plugging."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular brown patch with variegated pigmentation.",
+            "The skin displays asymmetric borders around a dark macule.",
+            "The skin has a blue-gray veil within lesion.",
+            "The skin presents irregular network with focal peppering dots.",
+            "The skin shows ulceration covered by yellow crust.",
+            "The skin is erythematous with indistinct, spreading margins.",
+            "The skin exhibits multiple vesicles clustered on reddened base.",
+            "The skin has purpuric patches and scattered petechiae.",
+            "The skin appears jaundiced with diffuse yellow discoloration.",
+            "The skin shows reticular mottling resembling livedo patterns.",
+            "The skin reveals scaling plaques with silvery adherent flakes.",
+            "The skin demonstrates lichenification with accentuated skin markings.",
+            "The skin presents open comedones and inflamed papules.",
+            "The skin shows erythematous nodules with central puncta.",
+            "The skin has a weeping eczematous patch with crusting.",
+            "The skin is cyanotic with a bluish tone.",
+            "The skin displays linear excoriations and dried blood.",
+            "The skin reveals a hyperkeratotic horn protruding outward.",
+            "The skin shows serpiginous burrows near interdigital spaces.",
+            "The skin exhibits a pearly papule with telangiectasias."
+        ]
+    }
+}

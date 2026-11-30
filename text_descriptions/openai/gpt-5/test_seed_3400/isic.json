@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin is smooth and evenly pigmented without lesions.",
+            "The skin shows uniform tone with fine, regular pores.",
+            "The skin has intact surface and no visible scaling.",
+            "The skin is well hydrated with consistent texture.",
+            "The skin displays normal hair distribution without patchy loss.",
+            "The skin shows no erythema, edema, or crusts.",
+            "The skin is free of ulcers, fissures, and blisters.",
+            "The skin has well-defined pores and minimal oiliness.",
+            "The skin demonstrates symmetrical color with light physiologic mottling.",
+            "The skin is intact with clear, consistent dermatoglyphic lines.",
+            "The skin shows normal turgor without sagging or tenting.",
+            "The skin is evenly tan with scattered small freckles.",
+            "The skin surface reflects light smoothly without rough patches.",
+            "The skin shows fine vellus hair and uniform follicle openings.",
+            "The skin is clean, dry, and non-scaling.",
+            "The skin has clearly defined creases at flexor surfaces.",
+            "The skin is evenly pigmented without focal macules or papules.",
+            "The skin shows no excoriations, bites, or scratch marks.",
+            "The skin maintains a uniform sheen without flaky desquamation.",
+            "The skin is supple and moves easily over subcutaneous tissue."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular brown patch with network.",
+            "The skin is erythematous with diffuse blanching areas.",
+            "The skin has multiple crusted erosions and excoriations.",
+            "The skin displays scattered nonblanching purpuric macules.",
+            "The skin is jaundiced with generalized yellow discoloration.",
+            "The skin shows a firm, raised, pearly nodule.",
+            "The skin has ulceration with undermined edges and slough.",
+            "The skin presents with vesicles on an erythematous base.",
+            "The skin is lichenified with pronounced accentuated skin lines.",
+            "The skin exhibits oozing serum and honey-colored crusts.",
+            "The skin shows thick silvery scales over erythematous plaques.",
+            "The skin has linear burrows with surrounding inflammatory papules.",
+            "The skin demonstrates livedo reticularis with mottled violaceous nets.",
+            "The skin is cyanotic with dusky, cool coloration.",
+            "The skin shows hypopigmented patches with sharply demarcated borders.",
+            "The skin reveals atrophic plaques with visible underlying veins.",
+            "The skin has targetoid lesions with central duskiness.",
+            "The skin displays keloidal thickening along a healed scar.",
+            "The skin is macerated with whitening between adjacent toes.",
+            "The skin shows grouped pustules with surrounding erythema."
+        ]
+    }
+}

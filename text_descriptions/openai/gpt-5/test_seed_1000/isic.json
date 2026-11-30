@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears evenly colored with fine hair.",
+            "The skin shows smooth texture without visible lesions.",
+            "The skin displays a small, symmetric light brown mole.",
+            "The skin has uniform pigmentation and clear borders.",
+            "The skin reveals regular pores and consistent tone.",
+            "The skin looks hydrated with minimal surface lines.",
+            "The skin shows even illumination and no discoloration.",
+            "The skin presents tiny vellus hairs without breakage.",
+            "The skin demonstrates a well circumscribed, uniform nevus.",
+            "The skin bears a round mole with smooth edge.",
+            "The skin appears pale with evenly scattered freckles.",
+            "The skin shows gentle sheen under bright lighting.",
+            "The skin features symmetrical pigment network without breaks.",
+            "The skin has crisp hair shafts crossing uniformly.",
+            "The skin displays a flat macule with consistent color.",
+            "The skin appears clear, with no raised areas.",
+            "The skin shows gradual shading toward lesion center.",
+            "The skin reveals intact surface without scaling.",
+            "The skin appears uniformly tanned with smooth texture.",
+            "The skin presents a homogeneous brown patch, well bordered."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark patch with hairs.",
+            "The skin displays asymmetric borders and uneven pigment distribution.",
+            "The skin presents multiple shades from tan to black.",
+            "The skin has a central pale scar like area.",
+            "The skin reveals streaks and blotches around the lesion.",
+            "The skin appears crusted with dried blood at edges.",
+            "The skin shows ulceration with surrounding erythematous halo.",
+            "The skin exhibits scaling plaques and flaking surface.",
+            "The skin contains a raised nodule with irregular sheen.",
+            "The skin reveals peripheral dots and irregular network breaks.",
+            "The skin looks inflamed with diffuse red discoloration.",
+            "The skin shows excoriation lines crossing a pigmented patch.",
+            "The skin presents bleeding pinpoint spots within the lesion.",
+            "The skin has jagged margins and variegated coloring.",
+            "The skin displays milky veil obscuring surface features.",
+            "The skin shows telangiectatic vessels over a shiny plaque.",
+            "The skin presents clustered pustules on an erythematous base.",
+            "The skin appears yellowed with scattered purplish ecchymoses.",
+            "The skin demonstrates lichenified thickening with accentuated lines.",
+            "The skin reveals fissures and dried, peeling edges."
+        ]
+    }
+}

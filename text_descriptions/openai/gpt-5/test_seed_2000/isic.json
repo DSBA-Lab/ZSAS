@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform tone and hydration.",
+            "The skin shows fine hairs and consistent light pigmentation.",
+            "The skin is evenly colored without visible spots.",
+            "The skin displays regular pores and healthy surface sheen.",
+            "The skin looks supple, intact, and free of scales.",
+            "The skin has normal hair distribution and minimal dryness.",
+            "The skin reflects light evenly across the area.",
+            "The skin remains flat without raised or depressed areas.",
+            "The skin shows a symmetric, small, evenly colored mole.",
+            "The skin appears hydrated with no cracking or fissures.",
+            "The skin texture appears fine, consistent, and non-greasy.",
+            "The skin presents uniform pigmentation surrounding follicle openings.",
+            "The skin shows delicate vellus hairs without breakage.",
+            "The skin has clear borders between lesion-free areas.",
+            "The skin appears calm, without redness or swelling.",
+            "The skin lies smooth under evenly distributed illumination.",
+            "The skin shows intact epidermis without excoriations observed.",
+            "The skin maintains consistent color gradients and edges.",
+            "The skin reveals normal follicular openings and even background.",
+            "The skin demonstrates smooth contour with uniform light reflection."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark brown pigmented lesion.",
+            "The skin displays asymmetrical borders with uneven color distribution.",
+            "The skin presents a large patch with variegated pigmentation.",
+            "The skin reveals a central light area within lesion.",
+            "The skin contains thick hairs traversing a dark mottled patch.",
+            "The skin shows an irregular, poorly defined brown macule.",
+            "The skin exhibits blotchy pigmentation extending beyond neat margins.",
+            "The skin demonstrates a rough surface with adherent scales.",
+            "The skin appears erythematous around a dark pigmented patch.",
+            "The skin shows radial streaming from the lesion edge.",
+            "The skin presents irregular network pattern with darker clods.",
+            "The skin displays focal crusting and disrupted surface texture.",
+            "The skin demonstrates peripheral dots and globules unevenly scattered.",
+            "The skin reveals a notched, scalloped border with shadows.",
+            "The skin shows a bleeding point within the lesion.",
+            "The skin has ulceration disrupting the pigmented area.",
+            "The skin presents multiple colors including tan, brown, and black.",
+            "The skin exhibits irregular streaks radiating from asymmetric center.",
+            "The skin shows a raised edge surrounding depressed center.",
+            "The skin appears patchy with abrupt pigment cutoff lines."
+        ]
+    }
+}

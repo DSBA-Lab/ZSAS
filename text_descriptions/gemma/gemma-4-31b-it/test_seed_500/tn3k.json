@@ -1,0 +1,48 @@
+{
+    "thyroid": {
+        "Normal": [
+            "The thyroid has a smooth and uniform echogenic texture.",
+            "The thyroid exhibits a symmetrical shape on both lobes.",
+            "The thyroid maintains a normal size within the neck region.",
+            "The thyroid appears homogeneous with a standard grey appearance.",
+            "The thyroid shows clear and well-defined outer margins.",
+            "The thyroid is positioned normally relative to the trachea.",
+            "The thyroid displays a consistent internal echo pattern.",
+            "The thyroid appears as a smooth oval structure.",
+            "The thyroid has a regular surface without any protrusions.",
+            "The thyroid maintains a balanced volume in both lobes.",
+            "The thyroid shows no focal areas of altered echogenicity.",
+            "The thyroid tissue looks dense and evenly distributed.",
+            "The thyroid is well-contained within its anatomical capsule.",
+            "The thyroid presents a typical butterfly shape in view.",
+            "The thyroid displays a normal relationship with nearby vessels.",
+            "The thyroid has a smooth contour throughout the gland.",
+            "The thyroid echoes are consistent across the entire lobe.",
+            "The thyroid appears healthy with a standard sonographic texture.",
+            "The thyroid shows no signs of enlargement or swelling.",
+            "The thyroid margins are smooth and clearly delineated."
+        ],
+        "Abnormal": [
+            "The thyroid contains a dark hypoechoic nodule with irregular borders.",
+            "The thyroid shows a distinct mass with internal calcifications.",
+            "The thyroid is enlarged with a coarse echotexture.",
+            "The thyroid contains a cystic lesion with thin walls.",
+            "The thyroid displays an irregular margin on the right lobe.",
+            "The thyroid has a prominent focal nodule with calipers.",
+            "The thyroid appears heterogeneous with mixed echogenic areas.",
+            "The thyroid shows a large solid mass displacing tissue.",
+            "The thyroid is distorted by a large hypoechoic region.",
+            "The thyroid contains multiple small nodules throughout the gland.",
+            "The thyroid exhibits an asymmetric expansion of one lobe.",
+            "The thyroid has a complex mass with internal echoes.",
+            "The thyroid shows a nodule with a halo sign.",
+            "The thyroid appears swollen with an irregular surface contour.",
+            "The thyroid contains a dark area suggesting a fluid collection.",
+            "The thyroid tissue is disrupted by a solid growth.",
+            "The thyroid shows a nodule that is taller than wide.",
+            "The thyroid has an uneven texture with dark patches.",
+            "The thyroid is compressed by an external thyroid mass.",
+            "The thyroid shows a hyperechoic nodule with a dark rim."
+        ]
+    }
+}

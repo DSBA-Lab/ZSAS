@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a uniform pink background with fine, even pigmentation.",
+            "The skin exhibits a smooth texture with scattered, fine vellus hairs.",
+            "The skin displays a light brown, symmetrically distributed pigment network.",
+            "The skin has a consistent coloration with no irregular borders.",
+            "The skin features a well-defined, round lesion with even color.",
+            "The skin presents with a faint, reticulated pattern and minimal pigmentation.",
+            "The skin shows a subtle, uniform tan hue with no visible structures.",
+            "The skin displays a homogeneous surface with fine, linear ridges.",
+            "The skin has a pale pink tone with visible, regular capillary loops.",
+            "The skin exhibits a slightly erythematous area with no atypical features.",
+            "The skin shows a small, light brown macule with smooth edges.",
+            "The skin presents with a uniform, light pigmentation and no asymmetry.",
+            "The skin displays a faint, reticulated network without dark spots.",
+            "The skin has a consistent, soft pink color with minimal surface variation.",
+            "The skin features a small, round, light brown spot with even borders.",
+            "The skin shows a smooth, pale surface with no visible pigmentation.",
+            "The skin exhibits a uniform, light tan color with no structural irregularities.",
+            "The skin displays a subtle, even pigmentation with fine hair follicles.",
+            "The skin has a slightly pinkish tone with regular, fine lines.",
+            "The skin presents with a faint, symmetrical network pattern."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, asymmetric brown lesion with uneven borders.",
+            "The skin exhibits a dark, blotchy pigmentation with multiple color variations.",
+            "The skin displays a central dark area surrounded by lighter, uneven zones.",
+            "The skin has a multi-toned brown lesion with a poorly defined perimeter.",
+            "The skin presents with a dense, dark brown cluster of dots and globules.",
+            "The skin shows a radial streaming pattern with dark, branching structures.",
+            "The skin features a blue-gray hue with irregular, asymmetric pigmentation.",
+            "The skin displays a thick, raised lesion with a rough, scaly surface.",
+            "The skin has a dark, irregularly shaped area with abrupt color changes.",
+            "The skin exhibits a reticular pattern with thick, irregular lines and dark spots.",
+            "The skin shows a pigment network with broken, uneven lines and dark dots.",
+            "The skin presents with a central ulceration surrounded by dark pigmentation.",
+            "The skin displays a dark, asymmetrical lesion with radial streaks.",
+            "The skin has a heterogeneous pigmentation with light and dark brown areas.",
+            "The skin features a large, irregularly shaped brown patch with uneven edges.",
+            "The skin shows a dark, amorphous area with no clear structural pattern.",
+            "The skin exhibits a pigment network with irregular, thickened lines.",
+            "The skin displays a central dark zone with surrounding lighter, uneven rings.",
+            "The skin has a dark, irregular lesion with multiple colors and textures.",
+            "The skin presents with a pigmented area showing radial lines and dots."
+        ]
+    }
+}

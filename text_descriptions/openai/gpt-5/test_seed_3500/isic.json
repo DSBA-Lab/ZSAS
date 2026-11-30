@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears evenly colored with smooth, intact surface.",
+            "The skin shows uniform tone and fine vellus hairs.",
+            "The skin displays a small symmetric light-brown freckle.",
+            "The skin presents a round mole with even pigmentation.",
+            "The skin has clear pores and no visible lesions.",
+            "The skin reflects light evenly without irregular shadows.",
+            "The skin shows normal hair follicles and consistent color.",
+            "The skin displays smooth texture without scales or crusts.",
+            "The skin exhibits a round, sharply bordered tan macule.",
+            "The skin appears hydrated with a subtle uniform sheen.",
+            "The skin shows faint vessels without surrounding redness.",
+            "The skin carries evenly spaced hairs across a pale background.",
+            "The skin presents a small circular mole, homogenous brown.",
+            "The skin appears unbroken with no discoloration patches.",
+            "The skin reveals uniform pigmentation surrounding hair follicles.",
+            "The skin shows a single, symmetrical light-tan spot.",
+            "The skin texture looks smooth, without bumps or pits.",
+            "The skin exhibits consistent color transitioning gently to background.",
+            "The skin demonstrates clear, regular follicular openings throughout.",
+            "The skin shows a sharply defined, evenly colored nevus."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, asymmetric brown patch.",
+            "The skin displays variegated pigmentation with blurred borders.",
+            "The skin presents a dark lesion with uneven edges.",
+            "The skin reveals streaks extending from a pigmented blotch.",
+            "The skin exhibits scattered dots and irregular brown globules.",
+            "The skin shows asymmetry with multiple shades of brown.",
+            "The skin contains a smudged patch lacking clear demarcation.",
+            "The skin presents peripheral streaks and diffuse pigmentation.",
+            "The skin appears erythematous around a central pigmented area.",
+            "The skin shows a crusted center with surrounding darkness.",
+            "The skin demonstrates irregular network lines and blotches.",
+            "The skin reveals a notched, moth-eaten lesion border.",
+            "The skin exhibits focal ulceration within a pigmented plaque.",
+            "The skin shows bleeding dots atop a dark macule.",
+            "The skin has an irregularly thickened, scaly brown plaque.",
+            "The skin displays peripheral haze with indistinct lesion outline.",
+            "The skin presents whitish scar-like areas within the pigment.",
+            "The skin shows peppering of fine gray granules.",
+            "The skin contains a peripherally fading, irregular brown smudge.",
+            "The skin reveals eccentric dark focus within lighter background."
+        ]
+    }
+}

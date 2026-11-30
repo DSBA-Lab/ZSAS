@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin displays a symmetrical brown pigmented lesion with regular borders.",
+            "The skin shows uniform pigmentation throughout the circular mole.",
+            "The skin presents a flat brown spot with even coloration.",
+            "The skin exhibits a well-defined nevus with homogeneous brown color.",
+            "The skin has a round mole with consistent light brown tones.",
+            "The skin demonstrates a symmetrical pigmented lesion with smooth edges.",
+            "The skin reveals a uniformly colored brown macule.",
+            "The skin contains a regular oval-shaped pigmented spot.",
+            "The skin shows a benign-appearing mole with even distribution.",
+            "The skin displays a flat brown lesion with regular margins.",
+            "The skin presents a symmetrical nevus with uniform pigmentation.",
+            "The skin exhibits a well-circumscribed brown pigmented area.",
+            "The skin has a round mole with homogeneous coloring throughout.",
+            "The skin demonstrates a regular brown spot with defined borders.",
+            "The skin reveals a symmetrical pigmented lesion with even tones.",
+            "The skin contains a uniform brown macule with smooth edges.",
+            "The skin shows a regular oval mole with consistent color.",
+            "The skin displays a well-defined pigmented spot with symmetry.",
+            "The skin presents a flat brown nevus with regular features.",
+            "The skin exhibits a uniformly pigmented circular lesion."
+        ],
+        "Abnormal": [
+            "The skin shows irregular dark pigmentation with asymmetric borders.",
+            "The skin displays multiple colors within the pigmented lesion.",
+            "The skin exhibits jagged, irregular edges around the brown spot.",
+            "The skin presents asymmetric pigmentation with varying brown tones.",
+            "The skin has an irregularly shaped mole with uneven coloring.",
+            "The skin demonstrates dark black areas within the brown lesion.",
+            "The skin reveals notched borders on the pigmented spot.",
+            "The skin contains a lesion with irregular color distribution.",
+            "The skin shows asymmetric growth patterns in the pigmented area.",
+            "The skin displays a mole with irregular, scalloped edges.",
+            "The skin presents varying shades from light to dark brown.",
+            "The skin exhibits an asymmetric lesion with color variation.",
+            "The skin has irregular borders with pigment spreading outward.",
+            "The skin demonstrates uneven pigmentation throughout the lesion.",
+            "The skin reveals a mole with multiple brown color zones.",
+            "The skin contains an irregularly bordered pigmented spot.",
+            "The skin shows asymmetric distribution of dark pigmentation.",
+            "The skin displays a lesion with notched, irregular margins.",
+            "The skin presents a mole with heterogeneous color patterns.",
+            "The skin exhibits irregular edges with varying pigment intensity."
+        ]
+    }
+}

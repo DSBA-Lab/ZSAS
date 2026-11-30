@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with even light coloration.",
+            "The skin shows fine hairs and uniform pores.",
+            "The skin has a small symmetric tan freckle.",
+            "The skin displays consistent tone without visible lesions.",
+            "The skin appears hydrated with subtle natural sheen.",
+            "The skin presents intact surface and regular hair growth.",
+            "The skin shows a round, evenly pigmented mole.",
+            "The skin reveals smooth texture and clear follicular openings.",
+            "The skin looks calm with no redness.",
+            "The skin demonstrates uniform color and sharp hair shafts.",
+            "The skin has flat, light brown spot.",
+            "The skin shows normal creases and faint vascular pattern.",
+            "The skin appears evenly hydrated without flaking.",
+            "The skin presents a clear, symmetric circular macule.",
+            "The skin exhibits homogeneous pigmentation around hair follicles.",
+            "The skin maintains smooth borders around pigmented area.",
+            "The skin shows delicate veiling with uniform translucency.",
+            "The skin appears unbroken with continuous epidermal surface.",
+            "The skin demonstrates symmetrical shading and clear margin.",
+            "The skin reveals a tiny, evenly colored mole."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark brown patch.",
+            "The skin presents asymmetric pigmentation with variegated colors.",
+            "The skin exhibits a blurry border around pigmented lesion.",
+            "The skin displays central pink area within brown macule.",
+            "The skin reveals scattered dots and irregular pigment network.",
+            "The skin shows scar-like pale center within lesion.",
+            "The skin presents bent hairs crossing irregular pigmented area.",
+            "The skin exhibits uneven thickness of surrounding pigment rim.",
+            "The skin shows radial streaming at lesion periphery.",
+            "The skin demonstrates a notched edge and smudged margin.",
+            "The skin appears mottled with multiple brown shades.",
+            "The skin reveals a focal area of blue-gray hue.",
+            "The skin shows surrounding erythema and slight swelling.",
+            "The skin displays surface crust within pigmented plaque.",
+            "The skin presents a bleeding point at lesion edge.",
+            "The skin exhibits scaly flakes over darkened area.",
+            "The skin shows ulceration interrupting surface continuity.",
+            "The skin demonstrates shiny white streaks crossing pigmentation.",
+            "The skin appears dry with fissures surrounding lesion.",
+            "The skin reveals satellite tiny dots near primary patch."
+        ]
+    }
+}

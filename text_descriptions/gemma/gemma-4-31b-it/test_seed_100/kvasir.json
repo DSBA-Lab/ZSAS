@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon wall appears smooth and pale pink in color.",
+            "The colon lining shows a healthy and glistening mucosal surface.",
+            "The colon lumen is open with no visible obstructive masses.",
+            "The colon mucosa exhibits a normal and consistent vascular pattern.",
+            "The colon wall is flexible and devoid of any lesions.",
+            "The colon interior displays a clear and unobstructed visual path.",
+            "The colon surface is moist and free of any inflammation.",
+            "The colon folds appear regular and soft throughout the view.",
+            "The colon lining is intact with no signs of bleeding.",
+            "The colon wall shows a uniform and healthy tissue texture.",
+            "The colon lumen contains only a small amount of clear mucus.",
+            "The colon mucosa is smooth without any raised polypoid structures.",
+            "The colon lining reflects light evenly across the mucosal surface.",
+            "The colon interior shows no evidence of ulcers or erosions.",
+            "The colon wall is a consistent light pink throughout the frame.",
+            "The colon folds are evenly spaced and look structurally normal.",
+            "The colon mucosa appears healthy without any abnormal color changes.",
+            "The colon lumen is wide and free of any growths.",
+            "The colon lining is smooth and lacks any inflammatory nodules.",
+            "The colon wall shows a natural and healthy vascular network."
+        ],
+        "Abnormal": [
+            "The colon wall shows a dark red hemorrhagic lesion.",
+            "The colon mucosa contains a localized area of deep bruising.",
+            "The colon lining displays a reddish brown inflammatory patch.",
+            "The colon wall exhibits a distinct area of mucosal bleeding.",
+            "The colon interior shows a raw and eroded tissue surface.",
+            "The colon lining has a dark red focal point of irritation.",
+            "The colon mucosa is marred by a reddish blood clot.",
+            "The colon wall shows a congested and reddened mucosal area.",
+            "The colon interior contains a dark red ulcerated lesion.",
+            "The colon lining displays signs of active mucosal hemorrhaging.",
+            "The colon surface has a concentrated area of red discoloration.",
+            "The colon wall shows a lesion with dark red borders.",
+            "The colon mucosa is interrupted by a red inflammatory spot.",
+            "The colon lining exhibits an abnormal red vascular congestion.",
+            "The colon interior shows a reddish brown eroded mucosal patch.",
+            "The colon wall displays a localized site of tissue trauma.",
+            "The colon mucosa shows a dark red superficial lesion.",
+            "The colon lining has a reddish blotch on the mucosal wall.",
+            "The colon surface is marked by a deep red lesion.",
+            "The colon interior exhibits an area of focal mucosal redness."
+        ]
+    }
+}

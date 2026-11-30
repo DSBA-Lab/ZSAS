@@ -1,0 +1,2669 @@
+{
+    "train": {
+        "colon": []
+    },
+    "test": {
+        "colon": [
+            {
+                "img_path": "colonDB/test/defect//1.png",
+                "mask_path": "colonDB/ground_truth/defect//1.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//10.png",
+                "mask_path": "colonDB/ground_truth/defect//10.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//100.png",
+                "mask_path": "colonDB/ground_truth/defect//100.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//101.png",
+                "mask_path": "colonDB/ground_truth/defect//101.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//102.png",
+                "mask_path": "colonDB/ground_truth/defect//102.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//103.png",
+                "mask_path": "colonDB/ground_truth/defect//103.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//104.png",
+                "mask_path": "colonDB/ground_truth/defect//104.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//105.png",
+                "mask_path": "colonDB/ground_truth/defect//105.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//106.png",
+                "mask_path": "colonDB/ground_truth/defect//106.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//107.png",
+                "mask_path": "colonDB/ground_truth/defect//107.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//108.png",
+                "mask_path": "colonDB/ground_truth/defect//108.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//109.png",
+                "mask_path": "colonDB/ground_truth/defect//109.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//11.png",
+                "mask_path": "colonDB/ground_truth/defect//11.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//110.png",
+                "mask_path": "colonDB/ground_truth/defect//110.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//111.png",
+                "mask_path": "colonDB/ground_truth/defect//111.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//112.png",
+                "mask_path": "colonDB/ground_truth/defect//112.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//113.png",
+                "mask_path": "colonDB/ground_truth/defect//113.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//114.png",
+                "mask_path": "colonDB/ground_truth/defect//114.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//115.png",
+                "mask_path": "colonDB/ground_truth/defect//115.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//116.png",
+                "mask_path": "colonDB/ground_truth/defect//116.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//117.png",
+                "mask_path": "colonDB/ground_truth/defect//117.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//118.png",
+                "mask_path": "colonDB/ground_truth/defect//118.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//119.png",
+                "mask_path": "colonDB/ground_truth/defect//119.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//12.png",
+                "mask_path": "colonDB/ground_truth/defect//12.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//120.png",
+                "mask_path": "colonDB/ground_truth/defect//120.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//121.png",
+                "mask_path": "colonDB/ground_truth/defect//121.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//122.png",
+                "mask_path": "colonDB/ground_truth/defect//122.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//123.png",
+                "mask_path": "colonDB/ground_truth/defect//123.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//124.png",
+                "mask_path": "colonDB/ground_truth/defect//124.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//125.png",
+                "mask_path": "colonDB/ground_truth/defect//125.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//126.png",
+                "mask_path": "colonDB/ground_truth/defect//126.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//127.png",
+                "mask_path": "colonDB/ground_truth/defect//127.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//128.png",
+                "mask_path": "colonDB/ground_truth/defect//128.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//129.png",
+                "mask_path": "colonDB/ground_truth/defect//129.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//13.png",
+                "mask_path": "colonDB/ground_truth/defect//13.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//130.png",
+                "mask_path": "colonDB/ground_truth/defect//130.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//131.png",
+                "mask_path": "colonDB/ground_truth/defect//131.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//132.png",
+                "mask_path": "colonDB/ground_truth/defect//132.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//133.png",
+                "mask_path": "colonDB/ground_truth/defect//133.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//134.png",
+                "mask_path": "colonDB/ground_truth/defect//134.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//135.png",
+                "mask_path": "colonDB/ground_truth/defect//135.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//136.png",
+                "mask_path": "colonDB/ground_truth/defect//136.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//137.png",
+                "mask_path": "colonDB/ground_truth/defect//137.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//138.png",
+                "mask_path": "colonDB/ground_truth/defect//138.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//139.png",
+                "mask_path": "colonDB/ground_truth/defect//139.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//14.png",
+                "mask_path": "colonDB/ground_truth/defect//14.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//140.png",
+                "mask_path": "colonDB/ground_truth/defect//140.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//141.png",
+                "mask_path": "colonDB/ground_truth/defect//141.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//142.png",
+                "mask_path": "colonDB/ground_truth/defect//142.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//143.png",
+                "mask_path": "colonDB/ground_truth/defect//143.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//144.png",
+                "mask_path": "colonDB/ground_truth/defect//144.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//145.png",
+                "mask_path": "colonDB/ground_truth/defect//145.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//146.png",
+                "mask_path": "colonDB/ground_truth/defect//146.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//147.png",
+                "mask_path": "colonDB/ground_truth/defect//147.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//148.png",
+                "mask_path": "colonDB/ground_truth/defect//148.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//149.png",
+                "mask_path": "colonDB/ground_truth/defect//149.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//15.png",
+                "mask_path": "colonDB/ground_truth/defect//15.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//150.png",
+                "mask_path": "colonDB/ground_truth/defect//150.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//151.png",
+                "mask_path": "colonDB/ground_truth/defect//151.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//152.png",
+                "mask_path": "colonDB/ground_truth/defect//152.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//153.png",
+                "mask_path": "colonDB/ground_truth/defect//153.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//154.png",
+                "mask_path": "colonDB/ground_truth/defect//154.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//155.png",
+                "mask_path": "colonDB/ground_truth/defect//155.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//156.png",
+                "mask_path": "colonDB/ground_truth/defect//156.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//157.png",
+                "mask_path": "colonDB/ground_truth/defect//157.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//158.png",
+                "mask_path": "colonDB/ground_truth/defect//158.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//159.png",
+                "mask_path": "colonDB/ground_truth/defect//159.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//16.png",
+                "mask_path": "colonDB/ground_truth/defect//16.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//160.png",
+                "mask_path": "colonDB/ground_truth/defect//160.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//161.png",
+                "mask_path": "colonDB/ground_truth/defect//161.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//162.png",
+                "mask_path": "colonDB/ground_truth/defect//162.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//163.png",
+                "mask_path": "colonDB/ground_truth/defect//163.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//164.png",
+                "mask_path": "colonDB/ground_truth/defect//164.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//165.png",
+                "mask_path": "colonDB/ground_truth/defect//165.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//166.png",
+                "mask_path": "colonDB/ground_truth/defect//166.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//167.png",
+                "mask_path": "colonDB/ground_truth/defect//167.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//168.png",
+                "mask_path": "colonDB/ground_truth/defect//168.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//169.png",
+                "mask_path": "colonDB/ground_truth/defect//169.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//17.png",
+                "mask_path": "colonDB/ground_truth/defect//17.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//170.png",
+                "mask_path": "colonDB/ground_truth/defect//170.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//171.png",
+                "mask_path": "colonDB/ground_truth/defect//171.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//172.png",
+                "mask_path": "colonDB/ground_truth/defect//172.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//173.png",
+                "mask_path": "colonDB/ground_truth/defect//173.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//174.png",
+                "mask_path": "colonDB/ground_truth/defect//174.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//175.png",
+                "mask_path": "colonDB/ground_truth/defect//175.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//176.png",
+                "mask_path": "colonDB/ground_truth/defect//176.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//177.png",
+                "mask_path": "colonDB/ground_truth/defect//177.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//178.png",
+                "mask_path": "colonDB/ground_truth/defect//178.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//179.png",
+                "mask_path": "colonDB/ground_truth/defect//179.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//18.png",
+                "mask_path": "colonDB/ground_truth/defect//18.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//180.png",
+                "mask_path": "colonDB/ground_truth/defect//180.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//181.png",
+                "mask_path": "colonDB/ground_truth/defect//181.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//182.png",
+                "mask_path": "colonDB/ground_truth/defect//182.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//183.png",
+                "mask_path": "colonDB/ground_truth/defect//183.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//184.png",
+                "mask_path": "colonDB/ground_truth/defect//184.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//185.png",
+                "mask_path": "colonDB/ground_truth/defect//185.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//186.png",
+                "mask_path": "colonDB/ground_truth/defect//186.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//187.png",
+                "mask_path": "colonDB/ground_truth/defect//187.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//188.png",
+                "mask_path": "colonDB/ground_truth/defect//188.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//189.png",
+                "mask_path": "colonDB/ground_truth/defect//189.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//19.png",
+                "mask_path": "colonDB/ground_truth/defect//19.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//190.png",
+                "mask_path": "colonDB/ground_truth/defect//190.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//191.png",
+                "mask_path": "colonDB/ground_truth/defect//191.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//192.png",
+                "mask_path": "colonDB/ground_truth/defect//192.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//193.png",
+                "mask_path": "colonDB/ground_truth/defect//193.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//194.png",
+                "mask_path": "colonDB/ground_truth/defect//194.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//195.png",
+                "mask_path": "colonDB/ground_truth/defect//195.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//196.png",
+                "mask_path": "colonDB/ground_truth/defect//196.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//197.png",
+                "mask_path": "colonDB/ground_truth/defect//197.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//198.png",
+                "mask_path": "colonDB/ground_truth/defect//198.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//199.png",
+                "mask_path": "colonDB/ground_truth/defect//199.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//2.png",
+                "mask_path": "colonDB/ground_truth/defect//2.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//20.png",
+                "mask_path": "colonDB/ground_truth/defect//20.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//200.png",
+                "mask_path": "colonDB/ground_truth/defect//200.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//201.png",
+                "mask_path": "colonDB/ground_truth/defect//201.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//202.png",
+                "mask_path": "colonDB/ground_truth/defect//202.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//203.png",
+                "mask_path": "colonDB/ground_truth/defect//203.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//204.png",
+                "mask_path": "colonDB/ground_truth/defect//204.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//205.png",
+                "mask_path": "colonDB/ground_truth/defect//205.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//206.png",
+                "mask_path": "colonDB/ground_truth/defect//206.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//207.png",
+                "mask_path": "colonDB/ground_truth/defect//207.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//208.png",
+                "mask_path": "colonDB/ground_truth/defect//208.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//209.png",
+                "mask_path": "colonDB/ground_truth/defect//209.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//21.png",
+                "mask_path": "colonDB/ground_truth/defect//21.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//210.png",
+                "mask_path": "colonDB/ground_truth/defect//210.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//211.png",
+                "mask_path": "colonDB/ground_truth/defect//211.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//212.png",
+                "mask_path": "colonDB/ground_truth/defect//212.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//213.png",
+                "mask_path": "colonDB/ground_truth/defect//213.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//214.png",
+                "mask_path": "colonDB/ground_truth/defect//214.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//215.png",
+                "mask_path": "colonDB/ground_truth/defect//215.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//216.png",
+                "mask_path": "colonDB/ground_truth/defect//216.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//217.png",
+                "mask_path": "colonDB/ground_truth/defect//217.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//218.png",
+                "mask_path": "colonDB/ground_truth/defect//218.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//219.png",
+                "mask_path": "colonDB/ground_truth/defect//219.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//22.png",
+                "mask_path": "colonDB/ground_truth/defect//22.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//220.png",
+                "mask_path": "colonDB/ground_truth/defect//220.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//221.png",
+                "mask_path": "colonDB/ground_truth/defect//221.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//222.png",
+                "mask_path": "colonDB/ground_truth/defect//222.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//223.png",
+                "mask_path": "colonDB/ground_truth/defect//223.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//224.png",
+                "mask_path": "colonDB/ground_truth/defect//224.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//225.png",
+                "mask_path": "colonDB/ground_truth/defect//225.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//226.png",
+                "mask_path": "colonDB/ground_truth/defect//226.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//227.png",
+                "mask_path": "colonDB/ground_truth/defect//227.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//228.png",
+                "mask_path": "colonDB/ground_truth/defect//228.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//229.png",
+                "mask_path": "colonDB/ground_truth/defect//229.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//23.png",
+                "mask_path": "colonDB/ground_truth/defect//23.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//230.png",
+                "mask_path": "colonDB/ground_truth/defect//230.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//231.png",
+                "mask_path": "colonDB/ground_truth/defect//231.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//232.png",
+                "mask_path": "colonDB/ground_truth/defect//232.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//233.png",
+                "mask_path": "colonDB/ground_truth/defect//233.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//234.png",
+                "mask_path": "colonDB/ground_truth/defect//234.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//235.png",
+                "mask_path": "colonDB/ground_truth/defect//235.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//236.png",
+                "mask_path": "colonDB/ground_truth/defect//236.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//237.png",
+                "mask_path": "colonDB/ground_truth/defect//237.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//238.png",
+                "mask_path": "colonDB/ground_truth/defect//238.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//239.png",
+                "mask_path": "colonDB/ground_truth/defect//239.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//24.png",
+                "mask_path": "colonDB/ground_truth/defect//24.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//240.png",
+                "mask_path": "colonDB/ground_truth/defect//240.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//241.png",
+                "mask_path": "colonDB/ground_truth/defect//241.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//242.png",
+                "mask_path": "colonDB/ground_truth/defect//242.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//243.png",
+                "mask_path": "colonDB/ground_truth/defect//243.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//244.png",
+                "mask_path": "colonDB/ground_truth/defect//244.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//245.png",
+                "mask_path": "colonDB/ground_truth/defect//245.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//246.png",
+                "mask_path": "colonDB/ground_truth/defect//246.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//247.png",
+                "mask_path": "colonDB/ground_truth/defect//247.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//248.png",
+                "mask_path": "colonDB/ground_truth/defect//248.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//249.png",
+                "mask_path": "colonDB/ground_truth/defect//249.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//25.png",
+                "mask_path": "colonDB/ground_truth/defect//25.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//250.png",
+                "mask_path": "colonDB/ground_truth/defect//250.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//251.png",
+                "mask_path": "colonDB/ground_truth/defect//251.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//252.png",
+                "mask_path": "colonDB/ground_truth/defect//252.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//253.png",
+                "mask_path": "colonDB/ground_truth/defect//253.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//254.png",
+                "mask_path": "colonDB/ground_truth/defect//254.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//255.png",
+                "mask_path": "colonDB/ground_truth/defect//255.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//256.png",
+                "mask_path": "colonDB/ground_truth/defect//256.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//257.png",
+                "mask_path": "colonDB/ground_truth/defect//257.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//258.png",
+                "mask_path": "colonDB/ground_truth/defect//258.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//259.png",
+                "mask_path": "colonDB/ground_truth/defect//259.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//26.png",
+                "mask_path": "colonDB/ground_truth/defect//26.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//260.png",
+                "mask_path": "colonDB/ground_truth/defect//260.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//261.png",
+                "mask_path": "colonDB/ground_truth/defect//261.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//262.png",
+                "mask_path": "colonDB/ground_truth/defect//262.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//263.png",
+                "mask_path": "colonDB/ground_truth/defect//263.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//264.png",
+                "mask_path": "colonDB/ground_truth/defect//264.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//265.png",
+                "mask_path": "colonDB/ground_truth/defect//265.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//266.png",
+                "mask_path": "colonDB/ground_truth/defect//266.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//267.png",
+                "mask_path": "colonDB/ground_truth/defect//267.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//268.png",
+                "mask_path": "colonDB/ground_truth/defect//268.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//269.png",
+                "mask_path": "colonDB/ground_truth/defect//269.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//27.png",
+                "mask_path": "colonDB/ground_truth/defect//27.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//270.png",
+                "mask_path": "colonDB/ground_truth/defect//270.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//271.png",
+                "mask_path": "colonDB/ground_truth/defect//271.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//272.png",
+                "mask_path": "colonDB/ground_truth/defect//272.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//273.png",
+                "mask_path": "colonDB/ground_truth/defect//273.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//274.png",
+                "mask_path": "colonDB/ground_truth/defect//274.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//275.png",
+                "mask_path": "colonDB/ground_truth/defect//275.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//276.png",
+                "mask_path": "colonDB/ground_truth/defect//276.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//277.png",
+                "mask_path": "colonDB/ground_truth/defect//277.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//278.png",
+                "mask_path": "colonDB/ground_truth/defect//278.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//279.png",
+                "mask_path": "colonDB/ground_truth/defect//279.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//28.png",
+                "mask_path": "colonDB/ground_truth/defect//28.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//280.png",
+                "mask_path": "colonDB/ground_truth/defect//280.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//281.png",
+                "mask_path": "colonDB/ground_truth/defect//281.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//282.png",
+                "mask_path": "colonDB/ground_truth/defect//282.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//283.png",
+                "mask_path": "colonDB/ground_truth/defect//283.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//284.png",
+                "mask_path": "colonDB/ground_truth/defect//284.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//285.png",
+                "mask_path": "colonDB/ground_truth/defect//285.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//286.png",
+                "mask_path": "colonDB/ground_truth/defect//286.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//287.png",
+                "mask_path": "colonDB/ground_truth/defect//287.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//288.png",
+                "mask_path": "colonDB/ground_truth/defect//288.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//289.png",
+                "mask_path": "colonDB/ground_truth/defect//289.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//29.png",
+                "mask_path": "colonDB/ground_truth/defect//29.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//290.png",
+                "mask_path": "colonDB/ground_truth/defect//290.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//291.png",
+                "mask_path": "colonDB/ground_truth/defect//291.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//292.png",
+                "mask_path": "colonDB/ground_truth/defect//292.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//293.png",
+                "mask_path": "colonDB/ground_truth/defect//293.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//294.png",
+                "mask_path": "colonDB/ground_truth/defect//294.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//295.png",
+                "mask_path": "colonDB/ground_truth/defect//295.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//296.png",
+                "mask_path": "colonDB/ground_truth/defect//296.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//297.png",
+                "mask_path": "colonDB/ground_truth/defect//297.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//298.png",
+                "mask_path": "colonDB/ground_truth/defect//298.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//299.png",
+                "mask_path": "colonDB/ground_truth/defect//299.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//3.png",
+                "mask_path": "colonDB/ground_truth/defect//3.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//30.png",
+                "mask_path": "colonDB/ground_truth/defect//30.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//300.png",
+                "mask_path": "colonDB/ground_truth/defect//300.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//301.png",
+                "mask_path": "colonDB/ground_truth/defect//301.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//302.png",
+                "mask_path": "colonDB/ground_truth/defect//302.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//303.png",
+                "mask_path": "colonDB/ground_truth/defect//303.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//304.png",
+                "mask_path": "colonDB/ground_truth/defect//304.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//305.png",
+                "mask_path": "colonDB/ground_truth/defect//305.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//306.png",
+                "mask_path": "colonDB/ground_truth/defect//306.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//307.png",
+                "mask_path": "colonDB/ground_truth/defect//307.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//308.png",
+                "mask_path": "colonDB/ground_truth/defect//308.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//309.png",
+                "mask_path": "colonDB/ground_truth/defect//309.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//31.png",
+                "mask_path": "colonDB/ground_truth/defect//31.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//310.png",
+                "mask_path": "colonDB/ground_truth/defect//310.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//311.png",
+                "mask_path": "colonDB/ground_truth/defect//311.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//312.png",
+                "mask_path": "colonDB/ground_truth/defect//312.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//313.png",
+                "mask_path": "colonDB/ground_truth/defect//313.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//314.png",
+                "mask_path": "colonDB/ground_truth/defect//314.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//315.png",
+                "mask_path": "colonDB/ground_truth/defect//315.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//316.png",
+                "mask_path": "colonDB/ground_truth/defect//316.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//317.png",
+                "mask_path": "colonDB/ground_truth/defect//317.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//318.png",
+                "mask_path": "colonDB/ground_truth/defect//318.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//319.png",
+                "mask_path": "colonDB/ground_truth/defect//319.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//32.png",
+                "mask_path": "colonDB/ground_truth/defect//32.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//320.png",
+                "mask_path": "colonDB/ground_truth/defect//320.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//321.png",
+                "mask_path": "colonDB/ground_truth/defect//321.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//322.png",
+                "mask_path": "colonDB/ground_truth/defect//322.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//323.png",
+                "mask_path": "colonDB/ground_truth/defect//323.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//324.png",
+                "mask_path": "colonDB/ground_truth/defect//324.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//325.png",
+                "mask_path": "colonDB/ground_truth/defect//325.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//326.png",
+                "mask_path": "colonDB/ground_truth/defect//326.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//327.png",
+                "mask_path": "colonDB/ground_truth/defect//327.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//328.png",
+                "mask_path": "colonDB/ground_truth/defect//328.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//329.png",
+                "mask_path": "colonDB/ground_truth/defect//329.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//33.png",
+                "mask_path": "colonDB/ground_truth/defect//33.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//330.png",
+                "mask_path": "colonDB/ground_truth/defect//330.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//331.png",
+                "mask_path": "colonDB/ground_truth/defect//331.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//332.png",
+                "mask_path": "colonDB/ground_truth/defect//332.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//333.png",
+                "mask_path": "colonDB/ground_truth/defect//333.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//334.png",
+                "mask_path": "colonDB/ground_truth/defect//334.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//335.png",
+                "mask_path": "colonDB/ground_truth/defect//335.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//336.png",
+                "mask_path": "colonDB/ground_truth/defect//336.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//337.png",
+                "mask_path": "colonDB/ground_truth/defect//337.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//338.png",
+                "mask_path": "colonDB/ground_truth/defect//338.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//339.png",
+                "mask_path": "colonDB/ground_truth/defect//339.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//34.png",
+                "mask_path": "colonDB/ground_truth/defect//34.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//340.png",
+                "mask_path": "colonDB/ground_truth/defect//340.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//341.png",
+                "mask_path": "colonDB/ground_truth/defect//341.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//342.png",
+                "mask_path": "colonDB/ground_truth/defect//342.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//343.png",
+                "mask_path": "colonDB/ground_truth/defect//343.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//344.png",
+                "mask_path": "colonDB/ground_truth/defect//344.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//345.png",
+                "mask_path": "colonDB/ground_truth/defect//345.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//346.png",
+                "mask_path": "colonDB/ground_truth/defect//346.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//347.png",
+                "mask_path": "colonDB/ground_truth/defect//347.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//348.png",
+                "mask_path": "colonDB/ground_truth/defect//348.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//349.png",
+                "mask_path": "colonDB/ground_truth/defect//349.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//35.png",
+                "mask_path": "colonDB/ground_truth/defect//35.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//350.png",
+                "mask_path": "colonDB/ground_truth/defect//350.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//351.png",
+                "mask_path": "colonDB/ground_truth/defect//351.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//352.png",
+                "mask_path": "colonDB/ground_truth/defect//352.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//353.png",
+                "mask_path": "colonDB/ground_truth/defect//353.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//354.png",
+                "mask_path": "colonDB/ground_truth/defect//354.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//355.png",
+                "mask_path": "colonDB/ground_truth/defect//355.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//356.png",
+                "mask_path": "colonDB/ground_truth/defect//356.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//357.png",
+                "mask_path": "colonDB/ground_truth/defect//357.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//358.png",
+                "mask_path": "colonDB/ground_truth/defect//358.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//359.png",
+                "mask_path": "colonDB/ground_truth/defect//359.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//36.png",
+                "mask_path": "colonDB/ground_truth/defect//36.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//360.png",
+                "mask_path": "colonDB/ground_truth/defect//360.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//361.png",
+                "mask_path": "colonDB/ground_truth/defect//361.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//362.png",
+                "mask_path": "colonDB/ground_truth/defect//362.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//363.png",
+                "mask_path": "colonDB/ground_truth/defect//363.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//364.png",
+                "mask_path": "colonDB/ground_truth/defect//364.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//365.png",
+                "mask_path": "colonDB/ground_truth/defect//365.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//366.png",
+                "mask_path": "colonDB/ground_truth/defect//366.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//367.png",
+                "mask_path": "colonDB/ground_truth/defect//367.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//368.png",
+                "mask_path": "colonDB/ground_truth/defect//368.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//369.png",
+                "mask_path": "colonDB/ground_truth/defect//369.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//37.png",
+                "mask_path": "colonDB/ground_truth/defect//37.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//370.png",
+                "mask_path": "colonDB/ground_truth/defect//370.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//371.png",
+                "mask_path": "colonDB/ground_truth/defect//371.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//372.png",
+                "mask_path": "colonDB/ground_truth/defect//372.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//373.png",
+                "mask_path": "colonDB/ground_truth/defect//373.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//374.png",
+                "mask_path": "colonDB/ground_truth/defect//374.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//375.png",
+                "mask_path": "colonDB/ground_truth/defect//375.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//376.png",
+                "mask_path": "colonDB/ground_truth/defect//376.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//377.png",
+                "mask_path": "colonDB/ground_truth/defect//377.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//378.png",
+                "mask_path": "colonDB/ground_truth/defect//378.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//379.png",
+                "mask_path": "colonDB/ground_truth/defect//379.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//38.png",
+                "mask_path": "colonDB/ground_truth/defect//38.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//380.png",
+                "mask_path": "colonDB/ground_truth/defect//380.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//39.png",
+                "mask_path": "colonDB/ground_truth/defect//39.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//4.png",
+                "mask_path": "colonDB/ground_truth/defect//4.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//40.png",
+                "mask_path": "colonDB/ground_truth/defect//40.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//41.png",
+                "mask_path": "colonDB/ground_truth/defect//41.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//42.png",
+                "mask_path": "colonDB/ground_truth/defect//42.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//43.png",
+                "mask_path": "colonDB/ground_truth/defect//43.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//44.png",
+                "mask_path": "colonDB/ground_truth/defect//44.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//45.png",
+                "mask_path": "colonDB/ground_truth/defect//45.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//46.png",
+                "mask_path": "colonDB/ground_truth/defect//46.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//47.png",
+                "mask_path": "colonDB/ground_truth/defect//47.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//48.png",
+                "mask_path": "colonDB/ground_truth/defect//48.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//49.png",
+                "mask_path": "colonDB/ground_truth/defect//49.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//5.png",
+                "mask_path": "colonDB/ground_truth/defect//5.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//50.png",
+                "mask_path": "colonDB/ground_truth/defect//50.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//51.png",
+                "mask_path": "colonDB/ground_truth/defect//51.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//52.png",
+                "mask_path": "colonDB/ground_truth/defect//52.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//53.png",
+                "mask_path": "colonDB/ground_truth/defect//53.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//54.png",
+                "mask_path": "colonDB/ground_truth/defect//54.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//55.png",
+                "mask_path": "colonDB/ground_truth/defect//55.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//56.png",
+                "mask_path": "colonDB/ground_truth/defect//56.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//57.png",
+                "mask_path": "colonDB/ground_truth/defect//57.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//58.png",
+                "mask_path": "colonDB/ground_truth/defect//58.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//59.png",
+                "mask_path": "colonDB/ground_truth/defect//59.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//6.png",
+                "mask_path": "colonDB/ground_truth/defect//6.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//60.png",
+                "mask_path": "colonDB/ground_truth/defect//60.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//61.png",
+                "mask_path": "colonDB/ground_truth/defect//61.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//62.png",
+                "mask_path": "colonDB/ground_truth/defect//62.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//63.png",
+                "mask_path": "colonDB/ground_truth/defect//63.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//64.png",
+                "mask_path": "colonDB/ground_truth/defect//64.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//65.png",
+                "mask_path": "colonDB/ground_truth/defect//65.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//66.png",
+                "mask_path": "colonDB/ground_truth/defect//66.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//67.png",
+                "mask_path": "colonDB/ground_truth/defect//67.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//68.png",
+                "mask_path": "colonDB/ground_truth/defect//68.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//69.png",
+                "mask_path": "colonDB/ground_truth/defect//69.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//7.png",
+                "mask_path": "colonDB/ground_truth/defect//7.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//70.png",
+                "mask_path": "colonDB/ground_truth/defect//70.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//71.png",
+                "mask_path": "colonDB/ground_truth/defect//71.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//72.png",
+                "mask_path": "colonDB/ground_truth/defect//72.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//73.png",
+                "mask_path": "colonDB/ground_truth/defect//73.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//74.png",
+                "mask_path": "colonDB/ground_truth/defect//74.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//75.png",
+                "mask_path": "colonDB/ground_truth/defect//75.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//76.png",
+                "mask_path": "colonDB/ground_truth/defect//76.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//77.png",
+                "mask_path": "colonDB/ground_truth/defect//77.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//78.png",
+                "mask_path": "colonDB/ground_truth/defect//78.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//79.png",
+                "mask_path": "colonDB/ground_truth/defect//79.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//8.png",
+                "mask_path": "colonDB/ground_truth/defect//8.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//80.png",
+                "mask_path": "colonDB/ground_truth/defect//80.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//81.png",
+                "mask_path": "colonDB/ground_truth/defect//81.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//82.png",
+                "mask_path": "colonDB/ground_truth/defect//82.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//83.png",
+                "mask_path": "colonDB/ground_truth/defect//83.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//84.png",
+                "mask_path": "colonDB/ground_truth/defect//84.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//85.png",
+                "mask_path": "colonDB/ground_truth/defect//85.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//86.png",
+                "mask_path": "colonDB/ground_truth/defect//86.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//87.png",
+                "mask_path": "colonDB/ground_truth/defect//87.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//88.png",
+                "mask_path": "colonDB/ground_truth/defect//88.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//89.png",
+                "mask_path": "colonDB/ground_truth/defect//89.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//9.png",
+                "mask_path": "colonDB/ground_truth/defect//9.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//90.png",
+                "mask_path": "colonDB/ground_truth/defect//90.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//91.png",
+                "mask_path": "colonDB/ground_truth/defect//91.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//92.png",
+                "mask_path": "colonDB/ground_truth/defect//92.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//93.png",
+                "mask_path": "colonDB/ground_truth/defect//93.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//94.png",
+                "mask_path": "colonDB/ground_truth/defect//94.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//95.png",
+                "mask_path": "colonDB/ground_truth/defect//95.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//96.png",
+                "mask_path": "colonDB/ground_truth/defect//96.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//97.png",
+                "mask_path": "colonDB/ground_truth/defect//97.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//98.png",
+                "mask_path": "colonDB/ground_truth/defect//98.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            },
+            {
+                "img_path": "colonDB/test/defect//99.png",
+                "mask_path": "colonDB/ground_truth/defect//99.png",
+                "cls_name": "colon",
+                "specie_name": "",
+                "anomaly": 1
+            }
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears evenly pigmented with smooth surface.",
+            "The skin shows fine vellus hairs without disruption.",
+            "The skin displays uniform color and regular pore openings.",
+            "The skin has consistent texture and subtle follicular patterns.",
+            "The skin presents faint, symmetric freckling without sharp borders.",
+            "The skin appears hydrated with scattered microdroplets of sweat.",
+            "The skin shows mild, even erythema that blanches uniformly.",
+            "The skin displays intact stratum corneum and minimal flaking.",
+            "The skin has a stable, symmetric light-brown macule.",
+            "The skin presents regular network lines with even spacing.",
+            "The skin appears unbroken with no crust or scales.",
+            "The skin shows normal translucency with visible fine vessels.",
+            "The skin displays a clear hair follicle without plugging.",
+            "The skin has smooth contours and gradual tonal transitions.",
+            "The skin appears evenly lit with homogenous background pigmentation.",
+            "The skin shows soft shadowing consistent with normal relief.",
+            "The skin displays tiny sebaceous filaments along follicles.",
+            "The skin has unremarkable pores and subtle microfolds.",
+            "The skin presents faint vessel loops with regular pattern.",
+            "The skin appears hairless except for one fine filament."
+        ],
+        "Abnormal": [
+            "The skin shows irregular brown blotches with smudged borders.",
+            "The skin displays asymmetrical pigmentation with multiple shades.",
+            "The skin has variegated tan patches and focal dark clumps.",
+            "The skin presents atypical network lines breaking abruptly.",
+            "The skin appears mottled with unevenly distributed brown areas.",
+            "The skin shows irregular globules surrounding pale structureless zones.",
+            "The skin displays angulated borders and diffuse pigmentation.",
+            "The skin has scattered gray dots within brown background.",
+            "The skin presents focal erosion with adjacent crusting.",
+            "The skin appears ulcerated with serous exudate pooling superficially.",
+            "The skin shows telangiectatic vessels crossing irregular pigment.",
+            "The skin displays a notched, asymmetric pigmented macule.",
+            "The skin has thick adherent scales over erythematous patch.",
+            "The skin presents clustered pustules around inflamed follicles.",
+            "The skin appears fissured with linear cracking and bleeding points.",
+            "The skin shows pearly papule with rolled, translucent edge.",
+            "The skin displays satellite erythematous papules around central plaque.",
+            "The skin has targetoid lesion with concentric color zones.",
+            "The skin presents purpura with nonblanching violaceous spots.",
+            "The skin appears lichenified with exaggerated skin markings."
+        ]
+    }
+}

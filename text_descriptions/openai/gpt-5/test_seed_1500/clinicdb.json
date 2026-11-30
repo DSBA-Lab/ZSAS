@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon shows smooth mucosa with concentric glistening folds.",
+            "The colon displays a clean lumen with symmetric haustral rings.",
+            "The colon appears lubricated, with intact folds and uniform caliber.",
+            "The colon contains clear fluid and evenly spaced circular folds.",
+            "The colon presents smooth walls lacking nodules or protrusions.",
+            "The colon shows a patent lumen with gentle spiral turns.",
+            "The colon reveals glossy mucosa and continuous luminal contour.",
+            "The colon has thin mucosal folds without irregular elevations.",
+            "The colon displays subtle vascular markings beneath smooth mucosa.",
+            "The colon appears well insufflated, maintaining an open central lumen.",
+            "The colon shows gentle haustrations and a dry, debris-free passage.",
+            "The colon exhibits uniform wall thickness with unbroken mucosal sheen.",
+            "The colon demonstrates regular rings guiding toward the dark lumen.",
+            "The colon walls appear pliable with consistent circular symmetry.",
+            "The colon contains minor bubbles over otherwise smooth folds.",
+            "The colon shows glistening mucosa reflecting endoscopic light evenly.",
+            "The colon lumen remains centered with uninterrupted mucosal lines.",
+            "The colon reveals smooth flexures without focal deformities.",
+            "The colon shows gradual tapering with no abrupt angulations.",
+            "The colon displays faint mucosal folds curving into the depth."
+        ],
+        "Abnormal": [
+            "The colon shows a pedunculated polyp protruding from a fold.",
+            "The colon displays multiple sessile polyps carpeting the mucosa.",
+            "The colon contains fresh red blood pooling within lumen.",
+            "The colon reveals ulcerated patches with fibrinous exudate.",
+            "The colon shows circumferential narrowing with a pinhole lumen.",
+            "The colon has irregular nodular masses distorting the wall.",
+            "The colon demonstrates diffuse edema with granular, swollen folds.",
+            "The colon exhibits yellow pseudomembranous plaques along the mucosa.",
+            "The colon shows linear erosions with adherent clotted blood.",
+            "The colon displays purulent secretions coating the mucosal surface.",
+            "The colon reveals a foreign body lodged in the lumen.",
+            "The colon contains impacted stool obstructing further passage.",
+            "The colon shows active bleeding from a visible vessel.",
+            "The colon demonstrates cobblestoned mucosa with deep intersecting fissures.",
+            "The colon displays friable mucosa with spontaneous oozing blood.",
+            "The colon has dark necrotic areas interrupting normal sheen.",
+            "The colon reveals bluish venous lakes under thinned mucosa.",
+            "The colon shows an annular mass creating asymmetric lumen.",
+            "The colon exhibits mucosal tears with trailing flaps and blood.",
+            "The colon displays scattered diverticular openings along the wall."
+        ]
+    }
+}

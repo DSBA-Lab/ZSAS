@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth and evenly colored.",
+            "The skin shows fine vellus hairs without interruption.",
+            "The skin displays a uniform light pink tone.",
+            "The skin has a single symmetric light-brown mole.",
+            "The skin presents a round mole with sharp edges.",
+            "The skin exhibits consistent pore size across the area.",
+            "The skin shows faint freckles evenly spaced.",
+            "The skin appears hydrated with minimal surface texture.",
+            "The skin reveals intact follicles with straight hair shafts.",
+            "The skin demonstrates a homogeneous tan macule centrally.",
+            "The skin shows a light brown evenly pigmented spot.",
+            "The skin maintains uninterrupted epidermal pattern without scaling.",
+            "The skin appears hair-bearing with natural curvature.",
+            "The skin shows a clear regular pigment network.",
+            "The skin reflects light uniformly across its surface.",
+            "The skin presents minimal visible vessels or redness.",
+            "The skin displays well-defined lines of cleavage.",
+            "The skin shows no crusts, erosions, or fissures.",
+            "The skin exhibits evenly distributed fine pigmentation granules.",
+            "The skin looks supple with mild physiologic gloss."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark-brown asymmetrical patch.",
+            "The skin exhibits variegated pigmentation with a central pale area.",
+            "The skin presents a lesion with uneven, blurred borders.",
+            "The skin reveals a pigmented network with abrupt cutoff.",
+            "The skin shows streaks extending beyond the lesion margin.",
+            "The skin demonstrates multiple shades of brown and black.",
+            "The skin displays focal dots and globules irregularly scattered.",
+            "The skin has a central depression with peripheral pigmentation.",
+            "The skin shows overlying hairs trapped within the lesion.",
+            "The skin appears erythematous around a darkly pigmented patch.",
+            "The skin presents surface crusting over a pigmented area.",
+            "The skin displays peripheral scalloping and indistinct edges.",
+            "The skin exhibits peppering with blue-gray granules centrally.",
+            "The skin shows irregular radial streaming at the periphery.",
+            "The skin reveals ulceration with a small hemorrhagic crust.",
+            "The skin demonstrates a raised nodule beneath a dark patch.",
+            "The skin appears scaly with flaking over hyperpigmentation.",
+            "The skin shows telangiectatic vessels crossing the lesion surface.",
+            "The skin presents asymmetric color distribution with dark clods.",
+            "The skin displays notched borders and an irregular outline."
+        ]
+    }
+}

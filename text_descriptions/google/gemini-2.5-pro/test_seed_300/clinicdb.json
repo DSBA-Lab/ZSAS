@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon has a smooth and glistening mucosal surface.",
+            "The colon shows a normal, visible vascular pattern.",
+            "The colon lumen is patent without any obstruction.",
+            "The colon displays well-defined and regular haustral folds.",
+            "The colon mucosa appears uniformly pink and intact.",
+            "The colon presents a clean and well-prepared interior.",
+            "The colon reveals a healthy and unremarkable appearance.",
+            "The colon contains a small amount of clear liquid.",
+            "The colon exhibits a fine and regular capillary network.",
+            "The colon wall is distensible and without rigidity.",
+            "The colon shows characteristic semilunar folds throughout.",
+            "The colon surface reflects the endoscope light evenly.",
+            "The colon appears uniformly pink with normal vascularity.",
+            "The colon demonstrates a patent and unobstructed central lumen.",
+            "The colon has intact mucosa covering all visible folds.",
+            "The colon is completely free of any abnormal growths.",
+            "The colon shows a typical and healthy internal structure.",
+            "The colon presents without evidence of mucosal breaks.",
+            "The colon has a normal caliber and consistent diameter.",
+            "The colon lining is smooth between haustral indentations."
+        ],
+        "Abnormal": [
+            "The colon reveals a large, sessile polypoid lesion.",
+            "The colon mucosa is severely inflamed and friable.",
+            "The colon shows multiple diverticular openings in the wall.",
+            "The colon has a large, ulcerated, fungating mass.",
+            "The colon displays diffuse erythema and mucosal erosions.",
+            "The colon presents with an actively bleeding vascular lesion.",
+            "The colon lumen is narrowed by a circumferential stricture.",
+            "The colon contains a significant amount of fresh blood.",
+            "The colon is covered in yellowish pseudomembranous plaques.",
+            "The colon exhibits a large, dark, adherent blood clot.",
+            "The colon shows a small pedunculated polyp on a stalk.",
+            "The colon has a segment of deeply ulcerated mucosa.",
+            "The colon displays a tortuous and dilated blood vessel.",
+            "The colon wall is thickened with a loss of haustra.",
+            "The colon contains thick, purulent fluid within the lumen.",
+            "The colon shows a solitary, large, deep-based ulcer.",
+            "The colon reveals multiple flat, reddish mucosal patches.",
+            "The colon has an area of abnormal cobblestone appearance.",
+            "The colon lumen is obstructed by a malignant-appearing tumor.",
+            "The colon displays patchy inflammation with clear skip lesions."
+        ]
+    }
+}

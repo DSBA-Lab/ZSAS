@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon displays smooth mucosal surface with uniform light reflection.",
+            "The colon shows gentle folds and consistent pinkish hue throughout.",
+            "The colon exhibits normal vascular pattern without visible lesions.",
+            "The colon has a clear lumen with no obstructions or irregularities.",
+            "The colon presents with intact mucosa and subtle haustral markings.",
+            "The colon demonstrates regular contour and even surface texture.",
+            "The colon reveals well-defined folds and no signs of inflammation.",
+            "The colon appears healthy with mild mucosal undulations.",
+            "The colon shows normal peristalsis and clear visualization of wall.",
+            "The colon has a clean lumen with no foreign bodies or debris.",
+            "The colon exhibits typical haustral pattern without distortion.",
+            "The colon displays uniform coloration and no mucosal breaks.",
+            "The colon shows intact epithelium with no ulcerations or erosions.",
+            "The colon presents with mild mucosal shine and no bleeding.",
+            "The colon reveals normal anatomical structure with no polyps.",
+            "The colon has a smooth, glistening surface with no nodules.",
+            "The colon shows consistent lighting and no areas of discoloration.",
+            "The colon displays gentle curvature and no abrupt transitions.",
+            "The colon exhibits normal translucency and even illumination.",
+            "The colon appears free of secretions and has clear visibility."
+        ],
+        "Abnormal": [
+            "The colon shows a raised, irregular lesion with uneven surface.",
+            "The colon exhibits a dark, ulcerated area with defined borders.",
+            "The colon displays a polypoid growth projecting into the lumen.",
+            "The colon has a focal area of mucosal erosion and bleeding.",
+            "The colon reveals a large, nodular mass disrupting normal folds.",
+            "The colon shows a circular defect with surrounding redness.",
+            "The colon exhibits thickened mucosa with loss of haustral pattern.",
+            "The colon displays a whitish, exudative patch on the wall.",
+            "The colon has a narrow lumen with apparent stricture formation.",
+            "The colon reveals a friable area with easy bleeding on contact.",
+            "The colon shows a distorted contour with abrupt angularity.",
+            "The colon exhibits a patchy, granular mucosal surface.",
+            "The colon displays a circumferential lesion with edematous edges.",
+            "The colon has a dark, non-reflective area suggesting necrosis.",
+            "The colon reveals a protruding mass with central ulceration.",
+            "The colon shows irregular, jagged folds and mucosal disruption.",
+            "The colon exhibits a localized area of discoloration and swelling.",
+            "The colon displays a crater-like defect with raised margins.",
+            "The colon has a translucent, cystic structure on the mucosa.",
+            "The colon reveals multiple small nodules scattered across surface."
+        ]
+    }
+}

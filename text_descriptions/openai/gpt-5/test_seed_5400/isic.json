@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light pink tones.",
+            "The skin shows fine vellus hairs across pale surface.",
+            "The skin displays evenly distributed pores without visible blockage.",
+            "The skin has a small, symmetrical tan nevus.",
+            "The skin presents consistent texture without raised areas.",
+            "The skin shows faint, regular vascular blush beneath surface.",
+            "The skin looks hydrated with slight natural sheen.",
+            "The skin demonstrates uniform pigmentation around hair follicles.",
+            "The skin reveals smooth margins around tiny freckle.",
+            "The skin exhibits soft, consistent color gradation throughout.",
+            "The skin shows intact epidermis without scaliness.",
+            "The skin appears evenly lit, with no discoloration patches.",
+            "The skin has a round, sharply bordered mole.",
+            "The skin displays minimal hair growth and smooth tone.",
+            "The skin maintains even surface without crusts.",
+            "The skin presents fine, branching vessels of normal pattern.",
+            "The skin appears clean with consistent pore size.",
+            "The skin shows a homogenous light cream background.",
+            "The skin reveals unbroken surface with gentle microfolds.",
+            "The skin features a single hair crossing smoothly."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, darkly variegated macule.",
+            "The skin presents asymmetric borders around pigmented lesion.",
+            "The skin displays a crusted, oozing erosive patch.",
+            "The skin has a bleeding point within mole.",
+            "The skin exhibits multiple petechiae scattered across surface.",
+            "The skin reveals a tense, fluid-filled blister.",
+            "The skin shows yellow discoloration with waxy plaques.",
+            "The skin presents deep fissures with surrounding erythema.",
+            "The skin displays purplish ecchymosis spreading irregularly.",
+            "The skin has clustered pustules with inflamed rims.",
+            "The skin exhibits ulceration exposing moist underlying tissue.",
+            "The skin shows serpiginous tracks with erythematous edges.",
+            "The skin presents a targetoid lesion with dusky center.",
+            "The skin reveals widespread scaling with flaky debris.",
+            "The skin displays satellite papules around an erythematous plaque.",
+            "The skin has irregular streaks radiating from mole.",
+            "The skin shows necrotic center with black eschar.",
+            "The skin presents netlike violaceous mottling throughout.",
+            "The skin exhibits pronounced edema with pitting impression.",
+            "The skin reveals ridged keloid scar with shiny surface."
+        ]
+    }
+}

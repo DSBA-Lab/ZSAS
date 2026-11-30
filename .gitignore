@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# outputs and downloaded weights
+results/
+weights/
+*.pth
+*.pt
+*.safetensors
+
+# paper sources and archives
+*.pdf
+*.tex
+*.bib
+*.bbl
+*.zip
+
+# datasets (only the released meta.json files are tracked)
+data/*
+!data/meta/

@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon wall appears smooth and pink in color.",
+            "The colon mucosa shows a healthy and glistening texture.",
+            "The colon lining exhibits a uniform and pale pink hue.",
+            "The colon surface is clear of any visible growths.",
+            "The colon folds appear regular and well defined here.",
+            "The colon lumen is open and free of obstructions.",
+            "The colon wall displays a normal vascular pattern throughout.",
+            "The colon mucosa is moist and lacks any inflammation.",
+            "The colon lining shows no signs of tissue erosion.",
+            "The colon surface appears clean and healthy in view.",
+            "The colon folds are spaced evenly along the wall.",
+            "The colon wall is smooth without any irregular bumps.",
+            "The colon mucosa maintains a consistent pinkish red tone.",
+            "The colon interior shows a healthy and clear passage.",
+            "The colon lining is intact with no visible ulcers.",
+            "The colon wall reflects light in a uniform manner.",
+            "The colon surface is free of any abnormal polyps.",
+            "The colon mucosa appears soft and naturally lubricated here.",
+            "The colon folds are supple and look visually normal.",
+            "The colon lining shows a standard mucosal vascular network."
+        ],
+        "Abnormal": [
+            "The colon wall contains a small rounded fleshy polyp.",
+            "The colon mucosa shows a raised nodule on the surface.",
+            "The colon lining exhibits a localized area of swelling.",
+            "The colon surface has a small protruding abnormal growth.",
+            "The colon wall displays an irregular rounded mucosal lump.",
+            "The colon mucosa is interrupted by a small polypoid mass.",
+            "The colon lining shows a distinct raised pinkish nodule.",
+            "The colon surface features a small abnormal tissue protrusion.",
+            "The colon wall contains a solitary rounded mucosal lesion.",
+            "The colon mucosa displays an unexpected raised growth area.",
+            "The colon lining has a small polyp attached to it.",
+            "The colon surface shows a focal area of protrusion.",
+            "The colon wall exhibits a small fleshy mucosal bump.",
+            "The colon mucosa contains a discrete rounded abnormal mass.",
+            "The colon lining is marred by a small polyp growth.",
+            "The colon surface shows an irregular rounded tissue protrusion.",
+            "The colon wall displays a small raised mucosal nodule.",
+            "The colon mucosa exhibits a small focal polypoid lesion.",
+            "The colon lining shows a distinct raised fleshy growth.",
+            "The colon surface has a small round mucosal abnormality."
+        ]
+    }
+}

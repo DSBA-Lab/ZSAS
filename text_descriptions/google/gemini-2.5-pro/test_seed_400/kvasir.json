@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon has a smooth, pink, and glistening mucosal surface.",
+            "The colon shows a normal and clearly visible vascular pattern.",
+            "The colon exhibits clean, well-defined, and uniform haustral folds.",
+            "The colon lumen is patent and entirely free of any lesions.",
+            "The colon mucosa appears healthy with no signs of inflammation.",
+            "The colon is well-insufflated, revealing its normal circular folds.",
+            "The colon displays a normal light reflex from the mucosal surface.",
+            "The colon lining is intact without any breaks or erosions.",
+            "The colon shows a uniformly pale pink and healthy appearance.",
+            "The colon presents with a regular and symmetric fold pattern.",
+            "The colon surface is moist and covered with minimal clear mucus.",
+            "The colon appears entirely unremarkable throughout the visualized segment.",
+            "The colon demonstrates normal architecture without any distortion.",
+            "The colon shows thin, branching submucosal vessels clearly.",
+            "The colon has a soft and pliable appearance on insufflation.",
+            "The colon lumen is clean with no residual stool or fluid.",
+            "The colon shows a consistently healthy mucosal color and texture.",
+            "The colon folds are symmetrical and move with peristalsis.",
+            "The colon presents a completely normal endoscopic examination.",
+            "The colon lacks any evidence of swelling, redness, or ulceration."
+        ],
+        "Abnormal": [
+            "The colon displays a raised lesion with a pitted surface.",
+            "The colon shows a polypoid mass with central ulceration and bleeding.",
+            "The colon has an erythematous lesion with a lacy pattern.",
+            "The colon exhibits a large, sessile polyp with abnormal vasculature.",
+            "The colon reveals a friable mucosal surface that bleeds easily.",
+            "The colon presents with a large, fungating and ulcerated mass.",
+            "The colon shows diffuse inflammation and complete loss of vascularity.",
+            "The colon contains a tumorous growth causing luminal narrowing.",
+            "The colon has a mucosal lesion with a granular surface texture.",
+            "The colon exhibits multiple scattered diverticular openings along its wall.",
+            "The colon is covered in thick, purulent, and yellowish exudate.",
+            "The colon displays a solitary, deep, and crater-like ulcer.",
+            "The colon shows a flat, erythematous patch with irregular borders.",
+            "The colon has a large mass with a nodular surface.",
+            "The colon reveals a lesion with a distinct brain-like gyral pattern.",
+            "The colon presents with active bleeding from a visible vessel.",
+            "The colon is severely strictured, preventing passage of the endoscope.",
+            "The colon mucosa shows cobblestoning and linear ulcerations.",
+            "The colon has a large, carpet-like lesion covering the surface.",
+            "The colon displays a bulging submucosal lesion under normal mucosa."
+        ]
+    }
+}

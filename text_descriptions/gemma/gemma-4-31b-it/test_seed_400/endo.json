@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon wall appears smooth and pale pink in color.",
+            "The colon lining shows a healthy and glistening mucosal surface.",
+            "The colon lumen is open and free of any obstructions.",
+            "The colon folds are evenly spaced and have soft edges.",
+            "The colon mucosa displays a normal network of small vessels.",
+            "The colon interior looks clean with a moist surface texture.",
+            "The colon wall maintains a consistent and healthy pink hue.",
+            "The colon folds are thin and pliable throughout the view.",
+            "The colon surface is smooth without any visible growth patterns.",
+            "The colon lumen is clear and allows for easy visibility.",
+            "The colon lining is intact with no signs of inflammation.",
+            "The colon mucosa reflects light uniformly across the entire surface.",
+            "The colon wall is soft and exhibits a natural elasticity.",
+            "The colon folds are well-defined and symmetric in their shape.",
+            "The colon interior is void of any unusual mass formations.",
+            "The colon lining shows a healthy distribution of blood vessels.",
+            "The colon surface is moist and free of any lesions.",
+            "The colon lumen shows no narrowing or abnormal wall thickening.",
+            "The colon wall is smooth and pale in the image.",
+            "The colon mucosa is healthy with a glossy overall appearance."
+        ],
+        "Abnormal": [
+            "The colon wall features a large protruding reddish polypoid mass.",
+            "The colon mucosa shows a bumpy and irregular surface growth.",
+            "The colon lumen is partially obstructed by a fleshy growth.",
+            "The colon lining contains a rounded mass with irregular vessels.",
+            "The colon wall displays a raised lesion with a lobulated shape.",
+            "The colon surface exhibits a fleshy tumor protruding into lumen.",
+            "The colon mucosa shows an abnormal growth with varied coloring.",
+            "The colon lumen is narrowed by a prominent abnormal mass.",
+            "The colon wall has a distinct protruding polyp with redness.",
+            "The colon lining reveals a large irregular growth on wall.",
+            "The colon surface is disrupted by a bulging flesh mass.",
+            "The colon mucosa displays a nodular mass with white highlights.",
+            "The colon lumen contains a large protruding abnormal tissue growth.",
+            "The colon wall shows a fleshy mass with a granular texture.",
+            "The colon lining has a protruding lesion with an uneven surface.",
+            "The colon surface exhibits a large red polypoid abnormal growth.",
+            "The colon mucosa is deformed by a large bulging mass.",
+            "The colon lumen is constricted by a fleshy wall growth.",
+            "The colon wall contains a protruding mass with irregular borders.",
+            "The colon lining shows a rounded fleshy tumor in view."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform pale complexion.",
+            "The skin shows fine vellus hairs without irritation.",
+            "The skin displays a small symmetrical light-brown mole.",
+            "The skin has evenly spaced, faint freckles.",
+            "The skin exhibits consistent texture and color throughout.",
+            "The skin presents minimal pores and natural sheen.",
+            "The skin shows a clear, unbroken epidermal surface.",
+            "The skin demonstrates uniform pigmentation without focal spots.",
+            "The skin appears supple with no visible flakes.",
+            "The skin reveals stable, regular hair follicle openings.",
+            "The skin displays a sharply bordered, single-tone nevus.",
+            "The skin shows evenly colored tan macule centrally.",
+            "The skin appears uniformly hydrated under soft lighting.",
+            "The skin maintains consistent tone across the field.",
+            "The skin exhibits mild, symmetrical pink background hue.",
+            "The skin displays intact lines and normal creases.",
+            "The skin shows a flat, circular, even-brown spot.",
+            "The skin appears clean without crusts or scales.",
+            "The skin demonstrates subtle follicles and no discoloration.",
+            "The skin presents homogeneous light coloration and smoothness."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark-brown starburst lesion.",
+            "The skin displays asymmetric borders with jagged projections.",
+            "The skin presents variegated pigmentation with black and tan areas.",
+            "The skin reveals a blurred, poorly defined lesion edge.",
+            "The skin exhibits radial streaks surrounding a central blotch.",
+            "The skin shows a dark focus with irregular spokes.",
+            "The skin displays multiple shades within one small patch.",
+            "The skin presents a crusted area with attached scale.",
+            "The skin demonstrates pinpoint bleeding around a pigmented lesion.",
+            "The skin appears erythematous surrounding the central dark lesion.",
+            "The skin reveals an ulcerated center within a mole.",
+            "The skin shows blue-white veil over pigmented area.",
+            "The skin displays irregular network lines and clods.",
+            "The skin exhibits peripheral dots and globules unevenly arranged.",
+            "The skin presents scaliness with fissures and superficial cracks.",
+            "The skin shows purplish ecchymosis adjacent to lighter tissue.",
+            "The skin appears mottled with reticular violaceous patterns.",
+            "The skin demonstrates scattered petechiae on a pale background.",
+            "The skin reveals a raised nodule with central erosion.",
+            "The skin displays hypopigmented patch with sharply demarcated border."
+        ]
+    }
+}

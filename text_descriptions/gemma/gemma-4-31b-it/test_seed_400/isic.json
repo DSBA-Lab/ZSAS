@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with a consistent light peach tone.",
+            "The skin shows a uniform texture without any visible lesions.",
+            "The skin has a natural glow and a smooth surface.",
+            "The skin displays a healthy and consistent pale pink color.",
+            "The skin is clear with no signs of inflammation present.",
+            "The skin looks soft and possesses a regular surface pattern.",
+            "The skin is free of any spots or discoloration patterns.",
+            "The skin appears hydrated with a seamless and smooth appearance.",
+            "The skin shows no redness or irritation on the surface.",
+            "The skin maintains a steady color across the entire area.",
+            "The skin is smooth and lacks any raised skin markers.",
+            "The skin surface is clear and lacks any visible growths.",
+            "The skin has a normal texture with no apparent scaling.",
+            "The skin appears healthy with a subtle and natural sheen.",
+            "The skin shows no signs of bruising or skin breaks.",
+            "The skin is smooth and has a consistent pigment distribution.",
+            "The skin looks clear with no visible vascular patterns present.",
+            "The skin displays a normal and healthy epidermal surface layer.",
+            "The skin is soft and devoid of any abnormal bumps.",
+            "The skin appears clear with a healthy and natural tone."
+        ],
+        "Abnormal": [
+            "The skin has a single brown oval pigmented lesion center.",
+            "The skin shows a dark brown spot with irregular edges.",
+            "The skin displays a concentrated area of brown skin pigment.",
+            "The skin features a circular brown patch on the surface.",
+            "The skin contains a small isolated brown pigmented skin growth.",
+            "The skin has a brown spot with uneven color distribution.",
+            "The skin shows a dark brown lesion against pale skin.",
+            "The skin features a distinct brown macule on the surface.",
+            "The skin displays a localized area of dark brown pigmentation.",
+            "The skin has a brown spot with a blurred border.",
+            "The skin shows a pigmented brown lesion in the center.",
+            "The skin features a dark spot with an oval shape.",
+            "The skin contains a brown patch with varied color tones.",
+            "The skin shows a distinct brown mark on the surface.",
+            "The skin displays a small dark brown spot of pigment.",
+            "The skin has a brown lesion with a smooth edge.",
+            "The skin features a dark pigmented area on the surface.",
+            "The skin shows a brown spot against a light background.",
+            "The skin displays a solitary brown lesion of varying depth.",
+            "The skin has a concentrated brown spot on the epidermis."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth, evenly colored, with fine hairs.",
+            "The skin shows a symmetrical mole with uniform brown.",
+            "The skin surface appears intact, without visible lesions or discoloration.",
+            "The skin has evenly spaced pores and consistent texture.",
+            "The skin displays faint freckles distributed evenly across area.",
+            "The skin presents a round mole with sharp borders.",
+            "The skin shows thin, straight hairs crossing pale background.",
+            "The skin exhibits a uniform pink tone without patchiness.",
+            "The skin looks supple with normal light surface sheen.",
+            "The skin reveals a flat, evenly pigmented lentigo.",
+            "The skin shows a clear hair follicle opening pattern.",
+            "The skin has a small, symmetric tan macule.",
+            "The skin displays consistent color from center to edge.",
+            "The skin presents smooth borders around a light mole.",
+            "The skin appears evenly hydrated with minimal surface lines.",
+            "The skin shows stable pigment network with regular spacing.",
+            "The skin features a homogeneous brown nevus without streaks.",
+            "The skin displays a well-defined circular freckle.",
+            "The skin has no crusting, oozing, or scaling.",
+            "The skin reveals uniform vascular blush without focal dilation."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular brown patch with variegated colors.",
+            "The skin displays asymmetric borders around a dark macule.",
+            "The skin presents a lesion with blurred, uneven edges.",
+            "The skin exhibits central pallor within a pigmented area.",
+            "The skin has scattered streaks radiating from brown lesion.",
+            "The skin reveals a crusted papule with surrounding erythema.",
+            "The skin shows multiple hues, including black and tan.",
+            "The skin presents a bleeding point on raised plaque.",
+            "The skin exhibits ulceration with yellow exudate at center.",
+            "The skin shows irregular network interruption and amorphous pigmentation.",
+            "The skin reveals a jagged edge with peripheral dots.",
+            "The skin has a nodular lesion casting uneven shadows.",
+            "The skin displays serpentine vessels crossing a dark patch.",
+            "The skin shows a fissure splitting a rough plaque.",
+            "The skin presents clustered vesicles with clear fluid.",
+            "The skin exhibits thick scaling with adherent white flakes.",
+            "The skin has purpuric spots scattered irregularly across.",
+            "The skin shows a pearly papule with surface telangiectasia.",
+            "The skin reveals excoriations with dried linear crusts.",
+            "The skin presents a wart with rough keratotic surface."
+        ]
+    }
+}

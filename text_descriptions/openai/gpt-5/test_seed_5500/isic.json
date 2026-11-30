@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with even tone and pores.",
+            "The skin shows fine vellus hairs and uniform color.",
+            "The skin has a single symmetric light-brown mole.",
+            "The skin displays consistent texture without visible lesions.",
+            "The skin is evenly pigmented with soft surface lines.",
+            "The skin shows subtle follicles and faint physiologic creases.",
+            "The skin has a round, sharply bordered tan freckle.",
+            "The skin appears hydrated with minimal surface dryness.",
+            "The skin is flat, intact, and evenly illuminated.",
+            "The skin shows gentle sheen and unbroken epidermal pattern.",
+            "The skin has tiny pores and scattered light freckles.",
+            "The skin displays smooth contour with no raised areas.",
+            "The skin is uniformly colored with regular fine lines.",
+            "The skin shows a flat, homogeneous brown macule.",
+            "The skin has faint hair shafts crossing evenly.",
+            "The skin appears supple with symmetrical pigmentation.",
+            "The skin shows normal vascular blush without focal redness.",
+            "The skin is intact with continuous epidermal ridges.",
+            "The skin has a neatly circumscribed circular mole.",
+            "The skin appears calm with no crusts or scales."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark mole with variegated colors.",
+            "The skin has a jagged, poorly defined brown lesion.",
+            "The skin displays asymmetric borders around a dark macule.",
+            "The skin is reddened with scattered inflamed papules.",
+            "The skin shows crusted erosion with surrounding erythema.",
+            "The skin has a bleeding spot over a pigmented patch.",
+            "The skin presents a raised nodule with shiny surface.",
+            "The skin shows peeling scales and focal fissures.",
+            "The skin is swollen with pitting indentations on pressure.",
+            "The skin reveals clustered vesicles on an erythematous base.",
+            "The skin shows a central ulcer with undermined edges.",
+            "The skin has widespread petechiae forming pinpoint red dots.",
+            "The skin displays reticulated purplish mottling across the area.",
+            "The skin is diffusely yellow with generalized discoloration.",
+            "The skin shows depigmented patches with sharp contrast.",
+            "The skin has prominent telangiectasia forming spiderlike vessels.",
+            "The skin displays a thick keloid scar with shiny surface.",
+            "The skin is cyanotic with bluish, cool-appearing tone.",
+            "The skin shows lichenified plaques with exaggerated lines.",
+            "The skin has irregular black dots within a brown patch."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a small, uniformly brown, circular lesion.",
+            "The skin has a smooth texture and even pigmentation.",
+            "The skin presents a symmetric nevus with a sharp border.",
+            "The skin displays a light tan color with fine hairs.",
+            "The skin contains a lesion with a regular pigment network.",
+            "The skin is clear with no visible lesions or discoloration.",
+            "The skin exhibits a symmetrical mole of a single color.",
+            "The skin appears intact with consistent surface characteristics.",
+            "The skin's mole has a well-defined and regular perimeter.",
+            "The skin shows a common nevus with uniform brown pigmentation.",
+            "The skin has a homogenous appearance and a soft texture.",
+            "The skin reveals a lesion with a typical reticular pattern.",
+            "The skin is unblemished and consistent in its light tone.",
+            "The skin presents with a small, flat, evenly colored macule.",
+            "The skin's surface is smooth with normal skin lines.",
+            "The skin lesion is round with a uniform light brown shade.",
+            "The skin displays a benign-appearing mole with clear edges.",
+            "The skin texture is even, with visible pores present.",
+            "The skin has a small, stable, and symmetric brown spot.",
+            "The skin shows a typical nevus without any suspicious features."
+        ],
+        "Abnormal": [
+            "The skin lesion has an irregular and blotchy pigment network.",
+            "The skin displays a lesion with multiple shades of brown.",
+            "The skin shows a nevus with an asymmetrical, irregular shape.",
+            "The skin presents a lesion with a blurred, indistinct border.",
+            "The skin has a large, multicolored, and asymmetrical patch.",
+            "The skin reveals a central crusted area with surrounding redness.",
+            "The skin lesion exhibits peripheral streaks and radial streaming.",
+            "The skin shows ulceration and bleeding from the pigmented lesion.",
+            "The skin displays irregular black and brown dots and globules.",
+            "The skin has a nodular lesion with a blue-white veil.",
+            "The skin's mole shows areas of scar-like depigmentation.",
+            "The skin surface is scaly, with flaking and inflammation.",
+            "The skin lesion's pigment network abruptly cuts off at the periphery.",
+            "The skin shows a dark black lesion with notched borders.",
+            "The skin presents a lesion with chaotic colors and structures.",
+            "The skin has a shiny papule with visible blood vessels.",
+            "The skin displays a large lesion with varying brown tones.",
+            "The skin lesion possesses an eccentric, darker peripheral pigmentation.",
+            "The skin's border is scalloped and fades into the surrounding area.",
+            "The skin reveals a chaotic pattern of colors and lines."
+        ]
+    }
+}

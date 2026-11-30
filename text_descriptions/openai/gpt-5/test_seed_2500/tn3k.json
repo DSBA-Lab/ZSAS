@@ -1,0 +1,48 @@
+{
+    "thyroid": {
+        "Normal": [
+            "The thyroid shows homogeneous echotexture without focal nodules.",
+            "The thyroid appears isoechoic compared to surrounding neck muscles.",
+            "The thyroid demonstrates smooth margins and an intact capsule.",
+            "The thyroid has a thin, uniform isthmus without irregularities.",
+            "The thyroid displays no microcalcifications or posterior acoustic shadowing.",
+            "The thyroid shows symmetric lobes with normal contour.",
+            "The thyroid parenchyma appears finely granular and evenly echogenic.",
+            "The thyroid reveals no cysts, septations, or nodular areas.",
+            "The thyroid capsule remains continuous without bulging or disruption.",
+            "The thyroid lies anteriorly with clear planes to trachea.",
+            "The thyroid is normal in size with uniform thickness.",
+            "The thyroid shows no increased Doppler flow within parenchyma.",
+            "The thyroid echogenicity is brighter than adjacent strap muscles.",
+            "The thyroid surface appears smooth without lobulations or indentations.",
+            "The thyroid shows uniform vascularity along its peripheral margins.",
+            "The thyroid lobes taper gently toward the upper poles.",
+            "The thyroid isthmus measures thin, with parallel anterior borders.",
+            "The thyroid exhibits no focal distortion from adjacent structures.",
+            "The thyroid posterior margin is smooth with preserved interface.",
+            "The thyroid contains no comet-tail artifacts or ring-down."
+        ],
+        "Abnormal": [
+            "The thyroid contains a solid hypoechoic nodule with irregular margins.",
+            "The thyroid shows punctate echogenic foci within a nodule.",
+            "The thyroid demonstrates a taller-than-wide nodule abutting capsule.",
+            "The thyroid harbors a cystic lesion with internal septations.",
+            "The thyroid echotexture appears heterogeneous with scattered hypoechoic areas.",
+            "The thyroid exhibits disrupted capsule with bulging into strap muscles.",
+            "The thyroid is enlarged, with lobulated margins and asymmetry.",
+            "The thyroid shows coarse calcifications causing posterior acoustic shadowing.",
+            "The thyroid contains a spongiform nodule with innumerable microcysts.",
+            "The thyroid demonstrates thickened isthmus with heterogeneous parenchyma.",
+            "The thyroid displays marked diffuse color Doppler hyperemia throughout parenchyma.",
+            "The thyroid includes a predominantly cystic nodule with debris.",
+            "The thyroid nodule lacks a peripheral halo and appears ill-defined.",
+            "The thyroid abuts an enlarged cervical lymph node with calcifications.",
+            "The thyroid contains a hyperechoic nodule with posterior shadow.",
+            "The thyroid reveals a complex mass with central necrosis.",
+            "The thyroid shows extrathyroidal extension breaching adjacent soft tissues.",
+            "The thyroid demonstrates heterogeneous coarse echotexture with fibrous septations.",
+            "The thyroid deviates the trachea due to asymmetric enlargement.",
+            "The thyroid contains multiple nodules of mixed echogenicity bilaterally."
+        ]
+    }
+}

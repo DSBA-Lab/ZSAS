@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light coloration.",
+            "The skin shows fine hairs on evenly pigmented surface.",
+            "The skin has a small, symmetric brown mole.",
+            "The skin displays regular pores and consistent texture.",
+            "The skin looks hydrated without scaling or redness.",
+            "The skin presents faint freckles distributed evenly across.",
+            "The skin shows subtle vascular blush, symmetrically distributed.",
+            "The skin has intact epidermis without visible breaks.",
+            "The skin demonstrates consistent tone under dermoscopic lighting.",
+            "The skin reveals a round, sharply bordered nevus.",
+            "The skin contains evenly spaced hair follicles without irritation.",
+            "The skin shows no crusting, ulceration, or discharge.",
+            "The skin appears pale with uniform translucency and hairs.",
+            "The skin presents homogeneous brown network within symmetric borders.",
+            "The skin has soft shadows and evenly lit surface.",
+            "The skin displays a flat, evenly colored macule.",
+            "The skin shows normal lines and mild follicular openings.",
+            "The skin looks clear without papules or nodules.",
+            "The skin reveals a uniform tan patch, well-circumscribed.",
+            "The skin demonstrates symmetric pigmentation around central hair shafts."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark patch with asymmetry.",
+            "The skin displays variegated brown tones with uneven borders.",
+            "The skin has a central pale area within pigmentation.",
+            "The skin reveals streaks radiating from a pigmented lesion.",
+            "The skin presents scattered blue-gray dots within brown network.",
+            "The skin shows notched margins and irregular peripheral projections.",
+            "The skin demonstrates abrupt color change across the lesion.",
+            "The skin appears ulcerated with a crusted central area.",
+            "The skin exhibits bleeding points on a pigmented plaque.",
+            "The skin shows a raised nodule with shiny surface.",
+            "The skin displays multiple irregular globules near the border.",
+            "The skin has serpentine vessels crossing a dark patch.",
+            "The skin reveals peripheral streaks and asymmetric pigmentation.",
+            "The skin presents a black blotch with indistinct edges.",
+            "The skin shows a crusted fissure interrupting the lesion.",
+            "The skin appears eroded with exposed moist surface.",
+            "The skin demonstrates satellite papules around a central plaque.",
+            "The skin displays diffuse redness surrounding a dark macule.",
+            "The skin has scaling edges and irregular pigment clumps.",
+            "The skin shows hair disruption and fragmented shafts over lesion."
+        ]
+    }
+}

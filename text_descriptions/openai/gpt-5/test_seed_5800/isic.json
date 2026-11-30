@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows fine lines and uniform color.",
+            "The skin appears smooth with evenly distributed vellus hairs.",
+            "The skin displays a symmetrical light-brown freckle with sharp borders.",
+            "The skin presents consistent texture without focal discoloration.",
+            "The skin has a small round mole, evenly pigmented.",
+            "The skin reveals straight superficial creases forming a gentle network.",
+            "The skin shows intact pores and no visible irritation.",
+            "The skin appears slightly dry yet unbroken and continuous.",
+            "The skin exhibits a soft matte surface under bright illumination.",
+            "The skin shows faint capillary blush without patchy redness.",
+            "The skin demonstrates uniform elasticity with no raised lesions.",
+            "The skin carries a thin, pale, well-healed linear scar.",
+            "The skin presents light sun freckles scattered with even color.",
+            "The skin appears evenly tanned with smooth transitional tones.",
+            "The skin shows regular hair growth and unobstructed follicles.",
+            "The skin displays consistent pigmentation across the observed field.",
+            "The skin reveals a round nevus with homogeneous tan color.",
+            "The skin shows orderly lines following normal tension patterns.",
+            "The skin presents an even reticular pattern without breaks.",
+            "The skin appears supple, glistening slightly without scale."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular brown patch with variegated pigmentation.",
+            "The skin displays asymmetric borders and multiple scattered dark globules.",
+            "The skin reveals a blurred edge and uneven color transitions.",
+            "The skin presents a spreading macule with peripheral radial streaks.",
+            "The skin appears mottled, mixing light tan and deep brown.",
+            "The skin shows peppering dots within pale regression-like areas.",
+            "The skin displays a focal blue-white veil centrally.",
+            "The skin reveals irregular network lines abruptly terminating.",
+            "The skin shows a notched border with small satellite macules.",
+            "The skin presents fragile surface with pinpoint hemorrhagic crusts.",
+            "The skin appears erythematous with surrounding faint inflammatory halo.",
+            "The skin displays a shiny translucent papule with telangiectasias.",
+            "The skin shows a raised nodule ulcerating at the center.",
+            "The skin reveals yellow crusts overlying excoriated erythematous patches.",
+            "The skin presents clustered vesicles on a reddened base.",
+            "The skin appears lichenified with exaggerated accentuated skin lines.",
+            "The skin displays scaly annular plaque with central clearing.",
+            "The skin shows purpuric spots that do not blanch.",
+            "The skin reveals fissures crossing a thick hyperkeratotic heel.",
+            "The skin presents diffuse scaling with greasy yellow adherent flakes."
+        ]
+    }
+}

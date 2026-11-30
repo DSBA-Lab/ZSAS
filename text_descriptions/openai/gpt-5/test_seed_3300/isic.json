@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform color and pores.",
+            "The skin shows fine vellus hairs and subtle vessels.",
+            "The skin displays even pigmentation without focal lesions.",
+            "The skin surface looks matte with minimal shine.",
+            "The skin has consistent texture and no scaling.",
+            "The skin reveals a symmetric light-brown macule centrally.",
+            "The skin shows a round uniform mole with smooth border.",
+            "The skin appears hydrated with no visible cracks.",
+            "The skin exhibits small soft hairs crossing the field.",
+            "The skin tone remains pale and evenly distributed.",
+            "The skin presents discrete freckles with regular edges.",
+            "The skin shows a solitary evenly pigmented brown spot.",
+            "The skin texture appears supple without visible inflammation.",
+            "The skin demonstrates subtle redness around hair follicles.",
+            "The skin has a sharply demarcated uniform lentigo.",
+            "The skin reflects light evenly across the surface.",
+            "The skin shows mild dryness with fine superficial scale.",
+            "The skin displays regular pores and consistent follicular pattern.",
+            "The skin appears unbroken, intact, and uniform in color.",
+            "The skin has a small symmetric tan nevus."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular brown macule with starburst border.",
+            "The skin displays asymmetric pigmentation with jagged peripheral streaks.",
+            "The skin has a dark center with lighter rim.",
+            "The skin exhibits uneven colors ranging tan to black.",
+            "The skin presents an erythematous patch with indistinct margins.",
+            "The skin shows a bleeding erosion with adherent crust.",
+            "The skin reveals clustered vesicles on a reddened base.",
+            "The skin demonstrates purpuric macules with deep violaceous color.",
+            "The skin shows linear excoriations and scattered dried blood.",
+            "The skin exhibits thick silvery scale over erythematous plaque.",
+            "The skin presents multiple comedones with inflamed papules.",
+            "The skin has a pearly papule with rolled edge.",
+            "The skin shows cratered ulcer with necrotic base.",
+            "The skin reveals irregular network and uneven pigment globules.",
+            "The skin displays radial streaming from a central pigmented lesion.",
+            "The skin demonstrates milky-red areas within the lesion.",
+            "The skin has blue-white veil over pigmented area.",
+            "The skin shows irregular dots and streaks at periphery.",
+            "The skin presents nodular growth with surface ulceration.",
+            "The skin exhibits oozing yellow crust over inflamed patch."
+        ]
+    }
+}

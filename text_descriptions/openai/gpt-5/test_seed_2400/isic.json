@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows uniform color and smooth texture.",
+            "The skin appears evenly pigmented without focal lesions.",
+            "The skin displays fine vellus hairs and visible pores.",
+            "The skin surface looks hydrated with gentle sheen.",
+            "The skin exhibits symmetric small freckle with sharp edges.",
+            "The skin has a round, evenly colored light mole.",
+            "The skin shows fine wrinkles following relaxed lines.",
+            "The skin appears free of redness, swelling, or scaling.",
+            "The skin presents consistent tone across surrounding area.",
+            "The skin demonstrates normal hair growth without follicular plugging.",
+            "The skin surface is intact and unbroken throughout.",
+            "The skin shows mild, uniform sun-tan without patchiness.",
+            "The skin has evenly distributed small pores and follicles.",
+            "The skin appears supple with normal light reflection.",
+            "The skin displays a sharply circumscribed, symmetric tan macule.",
+            "The skin reveals consistent reticular pigment network without breaks.",
+            "The skin shows central hair shafts without surrounding irritation.",
+            "The skin maintains normal elasticity with minimal creasing.",
+            "The skin color transitions smoothly into adjacent tissue.",
+            "The skin has a clear, regular, circular nevus."
+        ],
+        "Abnormal": [
+            "The skin shows an asymmetric, irregularly bordered dark lesion.",
+            "The skin displays variegated brown tones with central clearing.",
+            "The skin presents a scaly, erythematous plaque with fissures.",
+            "The skin exhibits clustered vesicles on an erythematous base.",
+            "The skin reveals purulent pustules with surrounding redness.",
+            "The skin demonstrates oozing crust over an eroded area.",
+            "The skin has petechial pinpoint hemorrhages scattered diffusely.",
+            "The skin appears jaundiced with diffuse yellow discoloration.",
+            "The skin shows reticular livedo with violaceous mottling.",
+            "The skin presents a tender nodule with central ulceration.",
+            "The skin displays serpiginous excoriations with dried blood.",
+            "The skin reveals an expanding bruise with blue-green hues.",
+            "The skin exhibits irregular radial streaks around pigmented lesion.",
+            "The skin shows a dark patch with blurred margins.",
+            "The skin presents hyperkeratotic scales over thickened plaques.",
+            "The skin appears edematous with pitting impression remaining.",
+            "The skin has depigmented patches with sharply demarcated edges.",
+            "The skin shows multiple warty papules with rough surfaces.",
+            "The skin displays honey-colored crusts over moist erosions.",
+            "The skin reveals an atrophic scar with telangiectasias."
+        ]
+    }
+}

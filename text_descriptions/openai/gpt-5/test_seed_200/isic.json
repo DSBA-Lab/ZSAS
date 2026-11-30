@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears evenly pigmented with smooth texture.",
+            "The skin shows fine hair and uniform light tone.",
+            "The skin surface looks clear and without visible lesions.",
+            "The skin demonstrates consistent color with sharply defined pores.",
+            "The skin shows natural gloss with no scaliness.",
+            "The skin presents intact follicles and minimal pore visibility.",
+            "The skin appears supple with evenly distributed fine vellus hairs.",
+            "The skin reveals straight hairs crossing an unremarkable pale background.",
+            "The skin displays a homogeneous beige color under illumination.",
+            "The skin shows stable, symmetric freckling without concerning features.",
+            "The skin maintains smooth surface without breaks or crusts.",
+            "The skin exhibits normal turgor and evenly colored background.",
+            "The skin shows regular network lines with uniform spacing.",
+            "The skin appears well-hydrated with no focal discoloration.",
+            "The skin demonstrates soft wrinkles appropriate for relaxed position.",
+            "The skin holds a small symmetric mole with even color.",
+            "The skin reflects light uniformly without patchiness or erythema.",
+            "The skin shows a flat scar without active inflammation.",
+            "The skin displays consistent texture around follicles and pores.",
+            "The skin appears hair-bearing with evenly spaced strands."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark patch with asymmetric borders.",
+            "The skin displays variegated pigmentation with a pale central area.",
+            "The skin presents jagged edges around a spreading brown lesion.",
+            "The skin contains a crusted erosion with surrounding redness.",
+            "The skin shows multiple scales and diffuse flaky patches.",
+            "The skin reveals pinpoint bleeding within a fragile plaque.",
+            "The skin exhibits a shiny blister filled with clear fluid.",
+            "The skin reveals ulceration exposing moist pink tissue.",
+            "The skin shows swelling and pitted edema around follicles.",
+            "The skin displays widespread redness with poorly defined margins.",
+            "The skin presents a purplish bruise with yellowing edges.",
+            "The skin exhibits clustered pustules with surrounding inflamed halos.",
+            "The skin shows a fissure running across dried plaque.",
+            "The skin features a nodular growth with pearly surface.",
+            "The skin demonstrates a black keratin plug within a depression.",
+            "The skin contains a targetoid lesion with dusky center.",
+            "The skin shows serpiginous burrows crossing adjacent areas.",
+            "The skin appears cyanotic with mottled bluish discoloration.",
+            "The skin reveals yellow crusts overlaying erythematous patches.",
+            "The skin displays a gaping fissured split at crease."
+        ]
+    }
+}

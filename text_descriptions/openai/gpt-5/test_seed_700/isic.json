@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform, even light coloration.",
+            "The skin shows fine hairs and intact, regular pores.",
+            "The skin has a symmetrical, evenly pigmented small brown mole.",
+            "The skin surface is dry, clean, and without lesions.",
+            "The skin displays normal capillary pattern without visible dilated vessels.",
+            "The skin shows consistent texture with no scaling present.",
+            "The skin appears evenly hydrated with preserved elasticity and turgor.",
+            "The skin exhibits uniform pores and a smooth follicular pattern.",
+            "The skin presents faint vellus hairs over pale background.",
+            "The skin reveals a round, sharply bordered, homogenous nevus.",
+            "The skin shows no crusting, ulceration, or active inflammation.",
+            "The skin has a consistent color gradient without mottling.",
+            "The skin appears free of scars, pits, or keloids.",
+            "The skin demonstrates normal hair distribution without follicular plugging.",
+            "The skin is intact, nonerythematous, and evenly pigmented.",
+            "The skin shows a clear dermatoglyphic pattern without disruption.",
+            "The skin contains a flat, symmetric, light brown macule.",
+            "The skin appears supple with minimal visible vasculature.",
+            "The skin shows even pigmentation surrounding hair follicles.",
+            "The skin presents normal sheen without excessive oiliness."
+        ],
+        "Abnormal": [
+            "The skin shows an asymmetric, irregularly bordered brown patch.",
+            "The skin displays variegated pigmentation with dark and light areas.",
+            "The skin contains a lesion with central pale scar-like area.",
+            "The skin reveals irregular network lines and uneven edges.",
+            "The skin shows peripheral streaks radiating from a patch.",
+            "The skin presents blue white veil over a pigmented lesion.",
+            "The skin exhibits atypical dots and globules within pigmentation.",
+            "The skin has ulceration with crust and adherent blood.",
+            "The skin shows irregular hairs crossing a mottled brown plaque.",
+            "The skin demonstrates erythematous patch with overlying yellow scale.",
+            "The skin appears edematous with pitting and diffuse pallor.",
+            "The skin exhibits targetoid purpura with irregular ecchymoses.",
+            "The skin reveals clustered vesicles on an erythematous base.",
+            "The skin contains a nodular mass with pearly surface.",
+            "The skin shows telangiectatic vessels traversing a shiny plaque.",
+            "The skin demonstrates fissures with surrounding hyperkeratotic rims.",
+            "The skin appears jaundiced with generalized yellow discoloration.",
+            "The skin presents cyanotic bluish hue at fingertips.",
+            "The skin shows excoriations with linear crusted abrasions.",
+            "The skin reveals atrophic, shiny, depressions with visible vessels."
+        ]
+    }
+}

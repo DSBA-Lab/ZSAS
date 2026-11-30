@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a uniform light pink tone with fine vellus hairs.",
+            "The skin displays a smooth surface with subtle vascular patterns.",
+            "The skin exhibits a small, well-defined brown macule.",
+            "The skin has a consistent texture with no visible lesions.",
+            "The skin appears hydrated with slight natural sheen.",
+            "The skin reveals faint red lines resembling superficial capillaries.",
+            "The skin shows a few scattered, fine hair strands.",
+            "The skin maintains even pigmentation without discoloration.",
+            "The skin features a small, round, tan-colored spot.",
+            "The skin presents with minimal surface irregularities.",
+            "The skin shows a slight translucency over the dermal layer.",
+            "The skin has a soft, pliable appearance with no thickening.",
+            "The skin displays a central brown lesion with smooth borders.",
+            "The skin exhibits mild erythema around the lesion.",
+            "The skin shows a consistent dermal pattern without disruption.",
+            "The skin appears intact with no signs of trauma.",
+            "The skin has a uniform surface with no scaling or flaking.",
+            "The skin reveals a small, symmetrical, pigmented area.",
+            "The skin shows no ulceration or crusting.",
+            "The skin displays a faint network of fine blood vessels."
+        ],
+        "Abnormal": [
+            "The skin shows a brown lesion with irregular, jagged borders.",
+            "The skin displays a lesion with uneven pigmentation and dark spots.",
+            "The skin has a raised, asymmetrical brown area with varied shades.",
+            "The skin reveals a lesion with a blurred, indistinct edge.",
+            "The skin shows a central dark area with surrounding redness.",
+            "The skin exhibits a lesion with multiple colors including black and blue.",
+            "The skin has a lesion with a diameter larger than 6 mm.",
+            "The skin displays a lesion with a scaly, crusty surface.",
+            "The skin shows a lesion with a shiny, waxy texture.",
+            "The skin reveals a lesion with a central ulceration.",
+            "The skin has a lesion with a diameter that is increasing.",
+            "The skin displays a lesion with a dark center and lighter periphery.",
+            "The skin shows a lesion with a rough, uneven surface.",
+            "The skin exhibits a lesion with a dark, speckled appearance.",
+            "The skin has a lesion with a blue-gray hue at the edge.",
+            "The skin displays a lesion with a raised, nodular component.",
+            "The skin shows a lesion with a dark, irregular border.",
+            "The skin reveals a lesion with a halo of depigmentation.",
+            "The skin has a lesion with a red, inflamed base.",
+            "The skin displays a lesion with a shiny, pearly border."
+        ]
+    }
+}

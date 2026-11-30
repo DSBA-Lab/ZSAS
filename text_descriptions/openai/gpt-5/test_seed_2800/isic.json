@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a smooth, even-toned surface.",
+            "The skin appears pale with uniform background coloration.",
+            "The skin displays a small, symmetric light-brown mole.",
+            "The skin has regular pores and fine hairs.",
+            "The skin forms an oval mole with clear margins.",
+            "The skin shows evenly pigmented freckling without sharp variation.",
+            "The skin exhibits a uniform reticular pattern under magnification.",
+            "The skin is intact, dry, and smoothly contoured.",
+            "The skin presents soft vellus hairs crossing lightly.",
+            "The skin shows a symmetric patch with even network.",
+            "The skin reveals consistent pigmentation across the area.",
+            "The skin appears uniformly pink without discrete spots.",
+            "The skin has symmetric borders around the brown spot.",
+            "The skin shows hairs emerging from a symmetric nevus.",
+            "The skin exhibits fine, evenly spaced pigment network.",
+            "The skin appears evenly lit with no shadowing.",
+            "The skin forms a round, regular, tan macule.",
+            "The skin displays a clear halo of normal tissue.",
+            "The skin shows uniform edges and smooth surface texture.",
+            "The skin has evenly distributed melanin with gentle gradient."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, darkly pigmented patch.",
+            "The skin displays asymmetric borders with variegated brown tones.",
+            "The skin has a central pale area within pigmentation.",
+            "The skin exhibits radial streaks extending from the lesion.",
+            "The skin presents irregular network with abrupt edge cutoff.",
+            "The skin shows scattered dots and clods of pigment.",
+            "The skin appears mottled with multiple shades of brown.",
+            "The skin displays a notched, poorly defined margin.",
+            "The skin has focal blue-gray areas within brown.",
+            "The skin reveals a crusted surface with adherent scale.",
+            "The skin shows pinpoint bleeding on a fragile plaque.",
+            "The skin appears ulcerated with exposed moist base.",
+            "The skin presents irregular pigmentation surrounding coarse hairs.",
+            "The skin exhibits a large, asymmetric dark macule.",
+            "The skin shows an eccentric, sharply darker focus.",
+            "The skin displays surrounding erythema with ill-defined borders.",
+            "The skin has crusted edges and oozing serous fluid.",
+            "The skin shows diffuse yellow discoloration across the surface.",
+            "The skin reveals multiple irregular black globules peripherally.",
+            "The skin shows a stellate scar-like central area."
+        ]
+    }
+}

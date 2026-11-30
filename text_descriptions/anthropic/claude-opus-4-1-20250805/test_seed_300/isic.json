@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin displays a uniformly pigmented brown melanocytic lesion.",
+            "The skin shows a symmetrical mole with regular borders.",
+            "The skin contains a benign nevus with homogeneous coloration.",
+            "The skin exhibits a flat pigmented lesion with smooth edges.",
+            "The skin presents a well-defined circular brown spot.",
+            "The skin demonstrates an evenly colored melanocytic nevus.",
+            "The skin reveals a small symmetrical pigmented macule.",
+            "The skin shows a uniform tan-colored benign mole.",
+            "The skin displays a regular oval-shaped pigmented lesion.",
+            "The skin contains a smooth-bordered brown melanocytic spot.",
+            "The skin exhibits a homogeneous light brown nevus.",
+            "The skin presents a symmetrically round pigmented birthmark.",
+            "The skin demonstrates a flat uniform brown lesion.",
+            "The skin reveals a well-circumscribed pigmented patch.",
+            "The skin shows a regularly shaped melanocytic nevus.",
+            "The skin displays a smooth surfaced brown mole.",
+            "The skin contains an evenly distributed pigmented spot.",
+            "The skin exhibits a benign symmetrical melanocytic lesion.",
+            "The skin presents a uniform coffee-colored flat nevus.",
+            "The skin demonstrates a regular bordered pigmented macule."
+        ],
+        "Abnormal": [
+            "The skin shows an irregularly bordered asymmetric pigmented lesion.",
+            "The skin displays multiple colors within one mole.",
+            "The skin exhibits a lesion with notched uneven edges.",
+            "The skin contains a melanoma with variegated pigmentation patterns.",
+            "The skin presents a rapidly growing irregular dark spot.",
+            "The skin demonstrates an asymmetric mole with fuzzy borders.",
+            "The skin reveals a multicolored lesion with irregular margins.",
+            "The skin shows a pigmented growth with ragged edges.",
+            "The skin displays an atypical nevus with color variation.",
+            "The skin contains a lesion showing regression and inflammation.",
+            "The skin exhibits an irregular mole with satellite lesions.",
+            "The skin presents a dysplastic nevus with asymmetric features.",
+            "The skin demonstrates a melanoma with blue-black coloration.",
+            "The skin reveals an evolving lesion with irregular pigmentation.",
+            "The skin shows a mole with heterogeneous color distribution.",
+            "The skin displays an asymmetric lesion exceeding six millimeters.",
+            "The skin contains a suspicious growth with irregular borders.",
+            "The skin exhibits a pigmented lesion with radial streaming.",
+            "The skin presents an atypical mole with color variegation.",
+            "The skin demonstrates an irregular melanocytic lesion with inflammation."
+        ]
+    }
+}

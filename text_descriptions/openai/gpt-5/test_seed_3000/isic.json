@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light coloration.",
+            "The skin shows even pores and fine body hair.",
+            "The skin has a small symmetric light-brown mole.",
+            "The skin displays faint freckles scattered evenly across cheeks.",
+            "The skin looks hydrated with normal surface sheen.",
+            "The skin shows a consistent texture without visible lesions.",
+            "The skin has a circular mole with sharp borders.",
+            "The skin presents fine vellus hairs over pale background.",
+            "The skin appears unblemished with uniform pink undertone.",
+            "The skin demonstrates evenly pigmented macule with symmetric margins.",
+            "The skin reveals a flat tan nevus, evenly bordered.",
+            "The skin shows hair shafts passing through intact epidermis.",
+            "The skin has a light freckle, homogeneously colored.",
+            "The skin looks calm, without redness or scaling.",
+            "The skin appears intact with regular follicular openings.",
+            "The skin shows a smooth surface matching surrounding tone.",
+            "The skin has a small uniform café-au-lait macule.",
+            "The skin appears evenly tanned without spotty discoloration.",
+            "The skin shows uniform pigment network under magnification.",
+            "The skin contains a well-defined round light-brown spot."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark patch with asymmetric borders.",
+            "The skin displays variegated pigmentation with a lighter central area.",
+            "The skin has a jagged-edged brown lesion with projections.",
+            "The skin presents scattered blue-gray dots within a lesion.",
+            "The skin reveals streaks radiating outward from a pigmented area.",
+            "The skin appears erythematous surrounding an uneven brown macule.",
+            "The skin has coarse hairs traversing an irregular pigmented patch.",
+            "The skin shows a notched border with abrupt color change.",
+            "The skin displays focal ulceration within a darker plaque.",
+            "The skin demonstrates crust over a bleeding peripheral edge.",
+            "The skin appears speckled with multiple shades of brown.",
+            "The skin exhibits a thick scale covering a red patch.",
+            "The skin shows telangiectatic vessels crossing a discolored area.",
+            "The skin presents central hypopigmentation within dense peripheral pigment.",
+            "The skin reveals irregular network lines with abrupt interruptions.",
+            "The skin has a black dot cluster near lesion margin.",
+            "The skin appears swollen with surrounding edema and shiny tautness.",
+            "The skin displays erosions with serous exudate crusting centrally.",
+            "The skin shows linear fissures across a thickened plaque.",
+            "The skin presents irregular pigmentation extending beyond previous outline."
+        ]
+    }
+}

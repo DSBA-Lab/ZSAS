@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon shows smooth, glistening pink mucosal folds.",
+            "The colon displays intact haustral folds with visible vascular pattern.",
+            "The colon lumen appears patent, round, and free of debris.",
+            "The colon has clean mucosa without nodularity or ulceration.",
+            "The colon shows thin mucus coating over smooth surface.",
+            "The colon reveals normal folds with uniform pale pink color.",
+            "The colon maintains circular lumen with evenly spaced folds.",
+            "The colon demonstrates gentle peristalsis and glistening moist mucosa.",
+            "The colon walls look supple, compressible, and unthickened.",
+            "The colon contains clear irrigation fluid and tiny air bubbles.",
+            "The colon shows sharp fold edges without erythema.",
+            "The colon displays pale vascular markings beneath translucent mucosa.",
+            "The colon has uniform caliber throughout the visible segment.",
+            "The colon exhibits smooth curves with no mucosal breaks.",
+            "The colon appears well insufflated, with flattened haustral ridges.",
+            "The colon shows reflective sheen and evenly distributed folds.",
+            "The colon reveals clear lumen and intact appendiceal orifice folds.",
+            "The colon mucosa appears pink, elastic, and nonfriable.",
+            "The colon shows mild mucus strands without adherent residue.",
+            "The colon lumen remains centered with good visualization."
+        ],
+        "Abnormal": [
+            "The colon contains a large pedunculated polyp with glistening head.",
+            "The colon shows a sessile polyp obscuring part of lumen.",
+            "The colon reveals multiple small polyps carpeting the mucosa.",
+            "The colon displays an ulcer with fibrinous base and erythema.",
+            "The colon has active oozing hemorrhage coating adjacent folds.",
+            "The colon shows exudative plaques forming adherent pseudomembranes.",
+            "The colon lumen narrows from concentric, rigid stricture.",
+            "The colon contains dark clotted blood pooling in recess.",
+            "The colon exhibits cobblestoning with deep linear ulcers.",
+            "The colon displays friable mucosa tearing on minimal contact.",
+            "The colon shows edematous folds with loss of vascularity.",
+            "The colon contains purulent fluid layering within the lumen.",
+            "The colon reveals a broad-based mass distorting the contour.",
+            "The colon presents angiodysplastic tufts with active bleeding points.",
+            "The colon shows a diverticulum with impacted fecalith.",
+            "The colon displays serpiginous ulcer edges and heaped margins.",
+            "The colon has bluish mucosa with patchy dusky discoloration.",
+            "The colon contains a long pedunculated lesion dangling into lumen.",
+            "The colon reveals mucosal tears with streaks of fresh blood.",
+            "The colon shows scattered aphthous ulcers on swollen folds."
+        ]
+    }
+}

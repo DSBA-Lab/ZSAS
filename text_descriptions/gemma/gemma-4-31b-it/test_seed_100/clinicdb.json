@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon lining appears smooth and uniformly pink in color.",
+            "The colon mucosa shows a healthy and glistening surface texture.",
+            "The colon wall displays a normal distribution of vascular patterns.",
+            "The colon lumen is clear without any visible obstructing masses.",
+            "The colon surface is moist with a consistent mucosal layer.",
+            "The colon folds are evenly spaced and soft in appearance.",
+            "The colon wall reflects light uniformly across the inner surface.",
+            "The colon mucosa is intact with no signs of erosion.",
+            "The colon interior shows a regular and healthy tissue structure.",
+            "The colon lining is free of any unusual growth or nodules.",
+            "The colon exhibits a natural, pale pink hue throughout the view.",
+            "The colon surface is smooth without any visible inflammatory patches.",
+            "The colon wall appears flexible and structurally sound in view.",
+            "The colon mucosa displays a characteristic and healthy venous network.",
+            "The colon lining is clean and free of any debris.",
+            "The colon interior shows a consistent and smooth mucosal texture.",
+            "The colon wall is pinkish and devoid of any lesions.",
+            "The colon lumen is open and unobstructed by any tissue.",
+            "The colon surface has a glossy and healthy appearance overall.",
+            "The colon mucosa is smooth with no irregular protrusions visible."
+        ],
+        "Abnormal": [
+            "The colon wall shows a large, irregular protruding polypoid mass.",
+            "The colon mucosa is covered with deep, bleeding ulcerative lesions.",
+            "The colon lining displays several small, white inflammatory exudate patches.",
+            "The colon surface is marked by severe, widespread mucosal redness.",
+            "The colon wall contains a deep, crater-like ulcerated area.",
+            "The colon interior shows fragmented and friable mucosal tissue sections.",
+            "The colon lining exhibits a cobblestone appearance with deep fissures.",
+            "The colon lumen is partially blocked by a large tumor.",
+            "The colon wall shows multiple small, raised reddish nodules throughout.",
+            "The colon mucosa is coated in a thick, yellowish layer.",
+            "The colon surface displays spontaneous bleeding from the mucosal wall.",
+            "The colon lining has irregular, jagged edges along the fold.",
+            "The colon wall shows severe swelling and loss of vascularity.",
+            "The colon interior is filled with abnormal, necrotic tissue debris.",
+            "The colon mucosa displays a dense network of abnormal vessels.",
+            "The colon surface has several grayish, depressed ulcerated spots.",
+            "The colon wall is thickened with a rough, grainy texture.",
+            "The colon lining shows a large, pedunculated growth with blood.",
+            "The colon interior exhibits severe mucosal atrophy and pale color.",
+            "The colon surface is dotted with multiple small hemorrhagic spots."
+        ]
+    }
+}

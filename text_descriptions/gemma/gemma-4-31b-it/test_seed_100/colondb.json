@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon wall appears smooth and pale pink.",
+            "The colon lining shows a healthy moist surface.",
+            "The colon lumen is open and clear of obstructions.",
+            "The colon mucosa displays a normal vascular pattern.",
+            "The colon surface is glistening and uniform in color.",
+            "The colon wall is supple and free of lesions.",
+            "The colon lining lacks any visible inflammation or redness.",
+            "The colon interior shows a standard tubular structure.",
+            "The colon surface is smooth without any protruding masses.",
+            "The colon mucosa appears intact and healthy in color.",
+            "The colon wall exhibits a consistent pinkish hue.",
+            "The colon lumen is wide and unobstructed by tissue.",
+            "The colon lining is sleek with a natural sheen.",
+            "The colon surface shows no signs of ulceration.",
+            "The colon interior is clear and free of debris.",
+            "The colon wall appears thin and healthy.",
+            "The colon mucosa displays a regular vascular network.",
+            "The colon surface is smooth and devoid of nodules.",
+            "The colon lining is consistent throughout the visible area.",
+            "The colon lumen maintains a natural circular shape."
+        ],
+        "Abnormal": [
+            "The colon surface features a small rounded polyp.",
+            "The colon lining shows a raised fleshy growth.",
+            "The colon wall contains a distinct protruding nodule.",
+            "The colon mucosa exhibits a localized abnormal bump.",
+            "The colon surface has a pale raised lesion.",
+            "The colon lining displays a small circular outgrowth.",
+            "The colon wall shows a solitary sessile polyp.",
+            "The colon interior contains a protruding tissue mass.",
+            "The colon mucosa has a distinct raised white nodule.",
+            "The colon surface exhibits an abnormal fleshy projection.",
+            "The colon wall shows a small focal protrusion.",
+            "The colon lining contains a visible abnormal growth.",
+            "The colon mucosa features a smooth raised polyp.",
+            "The colon surface has a localized area of swelling.",
+            "The colon wall displays a distinct abnormal lump.",
+            "The colon interior shows a small protruding lesion.",
+            "The colon lining has a pale rounded growth.",
+            "The colon mucosa exhibits a small fleshy polyp.",
+            "The colon surface shows a distinct raised anomaly.",
+            "The colon wall contains a small circular protrusion."
+        ]
+    }
+}

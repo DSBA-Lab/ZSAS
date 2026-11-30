@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears evenly colored with smooth texture.",
+            "The skin shows uniform pigmentation and regular borders.",
+            "The skin looks pale pink with fine hairs.",
+            "The skin displays a small symmetric light-brown macule.",
+            "The skin reveals consistent tone without visible lesions.",
+            "The skin surface appears intact and evenly reflective.",
+            "The skin presents a round mole with sharp edges.",
+            "The skin shows fine pores and minimal vascular markings.",
+            "The skin exhibits smooth contour and homogeneous coloration.",
+            "The skin has evenly spaced hairs across uniform background.",
+            "The skin presents a freckle with even light pigment.",
+            "The skin appears hydrated with subtle natural sheen.",
+            "The skin shows a well-circumscribed tan macule centrally.",
+            "The skin texture looks fine, without scaling visible.",
+            "The skin displays normal hair shafts crossing evenly.",
+            "The skin demonstrates stable color under consistent lighting.",
+            "The skin reveals a uniformly bordered circular spot.",
+            "The skin appears unbroken with no crust formation.",
+            "The skin shows faint network with regular spacing.",
+            "The skin looks clear, with symmetrical small pigmentation."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark-brown patch with asymmetry.",
+            "The skin presents uneven borders with variegated brown pigmentation.",
+            "The skin displays a central pale area within lesion.",
+            "The skin reveals jagged edges and blotchy color distribution.",
+            "The skin has a large irregular pigmented macule.",
+            "The skin shows dark streaks extending from the lesion.",
+            "The skin exhibits a crusted surface with surrounding redness.",
+            "The skin appears ulcerated with overlying dried blood.",
+            "The skin displays blue-gray dots within brown background.",
+            "The skin shows asymmetrical network with thickened dark lines.",
+            "The skin presents a nodular raised area with irregular color.",
+            "The skin reveals peripheral smudging and indistinct lesion margins.",
+            "The skin has a starburst pattern surrounding the spot.",
+            "The skin shows shiny white lines crossing the lesion.",
+            "The skin displays patchy whitish scar-like areas centrally.",
+            "The skin exhibits multiple colors including black, brown, and pink.",
+            "The skin reveals irregular dots and globules throughout.",
+            "The skin appears swollen with surrounding erythematous halo.",
+            "The skin presents erosions with serous crust accumulation.",
+            "The skin shows satellite pigmented spots near the lesion."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows uniform pink tone with fine vellus hairs and scattered follicular openings.",
+            "The skin exhibits light pigmentation with subtle freckling and sparse hair.",
+            "The skin displays smooth texture with even color and minimal surface irregularities.",
+            "The skin has faint vascular patterns and a translucent appearance.",
+            "The skin reveals tiny pores and a matte finish without lesions.",
+            "The skin appears healthy with consistent hue and no visible abnormalities.",
+            "The skin features soft pinkish hue and fine, short hairs across surface.",
+            "The skin shows natural variation in pigmentation with no distinct marks.",
+            "The skin presents a delicate texture with fine lines and slight translucency.",
+            "The skin has scattered light brown macules and thin hair strands.",
+            "The skin demonstrates even surface with no scaling or discoloration.",
+            "The skin displays slight erythema near hair follicles without inflammation.",
+            "The skin exhibits gentle sheen and fine hair distribution.",
+            "The skin shows mild dryness with no crusting or thickening.",
+            "The skin has a pale complexion with visible hair follicles.",
+            "The skin reveals subtle vascular markings and minimal texture variation.",
+            "The skin presents with fine, barely visible hairs and uniform tone.",
+            "The skin shows slight unevenness in pigmentation but no lesions.",
+            "The skin has a soft, pliable appearance with no nodules or indurations.",
+            "The skin displays natural skin lines and minimal sebaceous activity."
+        ],
+        "Abnormal": [
+            "The skin shows a raised, red, scaly lesion with irregular borders.",
+            "The skin displays a well-defined erythematous patch with central scaling.",
+            "The skin has a circular red area with a rough, keratotic surface.",
+            "The skin reveals a pinkish-red plaque with fine scaling and hair loss.",
+            "The skin exhibits a red, oval lesion with a slightly elevated edge.",
+            "The skin shows a central area of erythema with surrounding scaling.",
+            "The skin presents a red, textured lesion with visible follicular involvement.",
+            "The skin has a patch of redness with a rough, sandpaper-like texture.",
+            "The skin displays a red macule with fine white scales and hair crossing.",
+            "The skin reveals a red, slightly raised area with central clearing.",
+            "The skin shows a pinkish-red lesion with a granular surface.",
+            "The skin exhibits a round, erythematous patch with peripheral scaling.",
+            "The skin has a red, inflamed area with visible follicular plugging.",
+            "The skin displays a red lesion with a scaly, uneven surface.",
+            "The skin reveals a red, oval-shaped area with a dry, flaky texture.",
+            "The skin shows a central red spot with surrounding hypopigmentation.",
+            "The skin presents a red, scaly patch with irregular, poorly defined edges.",
+            "The skin has a red, raised lesion with a rough, keratotic center.",
+            "The skin displays a pink-red area with fine scaling and follicular prominence.",
+            "The skin reveals a red, textured macule with a slightly elevated border."
+        ]
+    }
+}

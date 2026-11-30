@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon wall appears smooth and pink in color.",
+            "The colon mucosa shows a healthy glistening surface texture.",
+            "The colon lumen is open and free of obstructions.",
+            "The colon lining displays a normal vascular branching pattern.",
+            "The colon surface is clear and lacks any growths.",
+            "The colon folds are evenly spaced and well defined.",
+            "The colon interior shows a consistent light pink hue.",
+            "The colon wall is thin and follows a smooth curve.",
+            "The colon mucosa exhibits no signs of inflammation or redness.",
+            "The colon lumen shows a clear path for the scope.",
+            "The colon surface is moist and reflects light evenly.",
+            "The colon lining has a smooth and uniform appearance.",
+            "The colon folds are soft and pliable during the exam.",
+            "The colon mucosa is intact without any visible erosions.",
+            "The colon wall shows a healthy and regular texture.",
+            "The colon lumen is wide and devoid of masses.",
+            "The colon surface lacks any abnormal protrusions or lesions.",
+            "The colon lining shows a standard pale pink coloration.",
+            "The colon mucosa is smooth across the entire visual field.",
+            "The colon folds transition smoothly into the intestinal wall."
+        ],
+        "Abnormal": [
+            "The colon wall features a large protruding fleshy mass.",
+            "The colon mucosa shows a cauliflower shaped irregular growth.",
+            "The colon lumen is partially obstructed by a polyp.",
+            "The colon surface exhibits a white exudate on a lesion.",
+            "The colon lining shows a raised and ulcerated tumor.",
+            "The colon wall is irregularly thickened with nodular growths.",
+            "The colon mucosa appears inflamed with deep red patches.",
+            "The colon lumen contains a bulky and irregular mass.",
+            "The colon surface shows a friable and bleeding lesion.",
+            "The colon lining is distorted by a large protruding polyp.",
+            "The colon wall displays a rough and uneven surface texture.",
+            "The colon mucosa is covered in whitish plaque-like deposits.",
+            "The colon lumen is narrowed by a circumferential mass.",
+            "The colon surface shows an irregular and bumpy growth.",
+            "The colon lining contains several small reddish polypoid lesions.",
+            "The colon wall exhibits deep ulcerations and tissue loss.",
+            "The colon mucosa is severely congested and bright red.",
+            "The colon lumen is blocked by an exophytic tumor.",
+            "The colon surface shows an asymmetrical and lumpy growth.",
+            "The colon lining displays focal areas of white necrosis."
+        ]
+    }
+}

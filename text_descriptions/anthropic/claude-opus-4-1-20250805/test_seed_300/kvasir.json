@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon displays smooth pink mucosa with visible vascular pattern.",
+            "The colon shows healthy mucosal folds with regular surface texture.",
+            "The colon exhibits uniform pink coloration throughout the visible segment.",
+            "The colon presents clear submucosal vessels beneath intact mucosa.",
+            "The colon demonstrates normal haustral folds with smooth surfaces.",
+            "The colon reveals glistening pink mucosa with regular light reflections.",
+            "The colon shows intact mucosal surface without irregularities or lesions.",
+            "The colon displays typical vascular branching pattern beneath healthy mucosa.",
+            "The colon exhibits smooth cylindrical lumen with pink walls.",
+            "The colon presents regular fold patterns with uniform coloration.",
+            "The colon shows normal caliber with smooth mucosal lining.",
+            "The colon demonstrates healthy tissue with visible superficial vessels.",
+            "The colon reveals uniform surface texture without raised areas.",
+            "The colon displays intact epithelium with regular vascular markings.",
+            "The colon exhibits normal haustrations with smooth intervening mucosa.",
+            "The colon shows clear lumen with healthy pink walls.",
+            "The colon presents regular mucosal pattern without surface disruption.",
+            "The colon demonstrates smooth contours with visible vascular network.",
+            "The colon reveals normal fold architecture with intact surfaces.",
+            "The colon displays homogeneous pink mucosa throughout visible area."
+        ],
+        "Abnormal": [
+            "The colon shows elevated reddish polyp protruding from mucosa.",
+            "The colon exhibits raised nodular lesion with irregular surface.",
+            "The colon displays abnormal growth with altered surface texture.",
+            "The colon presents pedunculated polyp extending into the lumen.",
+            "The colon reveals sessile mass with disrupted mucosal pattern.",
+            "The colon demonstrates focal protrusion with irregular vascular pattern.",
+            "The colon shows polypoid lesion interrupting normal mucosal continuity.",
+            "The colon exhibits raised inflammatory mass with reddened surface.",
+            "The colon displays circumscribed elevation with abnormal tissue characteristics.",
+            "The colon presents nodular growth disrupting regular fold pattern.",
+            "The colon reveals protruding lesion with altered surface coloration.",
+            "The colon demonstrates focal mass effect with irregular borders.",
+            "The colon shows elevated lesion with heterogeneous surface appearance.",
+            "The colon exhibits polypoid protrusion with abnormal vascular markings.",
+            "The colon displays raised nodule interrupting smooth mucosal surface.",
+            "The colon presents focal elevation with irregular surface texture.",
+            "The colon reveals abnormal tissue growth projecting into lumen.",
+            "The colon demonstrates sessile polyp with disrupted surface pattern.",
+            "The colon shows irregular mass with altered mucosal architecture.",
+            "The colon exhibits protruding lesion with abnormal surface characteristics."
+        ]
+    }
+}

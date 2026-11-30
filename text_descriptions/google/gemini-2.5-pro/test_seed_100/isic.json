@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a symmetrical, uniformly brown pigmented lesion.",
+            "The skin has a circular nevus with a smooth, defined edge.",
+            "The skin is unblemished with a consistent surface texture.",
+            "The skin features a regularly pigmented lesion with a symmetrical shape.",
+            "The skin's pigment network is regular and evenly distributed.",
+            "The skin has a small, oval mole with even pigmentation.",
+            "The skin displays a light tan macule with regular pigmentation.",
+            "The skin has a round nevus with a sharp, clear border.",
+            "The skin presents a well-demarcated, uniformly brown circular macule.",
+            "The skin shows a small macule with a regular, non-blotchy border.",
+            "The skin contains a small, flat lesion of consistent brown color.",
+            "The skin has a uniform pinkish-tan coloration across the surface.",
+            "The skin surface is clear with evenly spaced skin markings.",
+            "The skin's surface is intact with a consistent, uniform color.",
+            "The skin displays a few scattered, uniform brown freckles.",
+            "The skin appears clear with one small, uniform brown spot.",
+            "The skin has a smooth texture and consistent light pigmentation.",
+            "The skin has a sharply demarcated, uniformly tan-colored flat mole.",
+            "The skin shows a single, uniformly colored, symmetrical brown mole.",
+            "The skin presents a single, circular pigmented lesion with even color."
+        ],
+        "Abnormal": [
+            "The skin has a lesion with an irregular, blotchy border.",
+            "The skin lesion exhibits multiple shades of brown and tan.",
+            "The skin displays an asymmetrical lesion with a disorganized pattern.",
+            "The skin has a peripheral network that fades out irregularly.",
+            "The skin shows a central light area and dark periphery.",
+            "The skin lesion has an indistinct and scalloped edge.",
+            "The skin presents a lesion with a chaotic mix of patterns.",
+            "The skin has an irregularly shaped macule with color variegation.",
+            "The skin lesion's pigment network is disorganized and atypical.",
+            "The skin shows a dark, blotchy peripheral pigmentation pattern.",
+            "The skin has a lesion with an uneven, fading border.",
+            "The skin displays a macule with an irregular starburst-like pattern.",
+            "The skin lesion contains both light and dark brown areas.",
+            "The skin has an asymmetrical blotch of varied brown pigment.",
+            "The skin lesion has an ill-defined and fuzzy peripheral border.",
+            "The skin shows an atypical distribution of its pigment network.",
+            "The skin has a lesion with notched and irregular contours.",
+            "The skin's pigmented lesion shows an abrupt cutoff at the edge.",
+            "The skin displays a lesion with radial streaming at its periphery.",
+            "The skin has a large, multicolored, and irregularly shaped lesion."
+        ]
+    }
+}

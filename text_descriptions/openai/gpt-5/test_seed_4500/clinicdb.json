@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon shows smooth glistening mucosa with uniform folds.",
+            "The colon appears well distended with a patent lumen.",
+            "The colon displays concentric folds curving toward the lumen.",
+            "The colon has clean walls without mucosal irregularities.",
+            "The colon shows subtle vascular pattern under translucent mucosa.",
+            "The colon appears moist with reflective highlights and bubbles.",
+            "The colon demonstrates haustral folds gently spiraling posteriorly.",
+            "The colon has a wide lumen with smooth contour.",
+            "The colon exhibits pale mucosa with subtle longitudinal ridges.",
+            "The colon shows even lighting across intact mucosa.",
+            "The colon curves left, revealing continuous unbroken mucosa.",
+            "The colon contains clear fluid droplets on smooth lining.",
+            "The colon displays gentle folds without nodules or protrusions.",
+            "The colon lumen remains round with symmetric wall appearance.",
+            "The colon shows glossy, pink-gray mucosa under insufflation.",
+            "The colon has smooth rings tapering into the distance.",
+            "The colon appears clean, free of debris or stool.",
+            "The colon reveals intact mucosa with no surface breaks.",
+            "The colon shows haustrations with regular, evenly spaced folds.",
+            "The colon contains minor mucus strands along smooth surface."
+        ],
+        "Abnormal": [
+            "The colon contains a pedunculated polyp near the fold.",
+            "The colon shows a sessile polyp with broad base.",
+            "The colon displays an ulcer crater with white exudate.",
+            "The colon has active bleeding with bright red streaks.",
+            "The colon exhibits mucosal edema with granular, friable surface.",
+            "The colon shows circumferential narrowing creating a tight lumen.",
+            "The colon reveals a protruding mass distorting the lumen.",
+            "The colon contains multiple small polyps scattered across mucosa.",
+            "The colon has an adherent white plaque on mucosa.",
+            "The colon shows longitudinal ulcers with bridging mucosal islands.",
+            "The colon demonstrates cobblestoning with intersecting deep fissures.",
+            "The colon displays diffuse erythema with spontaneous mucosal oozing.",
+            "The colon contains yellow pus pooling along ulcerated surface.",
+            "The colon shows bluish venous ectasias on the wall.",
+            "The colon exhibits a large polyp head reflecting bright light.",
+            "The colon has dark coagulated blood layering in lumen.",
+            "The colon reveals a deep serpiginous ulcer with undermined edges.",
+            "The colon shows scattered aphthous erosions with pale bases.",
+            "The colon contains diverticular openings packed with impacted debris.",
+            "The colon demonstrates mucosal tears with visible submucosal vessels."
+        ]
+    }
+}

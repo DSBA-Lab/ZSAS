@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon mucosa appears smooth and pink with normal vascular pattern.",
+            "The colon wall shows uniform coloration and intact epithelium.",
+            "The colon lumen is clear with no visible lesions or masses.",
+            "The colon surface is moist with scattered reflective mucus droplets.",
+            "The colon exhibits gentle folds and regular haustral pattern.",
+            "The colon lining is glistening with healthy mucosal texture.",
+            "The colon displays consistent pink hue and fine vascularity.",
+            "The colon has no ulcerations or erosions on its inner surface.",
+            "The colon shows normal peristalsis with slight movement of folds.",
+            "The colon mucosa is intact with no signs of inflammation.",
+            "The colon wall is thin and translucent with visible blood vessels.",
+            "The colon surface is free of polyps or abnormal growths.",
+            "The colon demonstrates typical mucosal ridges and valleys.",
+            "The colon appears healthy with no discoloration or bleeding.",
+            "The colon has a clean lumen with minimal fluid presence.",
+            "The colon shows well-defined haustra without distortion.",
+            "The colon mucosa is slightly undulating with normal texture.",
+            "The colon exhibits mild mucosal edema without significant swelling.",
+            "The colon has a glossy appearance due to natural secretions.",
+            "The colon displays regular folds and no focal thickening."
+        ],
+        "Abnormal": [
+            "The colon shows a raised, irregularly shaped reddish lesion.",
+            "The colon mucosa has a friable, ulcerated area with bleeding.",
+            "The colon exhibits a large polypoid growth with stalk.",
+            "The colon surface displays a dark, necrotic-looking patch.",
+            "The colon has a circumferential stricture with narrowed lumen.",
+            "The colon mucosa is thickened with cobblestone appearance.",
+            "The colon shows multiple small, white, raised nodules.",
+            "The colon exhibits a deep ulcer with undermined edges.",
+            "The colon has a friable mass with central necrosis.",
+            "The colon mucosa is diffusely erythematous and edematous.",
+            "The colon displays a sessile polyp with granular surface.",
+            "The colon shows irregular folds and loss of haustration.",
+            "The colon has a focal area of mucosal erosion.",
+            "The colon exhibits a large, irregular mass protruding into lumen.",
+            "The colon mucosa is covered with white exudate.",
+            "The colon shows a circumferential ulcer with bleeding.",
+            "The colon has a thickened wall with loss of normal texture.",
+            "The colon displays a mass with irregular, jagged borders.",
+            "The colon mucosa is patchy with areas of discoloration.",
+            "The colon exhibits a large, cauliflower-like growth."
+        ]
+    }
+}

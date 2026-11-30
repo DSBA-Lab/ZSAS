@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon has a smooth, pink, and healthy mucosal lining.",
+            "The colon displays a normal and clear vascular pattern.",
+            "The colon shows distinct and regular haustral folds.",
+            "The colon lumen is patent with no visible obstructions.",
+            "The colon mucosa is intact and reflects light evenly.",
+            "The colon wall appears uniformly pink and non-inflamed.",
+            "The colon presents a healthy and glistening mucosal surface.",
+            "The colon has a normal appearance without any lesions.",
+            "The colon shows a typical pattern of submucosal vessels.",
+            "The colon is clear of any polyps or abnormal growths.",
+            "The colon exhibits a pristine and unblemished inner lining.",
+            "The colon appears translucent with visible underlying vasculature.",
+            "The colon mucosa is soft, pliable, and well-lubricated.",
+            "The colon has a regular and symmetrical luminal shape.",
+            "The colon shows no evidence of mucosal friability or bleeding.",
+            "The colon presents with a continuous, uninterrupted mucosal layer.",
+            "The colon surface is smooth between the circular folds.",
+            "The colon is unremarkable with a healthy pink coloration.",
+            "The colon displays a patent and entirely normal lumen.",
+            "The colon mucosa shows no signs of erythema or edema."
+        ],
+        "Abnormal": [
+            "The colon contains a large polyp with a pitted surface.",
+            "The colon displays an erythematous lesion with central erosion.",
+            "The colon shows a raised mass with an irregular texture.",
+            "The colon has a friable growth with spots of blood.",
+            "The colon mucosa is disrupted by a nodular formation.",
+            "The colon presents with a large, sessile, bleeding polyp.",
+            "The colon exhibits inflamed tissue surrounding an abnormal growth.",
+            "The colon shows a mass with a reticular surface pattern.",
+            "The colon has an ulcerated lesion on the mucosal wall.",
+            "The colon displays a large, exophytic, and irregular mass.",
+            "The colon contains a polypoid lesion with surface erythema.",
+            "The colon wall shows a firm, raised, and reddish growth.",
+            "The colon exhibits an area of abnormal mucosal architecture.",
+            "The colon presents with a bleeding and irregular mucosal lesion.",
+            "The colon has a broad-based polyp with surface changes.",
+            "The colon displays abnormal tissue with a spongy appearance.",
+            "The colon shows a vascular, irregular mass on the lining.",
+            "The colon contains a prominent lesion with some minor bleeding.",
+            "The colon mucosa is effaced by a large polypoid structure.",
+            "The colon has a growth with an abnormal and porous surface."
+        ]
+    }
+}

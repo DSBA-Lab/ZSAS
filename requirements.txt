@@ -1,0 +1,24 @@
+# Tested with Python 3.9.16, CUDA 12.1, NVIDIA Tesla V100 (32 GB)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.1
+torchvision==0.18.1
+
+numpy==2.0.2
+scipy==1.13.1
+scikit-image==0.24.0
+scikit-learn==1.6.1
+opencv-python==4.12.0.88
+pillow==11.3.0
+pandas==2.3.3
+tabulate==0.9.0
+tqdm==4.67.1
+ftfy==6.1.1
+regex==2022.10.31
+huggingface-hub==0.35.3
+python-dotenv==1.1.1
+tenacity==9.1.2
+
+# CSTP generation with an MLLM (not needed when using the released CSTPs)
+openai==1.109.1
+anthropic==0.69.0
+google-genai==1.43.0

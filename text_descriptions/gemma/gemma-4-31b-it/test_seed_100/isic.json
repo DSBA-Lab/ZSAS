@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a smooth and uniform pale pink tone.",
+            "The skin has a consistent texture without any visible bumps.",
+            "The skin appears clear with no signs of discoloration.",
+            "The skin surface is soft and maintains a natural glow.",
+            "The skin displays a healthy and even pigment distribution.",
+            "The skin is free of any lesions or irregular spots.",
+            "The skin looks hydrated with a normal surface sheen.",
+            "The skin exhibits a seamless transition between different color tones.",
+            "The skin remains clear of any inflammatory red patches.",
+            "The skin shows no evidence of peeling or dry flakes.",
+            "The skin surface is flat and lacks any raised areas.",
+            "The skin has a natural opacity and consistent coloration.",
+            "The skin appears healthy with a smooth epidermal layer.",
+            "The skin shows no signs of bruising or vascular congestion.",
+            "The skin is free from any dark pigmented clusters.",
+            "The skin maintains a steady and uniform surface pattern.",
+            "The skin surface is intact without any open sores.",
+            "The skin exhibits a normal balance of moisture and oil.",
+            "The skin looks calm with no visible irritation present.",
+            "The skin is devoid of any symmetrical or asymmetrical spots."
+        ],
+        "Abnormal": [
+            "The skin shows a large asymmetric dark brown pigmented lesion.",
+            "The skin features irregular borders on a dark brown patch.",
+            "The skin exhibits variegated shades of brown and black pigment.",
+            "The skin displays an uneven distribution of dark brown spots.",
+            "The skin contains a mottled area of dark and light brown.",
+            "The skin shows a cluster of irregular dark brown dots.",
+            "The skin has a sprawling lesion with jagged outer edges.",
+            "The skin exhibits an abnormal accumulation of dark brown melanin.",
+            "The skin shows a multi-colored patch with deep brown centers.",
+            "The skin features a diffuse area of irregular brown pigmentation.",
+            "The skin displays a lesion with a non-uniform internal structure.",
+            "The skin has a dark brown spot with blurry margins.",
+            "The skin shows an asymmetrical growth of dark brown pigment.",
+            "The skin exhibits a patch of skin with uneven coloration.",
+            "The skin features dark brown streaks across a lighter area.",
+            "The skin displays a concentrated area of abnormal dark pigment.",
+            "The skin shows a lesion with distinct brown and tan zones.",
+            "The skin has a rough patch of dark brown discoloration.",
+            "The skin exhibits a wide lesion with inconsistent pigment density.",
+            "The skin shows a dark brown spot with irregular shading."
+        ]
+    }
+}

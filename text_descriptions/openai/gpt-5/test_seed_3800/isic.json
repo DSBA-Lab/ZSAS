@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with evenly distributed fine hairs.",
+            "The skin shows fine vellus hairs and uniform pigmentation.",
+            "The skin displays intact epidermis without visible lesions.",
+            "The skin demonstrates normal pores and consistent color tone.",
+            "The skin has mild dryness with faint physiologic lines.",
+            "The skin features even texture and sparse terminal hairs.",
+            "The skin presents uniform tan coloration under bright lighting.",
+            "The skin shows normal follicular openings without inflammation.",
+            "The skin is hair-bearing with an unremarkable surface pattern.",
+            "The skin has consistent pigmentation and no focal redness.",
+            "The skin exhibits subtle pores and normal hydration sheen.",
+            "The skin shows natural lines following Langer's lines.",
+            "The skin reveals soft vellus hairs and uniform background.",
+            "The skin appears evenly colored with no scaling.",
+            "The skin has smooth texture and physiologic hair distribution.",
+            "The skin shows delicate follicles and a stable hue.",
+            "The skin demonstrates normal elasticity without apparent defects.",
+            "The skin is intact, clean, and evenly illuminated.",
+            "The skin presents uniform background with light hair coverage.",
+            "The skin shows consistent texture across the observed area."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark macule with variegated pigmentation.",
+            "The skin presents a raised erythematous plaque with overlying scale.",
+            "The skin has clustered vesicles on an erythematous base.",
+            "The skin displays pustules with surrounding red halo and crust.",
+            "The skin exhibits a bleeding fissure across the epidermal surface.",
+            "The skin shows a shallow ulcer with yellow slough.",
+            "The skin reveals ecchymosis with deep purple discoloration patch.",
+            "The skin demonstrates lichenified plaque with accentuated skin lines.",
+            "The skin is edematous with pitting imprint from pressure.",
+            "The skin presents targetoid lesion with dusky central zone.",
+            "The skin shows crusted erosions with honey-colored exudate.",
+            "The skin displays atrophic scar with shiny depigmented center.",
+            "The skin exhibits linear excoriations and scattered pinpoint hemorrhages.",
+            "The skin reveals yellow crusts over inflamed hair follicles.",
+            "The skin has thick hyperkeratotic scale with deep cracks.",
+            "The skin shows mottled livedoid discoloration over a patch.",
+            "The skin appears jaundiced with diffuse yellow pigmentation.",
+            "The skin has angulated ulcer with black necrotic base.",
+            "The skin displays widespread erythema with overlying fine scale.",
+            "The skin demonstrates purpuric papules scattered along the lower leg."
+        ]
+    }
+}

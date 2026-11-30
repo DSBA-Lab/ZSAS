@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with consistent pores and tone.",
+            "The skin shows even coloration without focal patches.",
+            "The skin has fine, evenly distributed vellus hairs.",
+            "The skin displays a small, symmetric light-brown mole.",
+            "The skin looks hydrated with a subtle natural sheen.",
+            "The skin reveals intact surface without visible breaks.",
+            "The skin presents uniform texture and minimal visible pores.",
+            "The skin shows normal wrinkles following relaxed tension lines.",
+            "The skin appears well-perfused with healthy pink color.",
+            "The skin has regular follicles with non-inflamed openings.",
+            "The skin displays uniform freckling with smooth, clear borders.",
+            "The skin shows a flat, evenly pigmented café-au-lait patch.",
+            "The skin appears unbroken with no scaling or crusts.",
+            "The skin demonstrates normal blanching under gentle pressure.",
+            "The skin has consistent pigmentation across the inspected area.",
+            "The skin reveals soft vellus hairs crossing pale background.",
+            "The skin looks smooth with imperceptible follicular openings.",
+            "The skin displays supple elasticity when slightly stretched.",
+            "The skin shows no erythema, edema, or ecchymosis.",
+            "The skin appears uniformly dry without flaking scales."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark patch with variegation.",
+            "The skin has asymmetric borders and uneven brown pigmentation.",
+            "The skin displays a central lighter area within lesion.",
+            "The skin reveals coarse pigment network at the periphery.",
+            "The skin exhibits a notched, poorly defined lesion edge.",
+            "The skin presents scattered dots and globules across lesion.",
+            "The skin shows overlying hairs trapped within pigmented area.",
+            "The skin has an irregular blotch with darker peninsula.",
+            "The skin appears mottled with multiple shades of brown.",
+            "The skin demonstrates eccentric light area and dark rim.",
+            "The skin displays irregular streaks radiating from lesion border.",
+            "The skin shows blue-gray veil over pigmented region.",
+            "The skin has crusted erosion with surrounding erythematous halo.",
+            "The skin exhibits multiple purpuric spots not blanching.",
+            "The skin reveals yellow, flat plaques with waxy sheen.",
+            "The skin presents thick scaly plaque with silvery flakes.",
+            "The skin shows clustered vesicles on an erythematous base.",
+            "The skin has linear excoriations with superficial bleeding.",
+            "The skin appears jaundiced with diffuse yellow discoloration.",
+            "The skin demonstrates reticulate purplish mottling in branching patterns."
+        ]
+    }
+}

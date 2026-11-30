@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon has a smooth, pink mucosal surface.",
+            "The colon shows normal haustral folds and contours.",
+            "The colon lumen appears patent without any obstruction.",
+            "The colon displays a typical, healthy vascular pattern.",
+            "The colon mucosa is intact and uniformly colored.",
+            "The colon reveals a clean and unremarkable lining.",
+            "The colon surface is glistening under endoscopic light.",
+            "The colon shows no evidence of mucosal abnormalities.",
+            "The colon presents with healthy-appearing tissue throughout.",
+            "The colon has a regular and consistent fold pattern.",
+            "The colon lining is smooth without any growths.",
+            "The colon exhibits a normal, pinkish mucosal hue.",
+            "The colon walls are supple and well-distended.",
+            "The colon shows fine submucosal vessels clearly.",
+            "The colon mucosa appears healthy and well-vascularized.",
+            "The colon lumen is free of debris or fluid.",
+            "The colon has a uniform and unremarkable appearance.",
+            "The colon lining reflects the endoscope light brightly.",
+            "The colon is visualized with clear mucosal details.",
+            "The colon shows a normal caliber throughout the segment."
+        ],
+        "Abnormal": [
+            "The colon exhibits a large, sessile polyp on a fold.",
+            "The colon mucosa is diffusely erythematous and inflamed.",
+            "The colon shows multiple ulcerations with fibrinous exudate.",
+            "The colon has a friable and actively bleeding mass.",
+            "The colon reveals a circumferential, ulcerated tumor.",
+            "The colon presents with numerous diverticular openings.",
+            "The colon is obstructed by a large fungating lesion.",
+            "The colon displays patchy areas of severe mucosal inflammation.",
+            "The colon has a stricture preventing passage of the scope.",
+            "The colon lining is covered in pseudomembranous plaques.",
+            "The colon contains old blood and coffee-ground material.",
+            "The colon shows a flat, discolored lesion on the wall.",
+            "The colon has a pedunculated polyp with a thick stalk.",
+            "The colon mucosa appears granular and bleeds on contact.",
+            "The colon reveals a deep, penetrating ulcer with clean edges.",
+            "The colon displays tortuous and engorged submucosal vessels.",
+            "The colon wall is infiltrated by a firm mass.",
+            "The colon has a carpet-like villous adenoma present.",
+            "The colon lumen is narrowed by extrinsic compression.",
+            "The colon shows multiple small aphthous ulcers throughout."
+        ]
+    }
+}

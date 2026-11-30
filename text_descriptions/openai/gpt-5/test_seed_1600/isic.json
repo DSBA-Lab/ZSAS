@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform pink coloration.",
+            "The skin shows fine hairs over a pale surface.",
+            "The skin displays a small symmetric light brown mole.",
+            "The skin has evenly spaced pores with a gentle sheen.",
+            "The skin remains intact without redness or swelling.",
+            "The skin shows natural creases following joint lines.",
+            "The skin presents faint freckles with regular borders.",
+            "The skin exhibits even pigmentation across surrounding area.",
+            "The skin reflects light smoothly without scaling.",
+            "The skin shows a round mole with clear margin.",
+            "The skin appears hydrated with minimal visible pores.",
+            "The skin has uniform texture and consistent color.",
+            "The skin bears straight hairs lying flat and sparse.",
+            "The skin shows a tiny flat tan macule.",
+            "The skin displays fine vellus hairs without follicular plugs.",
+            "The skin demonstrates symmetrical pigmentation around the central mole.",
+            "The skin looks pale with evenly distributed hair.",
+            "The skin reveals a smooth sharply defined nevus.",
+            "The skin maintains uniform tone around the mole.",
+            "The skin surface appears clean without visible crusts."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark brown asymmetrical patch.",
+            "The skin presents a variegated lesion with uneven borders.",
+            "The skin displays central pallor within a dark plaque.",
+            "The skin has disrupted pigment network at the edges.",
+            "The skin exhibits radial streaming around an irregular mole.",
+            "The skin reveals scattered black dots over brown background.",
+            "The skin shows a notched border with asymmetric shape.",
+            "The skin surface appears scaly with adherent crusts.",
+            "The skin demonstrates bleeding points within the lesion.",
+            "The skin has an ulcerated center with surrounding pigmentation.",
+            "The skin appears swollen with diffuse erythematous patches.",
+            "The skin shows a blue white veil centrally.",
+            "The skin presents irregular streaks extending from the lesion.",
+            "The skin exhibits prominent hair trapped within the lesion.",
+            "The skin reveals multiple colors including tan, brown, black.",
+            "The skin displays a raised nodule with pearly surface.",
+            "The skin has serpentine vessels crossing the pigmented area.",
+            "The skin shows regression structures with whitish scar areas.",
+            "The skin demonstrates irregular dots and globules throughout.",
+            "The skin appears jaundiced with generalized yellow discoloration."
+        ]
+    }
+}

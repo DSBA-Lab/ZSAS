@@ -1,0 +1,48 @@
+{
+    "thyroid": {
+        "Normal": [
+            "The thyroid appears symmetric with smooth margins on the scan.",
+            "The thyroid has a uniform echogenicity and regular borders.",
+            "The thyroid displays a normal butterfly shape in the neck.",
+            "The thyroid shows a consistent texture without any interior masses.",
+            "The thyroid maintains a standard size and smooth outer contour.",
+            "The thyroid is positioned correctly relative to the trachea.",
+            "The thyroid appears homogeneous in color and shape on imaging.",
+            "The thyroid exhibits a clear boundary and normal overall volume.",
+            "The thyroid reflects a smooth surface without any visible nodules.",
+            "The thyroid is well-defined with a balanced bilateral appearance.",
+            "The thyroid shows no signs of swelling or structural distortion.",
+            "The thyroid presents a normal anatomical position and size.",
+            "The thyroid has a regular density across both lobes.",
+            "The thyroid looks smooth and symmetric in the ultrasound view.",
+            "The thyroid shows a consistent internal pattern without interruptions.",
+            "The thyroid maintains a slender and uniform shape.",
+            "The thyroid appears normal with a smooth outer capsule.",
+            "The thyroid is seen as a symmetric pair of lobes.",
+            "The thyroid has a regular grey scale on the image.",
+            "The thyroid displays a smooth and continuous outer edge."
+        ],
+        "Abnormal": [
+            "The thyroid contains a large, dark cystic nodule in the lobe.",
+            "The thyroid appears enlarged with an irregular, bumpy outer surface.",
+            "The thyroid shows multiple small, bright calcifications within the tissue.",
+            "The thyroid is asymmetric with one lobe significantly larger than other.",
+            "The thyroid exhibits a jagged border and uneven internal density.",
+            "The thyroid contains a prominent, solid mass with irregular edges.",
+            "The thyroid appears swollen and displaces the adjacent trachea.",
+            "The thyroid shows a heterogeneous pattern with mixed dark patches.",
+            "The thyroid has a distorted shape due to a large cyst.",
+            "The thyroid displays a hypervascular pattern with increased blood flow.",
+            "The thyroid is shrunken and appears uneven and scarred.",
+            "The thyroid contains several distinct, rounded nodules of varying sizes.",
+            "The thyroid shows a blurred margin with infiltrating surrounding tissue.",
+            "The thyroid appears enlarged with a grainy, mottled texture.",
+            "The thyroid has a deep, irregular indentation on the right lobe.",
+            "The thyroid reveals a complex mass with both fluid and solids.",
+            "The thyroid is excessively enlarged and extends down the neck.",
+            "The thyroid shows a localized area of extreme brightness.",
+            "The thyroid displays a distorted architecture with irregular internal septa.",
+            "The thyroid contains a suspicious, irregularly shaped white lesion."
+        ]
+    }
+}

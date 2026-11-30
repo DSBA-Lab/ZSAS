@@ -1,0 +1,48 @@
+{
+    "thyroid": {
+        "Normal": [
+            "The thyroid appears as a homogenous, mid-gray glandular tissue.",
+            "The thyroid has smooth, well-defined outer margins and borders.",
+            "The thyroid shows a uniform echogenic pattern across the lobe.",
+            "The thyroid maintains a regular, symmetrical butterfly shape overall.",
+            "The thyroid displays a consistent internal texture without focal gaps.",
+            "The thyroid gland is seen with a normal smooth surface.",
+            "The thyroid parenchyma exhibits a standard, fine granular appearance.",
+            "The thyroid lobes are proportional in size and thickness.",
+            "The thyroid shows no visible cysts or solid internal masses.",
+            "The thyroid is well-contained within its anatomical capsule boundary.",
+            "The thyroid appears clear of any internal dark void spaces.",
+            "The thyroid possesses a balanced distribution of echogenic reflections.",
+            "The thyroid exhibits a normal relationship with adjacent soft tissues.",
+            "The thyroid gland shows no sign of enlargement or swelling.",
+            "The thyroid texture remains consistent throughout the entire ultrasound view.",
+            "The thyroid presents as a solid, uniform gray organ structure.",
+            "The thyroid margins are crisp and follow a natural curve.",
+            "The thyroid shows an even density across the scanned section.",
+            "The thyroid lacks any focal disruptions in its parenchymal tissue.",
+            "The thyroid maintains a smooth and continuous external contour."
+        ],
+        "Abnormal": [
+            "The thyroid contains a large, dark, fluid-filled cystic lesion.",
+            "The thyroid shows a prominent anechoic void within the lobe.",
+            "The thyroid exhibits a large cystic mass with internal septations.",
+            "The thyroid gland has a localized area of dark fluid.",
+            "The thyroid displays a distorted shape due to a cyst.",
+            "The thyroid contains a well-defined, dark, oval-shaped cystic structure.",
+            "The thyroid parenchyma is displaced by a large fluid collection.",
+            "The thyroid shows an irregular internal architecture with dark pockets.",
+            "The thyroid features a large, thin-walled cyst in the lobe.",
+            "The thyroid is enlarged by a dominant, dark cystic lesion.",
+            "The thyroid presents a non-homogenous appearance with a fluid void.",
+            "The thyroid exhibits a large, dark area with internal walls.",
+            "The thyroid contains a cystic nodule that disrupts the texture.",
+            "The thyroid shows a distinct lack of echo in one area.",
+            "The thyroid gland contains a large, dark, encapsulated fluid mass.",
+            "The thyroid exhibits an asymmetrical shape caused by a cyst.",
+            "The thyroid parenchyma is interrupted by a large black void.",
+            "The thyroid shows a cystic lesion with internal linear echoes.",
+            "The thyroid displays a significant focal area of anechoic fluid.",
+            "The thyroid is distorted by a large internal cystic growth."
+        ]
+    }
+}

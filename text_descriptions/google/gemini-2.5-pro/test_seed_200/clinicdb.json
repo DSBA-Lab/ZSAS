@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon displays smooth and intact mucosal lining.",
+            "The colon has a clean and unobstructed lumen.",
+            "The colon shows well-defined, regular haustral folds.",
+            "The colon exhibits a normal, visible vascular pattern.",
+            "The colon appears uniformly pink and healthy throughout.",
+            "The colon lumen is patent with no obstructions visible.",
+            "The colon mucosa is glistening and well-lubricated.",
+            "The colon shows no signs of inflammation or erythema.",
+            "The colon has a normal, continuous surface texture.",
+            "The colon reveals clear views of the circular folds.",
+            "The colon shows a soft and pliable wall structure.",
+            "The colon is free of any lesions or growths.",
+            "The colon presents a consistent and healthy mucosal color.",
+            "The colon has a clearly visible and open lumen.",
+            "The colon displays a fine submucosal vascular pattern.",
+            "The colon mucosa reflects the endoscope light normally.",
+            "The colon shows distinct and symmetrical haustral markings.",
+            "The colon is clean with minimal residual fluid.",
+            "The colon wall expands easily with air insufflation.",
+            "The colon shows a healthy and unremarkable appearance."
+        ],
+        "Abnormal": [
+            "The colon shows a large, fungating mass on the wall.",
+            "The colon has multiple sessile polyps scattered throughout.",
+            "The colon displays severe inflammation and mucosal friability.",
+            "The colon contains a significant amount of fresh blood.",
+            "The colon reveals a deep, well-demarcated ulcer crater.",
+            "The colon is obstructed by a large, impacted stool.",
+            "The colon presents with a pedunculated polyp on a stalk.",
+            "The colon shows numerous diverticular openings in the wall.",
+            "The colon has a fibrotic stricture narrowing the lumen.",
+            "The colon exhibits diffuse erythema and loss of vasculature.",
+            "The colon mucosa is covered in thick purulent exudate.",
+            "The colon contains a foreign object lodged in the lumen.",
+            "The colon wall is perforated with visible intestinal contents.",
+            "The colon shows a flat, discolored lesion on the mucosa.",
+            "The colon has areas of necrosis and blackened tissue.",
+            "The colon displays a large, bleeding arteriovenous malformation.",
+            "The colon lumen is completely blocked by a tumor.",
+            "The colon shows a cobblestone appearance from inflammation.",
+            "The colon presents with a large, actively bleeding ulcer.",
+            "The colon wall has a visible ischemic appearance."
+        ]
+    }
+}

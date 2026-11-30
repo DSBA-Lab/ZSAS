@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZSAS: Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts</title>
+<meta name="description" content="ZSAS segments anomalies in unseen classes with CLIP and class-specific text prompts that a multimodal large language model writes for each class.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ZSAS: Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts">
+<meta property="og:description" content="Zero-shot anomaly segmentation with CLIP and class-specific text prompts written by a multimodal large language model.">
+<meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1624" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2439'/%3E%3Ccircle cx='15' cy='17' r='8' fill='none' stroke='%237da5d5' stroke-width='3'/%3E%3Ccircle cx='21' cy='11' r='4' fill='%23de9419'/%3E%3C/svg%3E">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("zsas-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top">ZSAS</a>
+    <nav aria-label="Sections">
+      <a class="opt" href="#abstract">Abstract</a>
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a class="opt" href="#maps">Maps</a>
+      <a class="opt" href="#prompts">Prompts</a>
+      <a href="#cite">Cite</a>
+    </nav>
+    <button class="theme" type="button" id="theme" aria-label="Switch between light and dark">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+    </button>
+    <a class="lab" href="https://dsba.snu.ac.kr/" aria-label="DSBA Lab"><img src="assets/img/dsba-logo.svg" alt="" width="24" height="24"><span>DSBA Lab</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <h1><span class="name">ZSAS</span>Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts</h1>
+    <div class="byline">
+      <ul class="authors">
+        <li>Junyeong Son<sup>1*</sup></li>
+        <li>Woojun Lee<sup>2*</sup></li>
+        <li>Siyul Sung<sup>1</sup></li>
+        <li>Pilsung Kang<sup>2†</sup></li>
+      </ul>
+      <p class="affil"><sup>1</sup>Korea University, <sup>2</sup>Seoul National University · <a href="https://dsba.snu.ac.kr/">DSBA Lab</a></p>
+      <p class="affil small"><sup>*</sup>Equal contribution, <sup>†</sup>Corresponding author</p>
+      <p class="venue">IEEE Transactions on Automation Science and Engineering, 2026</p>
+      <p class="lede">A multimodal large language model writes text prompts for each class, and CLIP with small residual adapters uses them to segment anomalies in classes it was never trained on.</p>
+      <div class="actions">
+        <a class="btn primary" data-link="paper" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+          <span>Paper <small></small></span>
+        </a>
+        <a class="btn" data-link="code" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5"/></svg>
+          <span>Code <small></small></span>
+        </a>
+        <a class="btn" href="#cite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6"/></svg>
+          <span>BibTeX</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="console">
+      <div class="console-stage">
+        <div class="reveal" id="hero-reveal">
+          <img src="assets/img/maps/hazelnut-image.webp" width="480" height="480" alt="A hazelnut from the test set of MVTec AD.">
+          <img class="over" id="hero-over" src="assets/img/maps/hazelnut-ours.webp" width="480" height="480" alt="The same hazelnut with the anomaly map of ZSAS on the right of the divider.">
+          <span class="handle"></span>
+          <span class="tag l">Image</span>
+          <span class="tag r" id="hero-tag">ZSAS</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Position of the divider between the image and the map">
+        </div>
+      </div>
+      <div class="console-body">
+        <h2>What the MLLM wrote for <span>hazelnut</span></h2>
+        <div class="said">
+          <div class="normal">
+            <h3><b>Normal</b></h3>
+            <ul>
+              <li>The hazelnut rests on a dark background, shell intact.</li>
+              <li>The hazelnut shows uniform reddish-brown color with fine ridges.</li>
+              <li>The hazelnut displays a circular basal scar, edges clean.</li>
+            </ul>
+          </div>
+          <div class="abnormal">
+            <h3><b>Abnormal</b></h3>
+            <ul>
+              <li>The hazelnut shows a long crack exposing kernel.</li>
+              <li>The hazelnut has black mold spots around the base.</li>
+              <li>The hazelnut features a drilled hole straight through.</li>
+            </ul>
+          </div>
+        </div>
+        <p>Six of the 40 sentences written for the class hazelnut of MVTec AD from its name and one reference image. <a href="#prompts">Browse every class</a>.</p>
+        <fieldset>
+          <legend>Right of the divider</legend>
+          <div class="seg">
+            <label><input type="radio" name="hero-side" value="ours" checked>ZSAS</label>
+            <label><input type="radio" name="hero-side" value="gt">Ground truth</label>
+          </div>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block abstract" id="abstract">
+  <div class="wrap">
+    <h2>Abstract</h2>
+    <div class="cols">
+      <p>Zero-shot anomaly segmentation (ZSAS) detects anomalous regions in unseen classes without training samples, and is valuable in data-restricted industrial and medical domains. Existing methods based on CLIP rely on class-agnostic text prompts that fail to capture class-specific anomaly characteristics, resulting in semantic ambiguity and misalignment with patch-level visual features.</p>
+      <p>We use a multimodal large language model (MLLM) to automatically generate class-specific text prompts (CSTPs), which describe each class's physical structure, normal patterns, and representative anomaly characteristics. An adapter-based residual connection structure and an alternating learning strategy enable stable training while preserving CLIP's pretrained knowledge. On diverse industrial and medical datasets, the approach attains the highest mean anomaly detection score (mAD) over the two domains and the strongest medical-domain performance, with a substantially better accuracy and efficiency trade-off in inference speed and memory.</p>
+    </div>
+    <ul class="stats">
+      <li><b>57.7</b><span>mAD over the industrial and medical domains, the highest of six methods</span></li>
+      <li><b>56.1</b><span>mAD on the six medical datasets, the highest of six methods</span></li>
+      <li><b>218<small>ms</small></b><span>and 2,280 MB of GPU memory per image</span></li>
+      <li><b>$0.007</b><span>to write the prompts of one class, paid once per class</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="method">
+  <div class="wrap">
+    <h2>Prompts written for each class, adapters trained in turns</h2>
+    <ol class="trio">
+      <li><div><b>Class-specific text prompts</b><span>An MLLM, GPT-5 by default, reads the class name and one reference image and writes 20 normal and 20 abnormal sentences for the class. They are written once per class and reused for every image.</span></div></li>
+      <li><div><b>Residual adapters</b><span>CLIP ViT-L/14 at 336 px stays frozen. Each adapter is a bias-free linear layer with LeakyReLU, added with weight 0.1 in image layers 1 to 6 and text layers 1 to 3. Together they have 11.8M trainable parameters.</span></div></li>
+      <li><div><b>Alternating learning</b><span>Even epochs train the text adapter and odd epochs train the image adapter, for 16 epochs on an auxiliary dataset whose classes never overlap the test classes. At inference the two anomaly maps are averaged.</span></div></li>
+    </ol>
+
+    <figure>
+      <button class="plate" type="button" aria-label="Enlarge the overview figure">
+        <img src="assets/img/fig/overview.webp" width="2399" height="1781" loading="lazy" alt="Pipeline diagram. In training, the MLLM writes CSTPs for the classes of an auxiliary dataset and the image and text adapters of CLIP are updated alternately. In inference, CSTPs of the test class guide both encoders and the two anomaly maps are averaged.">
+      </button>
+      <figcaption class="wide"><b>Training and inference.</b> The MLLM writes CSTPs, the image and text adapters are updated alternately on an auxiliary dataset, and at inference the two anomaly maps are averaged. Select the figure to enlarge it.</figcaption>
+    </figure>
+
+    <div class="duo">
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on class-agnostic and class-specific prompts">
+          <img src="assets/img/fig/teaser.webp" width="2400" height="1396" loading="lazy" alt="Comparison of anomaly segmentation with class-agnostic text prompts and with class-specific text prompts.">
+        </button>
+        <figcaption><b>Class-agnostic and class-specific prompts.</b> Anomaly segmentation with class-agnostic prompts and with class-specific prompts.</figcaption>
+      </figure>
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on alignment with patch features">
+          <img src="assets/img/fig/alignment.webp" width="2400" height="939" loading="lazy" alt="Comparison of how class-agnostic and class-specific text prompts align with patch-level image features.">
+        </button>
+        <figcaption><b>Alignment with patch features.</b> Class-agnostic and class-specific prompts compared by their alignment with patch-level features.</figcaption>
+      </figure>
+    </div>
+    <div class="duo">
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on CSTP generation">
+          <img src="assets/img/fig/cstp.webp" width="2400" height="717" loading="lazy" alt="CSTP generation. An input prompt and one reference image go to the MLLM, which writes normal and abnormal descriptions of the class.">
+        </button>
+        <figcaption><b>CSTP generation.</b> An input prompt and one reference image go to the MLLM, which writes normal and abnormal descriptions.</figcaption>
+      </figure>
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on adapters and alternating learning">
+          <img src="assets/img/fig/adapter.webp" width="2400" height="1147" loading="lazy" alt="Residual adapters in the early layers of the CLIP image and text encoders, and the two phases of alternating learning.">
+        </button>
+        <figcaption><b>Adapters and alternating learning.</b> Residual adapters in the early CLIP layers, and the two phases of alternating learning.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="results">
+  <div class="wrap">
+    <h2>Highest mAD overall and in the medical domain</h2>
+    <p class="measure">ZSAS has the highest mAD of the six methods on the average of the two domains (57.7) and on the medical datasets (56.1). On the industrial average Bayes-PFL is higher, 61.0 against 59.2.</p>
+
+    <div class="controls">
+      <fieldset>
+        <legend class="visually-hidden">Domain</legend>
+        <div class="seg">
+          <label><input type="radio" name="domain" value="industrial">Industrial</label>
+          <label><input type="radio" name="domain" value="medical">Medical</label>
+          <label><input type="radio" name="domain" value="overall" checked>Overall</label>
+        </div>
+      </fieldset>
+      <p class="hint">Select a column to sort by it.</p>
+    </div>
+    <div class="tablewrap">
+      <table id="cmp-table"><caption class="visually-hidden">Comparison with existing zero-shot anomaly segmentation methods</caption></table>
+    </div>
+    <p class="note"><b id="cmp-note"></b> Pixel-level metrics in percent. R is AUROC, F is F1-max, A is AP, P is AUPRO, I is IoU-max, and mAD is the mean of the five. Bold marks the best value of a column, and the bars show the column the table is sorted by.</p>
+    <p class="note">Weights trained on MVTec AD are used for every dataset except MVTec AD, which uses weights trained on VisA, so training and test classes never overlap. Only the test split of each dataset is used.</p>
+
+    <h3>ZSAS on each dataset</h3>
+    <div class="controls">
+      <fieldset>
+        <legend class="visually-hidden">Datasets shown</legend>
+        <div class="seg">
+          <label><input type="radio" name="dsdomain" value="all" checked>All 11</label>
+          <label><input type="radio" name="dsdomain" value="industrial">Industrial</label>
+          <label><input type="radio" name="dsdomain" value="medical">Medical</label>
+        </div>
+      </fieldset>
+    </div>
+    <div class="tablewrap">
+      <table id="ds-table"><caption class="visually-hidden">Results of ZSAS on each dataset</caption></table>
+    </div>
+    <p class="note">The last column is the mean and standard deviation of mAD over 30 independent CSTP sets.</p>
+  </div>
+</section>
+
+<section class="block" id="maps">
+  <div class="wrap">
+    <h2>Anomaly maps next to four zero-shot methods</h2>
+    <div class="viewer">
+      <div>
+        <div class="reveal" id="map-reveal">
+          <img id="map-base" src="assets/img/maps/hazelnut-image.webp" width="480" height="480" loading="lazy" alt="Hazelnut, input image">
+          <img class="over" id="map-over" src="assets/img/maps/hazelnut-ours.webp" width="480" height="480" loading="lazy" alt="Hazelnut, anomaly map of ZSAS">
+          <span class="handle"></span>
+          <span class="tag l">Image</span>
+          <span class="tag r" id="map-tag">ZSAS</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Position of the divider between the image and the map">
+        </div>
+        <p class="viewer-meta" id="map-meta" aria-live="polite"></p>
+        <p class="viewer-meta"><button class="linkish" type="button" id="map-prompts">Read the prompts written for this class</button></p>
+      </div>
+      <div class="viewer-side">
+        <fieldset>
+          <legend>Sample</legend>
+          <div class="thumbs" id="map-thumbs"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Shown right of the divider</legend>
+          <div class="methods" id="map-methods"></div>
+        </fieldset>
+        <p class="note">Eight classes from the industrial and medical test sets, with the ground truth and the maps of WinCLIP, AnoVL, AnomalyCLIP, AdaCLIP and ZSAS. Drag the divider, or use the arrow keys while it has focus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="prompts">
+  <div class="wrap">
+    <h2>The prompts the MLLM wrote</h2>
+    <p class="measure">GPT-5 wrote these prompts from the class name and one reference image, 20 normal and 20 abnormal sentences per class. They are the sets behind the reported numbers. They are released with the code, so the results can be reproduced without an API key.</p>
+
+    <div class="browser">
+      <div class="fields">
+        <label>Dataset <select id="p-dataset" disabled><option>Loading</option></select></label>
+        <label>Class <select id="p-class" disabled><option>Loading</option></select></label>
+        <label>Filter <input id="p-filter" type="search" placeholder="A word to look for, such as crack" autocomplete="off" disabled></label>
+      </div>
+      <p class="status" id="p-status" role="status">Loading the prompts.</p>
+      <div class="said" id="p-lists" hidden>
+        <div class="normal">
+          <h3><b>Normal</b><span id="p-normal-n"></span></h3>
+          <ol id="p-normal"></ol>
+          <p class="empty" id="p-normal-none" hidden>No normal sentence contains it.</p>
+        </div>
+        <div class="abnormal">
+          <h3><b>Abnormal</b><span id="p-abnormal-n"></span></h3>
+          <ol id="p-abnormal"></ol>
+          <p class="empty" id="p-abnormal-none" hidden>No abnormal sentence contains it.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3>Which MLLM, and at what cost</h3>
+    <div class="pair">
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on the choice of MLLM">
+          <img src="assets/img/fig/mllm.webp" width="2400" height="866" loading="lazy" alt="mAD on the industrial and medical datasets with CSTPs written by GPT-5, Claude-Opus-4.1, Gemini-2.5-Pro, Gemma-4-31B and Qwen-3-VL-32B-Instruct. The values vary little.">
+        </button>
+        <figcaption><b>Choice of MLLM.</b> mAD with five MLLMs used for CSTP generation. The variation among them is small.</figcaption>
+      </figure>
+      <div>
+        <div class="tablewrap">
+          <table id="cost-table">
+            <caption class="visually-hidden">Cost of generating the CSTPs of one class</caption>
+            <thead><tr><th scope="col">MLLM</th><th scope="col">Tokens in / out</th><th scope="col">Total ($)</th></tr></thead>
+          </table>
+        </div>
+        <p class="note">Cost of the prompts of one class. It is paid once per class, and the prompts are reused for every image. The two open models are priced at the rate of a hosted endpoint.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="analysis">
+  <div class="wrap">
+    <h2>Ablation, efficiency and hard cases</h2>
+    <div class="pair">
+      <div>
+        <div class="tablewrap">
+          <table id="abl-table">
+            <caption class="visually-hidden">Ablation of the three components on VisA</caption>
+            <thead><tr><th class="mid" scope="col">CSTP</th><th class="mid" scope="col">Residual</th><th class="mid" scope="col">Alternating</th><th scope="col">R</th><th scope="col">F</th><th scope="col">A</th><th scope="col">P</th><th scope="col">I</th><th scope="col">mAD</th></tr></thead>
+          </table>
+        </div>
+        <p class="note">Ablation on VisA with the weights trained on MVTec AD. Residual is the residual adapters and Alternating is alternating learning.</p>
+      </div>
+      <div>
+        <h3>Each component adds to the result</h3>
+        <p>On VisA, mAD rises from 25.4 without any of the three components to 44.1 with the residual adapters, 48.1 when CSTPs are added, and 52.2 with alternating learning as well.</p>
+        <p>The reference image matters too. When the MLLM is given only the class name, mAD drops by 2.0 %p on the industrial data and by 6.4 %p on the medical data.</p>
+      </div>
+    </div>
+
+    <h3>Further analysis</h3>
+    <div class="gallery">
+      <figure class="full">
+        <button class="plate" type="button" aria-label="Enlarge the qualitative comparison">
+          <img src="assets/img/fig/qualitative.webp" width="2400" height="1922" loading="lazy" alt="Grid of anomaly maps for eight classes of industrial and medical datasets: input image, ground truth, four existing methods and ZSAS.">
+        </button>
+        <figcaption class="wide"><b>Qualitative comparison.</b> Anomaly maps across industrial and medical datasets. This is the static version of the viewer above.</figcaption>
+      </figure>
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on the reference image">
+          <img src="assets/img/fig/reference.webp" width="2399" height="1197" loading="lazy" alt="Bar chart of the gain in mAD on each dataset when the MLLM receives a reference image in addition to the class name.">
+        </button>
+        <figcaption><b>Effect of the reference image.</b> Gain in mAD on each dataset from giving the MLLM a reference image in addition to the class name.</figcaption>
+      </figure>
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on efficiency">
+          <img src="assets/img/fig/efficiency.webp" width="2400" height="1202" loading="lazy" alt="Two charts with the same backbone and input size for all methods: latency against mAD, and maximum VRAM.">
+        </button>
+        <figcaption><b>Efficiency.</b> Latency against mAD, and maximum VRAM, with the same backbone and input size for every method.</figcaption>
+      </figure>
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on anomaly size">
+          <img src="assets/img/fig/size.webp" width="2400" height="992" loading="lazy" alt="Charts of the sensitivity to anomaly size on VisA.">
+        </button>
+        <figcaption><b>Anomaly size.</b> Sensitivity to anomaly size on VisA.</figcaption>
+      </figure>
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on hard categories">
+          <img src="assets/img/fig/challenging.webp" width="2400" height="1524" loading="lazy" alt="Results and examples on hard categories: the texture classes of MVTec AD and the hardest medical cases.">
+        </button>
+        <figcaption><b>Hard categories.</b> The texture classes of MVTec AD and the hardest medical cases.</figcaption>
+      </figure>
+      <figure>
+        <button class="plate" type="button" aria-label="Enlarge the figure on failure cases">
+          <img src="assets/img/fig/failure.webp" width="2400" height="1042" loading="lazy" alt="Failure cases on VisA and MVTec AD in which a component of the object is missing.">
+        </button>
+        <figcaption><b>Failure cases.</b> Anomalies in which a component is missing, on VisA and MVTec AD.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="cite">
+  <div class="wrap">
+    <h2>Cite</h2>
+    <div class="bib">
+      <button class="copy" type="button" id="copy">Copy</button>
+<pre id="bibtex">@ARTICLE{11783453,
+  author={Son, Junyeong and Lee, Woojun and Sung, Siyul and Kang, Pilsung},
+  journal={IEEE Transactions on Automation Science and Engineering},
+  title={Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts},
+  year={2026},
+  volume={23},
+  number={},
+  pages={20270-20285},
+  keywords={Modeling;Training;Visualization;Learning (artificial intelligence);Anomaly detection;Conferences;Computers;Poles and zeros;Computer vision;Transistors;Image anomaly segmentation;zero-shot anomaly segmentation;multimodal large language models},
+  doi={10.1109/TASE.2026.3752260}}</pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>The code is released under the MIT License. The images on this page come from the test sets of the evaluation datasets, and each dataset keeps the license of its source.</p>
+    <p>ZSAS builds on <a href="https://github.com/mlfoundations/open_clip">OpenCLIP</a>. Its data loaders and dataset layouts follow <a href="https://github.com/zqhang/AnomalyCLIP">AnomalyCLIP</a> and <a href="https://github.com/caoyunkang/AdaCLIP">AdaCLIP</a>.</p>
+  </div>
+</footer>
+
+<dialog class="zoom" id="zoom" aria-label="Enlarged figure">
+  <form method="dialog"><button type="submit">Close</button></form>
+  <img id="zoom-img" src="assets/img/fig/overview.webp" width="2399" height="1781" loading="lazy" alt="">
+</dialog>
+
+<noscript><p style="padding:1rem;text-align:center">The tables, the map viewer and the prompt browser need JavaScript. All numbers are in the paper.</p></noscript>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

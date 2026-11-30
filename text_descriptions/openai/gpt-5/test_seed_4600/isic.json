@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin looks evenly pale with fine superficial hairs.",
+            "The skin shows smooth texture and uniform light pigmentation.",
+            "The skin displays a symmetrical small freckle with clear edges.",
+            "The skin has normal pores and consistent surface sheen.",
+            "The skin appears hydrated, supple, and free of scaling.",
+            "The skin exhibits even color without blotches or streaks.",
+            "The skin presents flat, uniform pigmentation around hair shafts.",
+            "The skin shows intact epidermis without crusts or erosions.",
+            "The skin looks unbroken, with consistent light peach tone.",
+            "The skin demonstrates regular follicular openings and minimal oiliness.",
+            "The skin appears calm, without redness or swelling.",
+            "The skin reveals a smooth, circular light-brown macule.",
+            "The skin maintains even illumination with no shadowing artifacts.",
+            "The skin exhibits fine vellus hair crossing uniformly.",
+            "The skin shows a neat, round mole with symmetry.",
+            "The skin looks balanced, neither oily nor flaky.",
+            "The skin presents uniform capillary blush without mottling.",
+            "The skin appears evenly tanned with clear margins.",
+            "The skin shows consistent pigmentation surrounding follicles and pores.",
+            "The skin remains flat without nodules or protrusions."
+        ],
+        "Abnormal": [
+            "The skin shows an asymmetrical brown patch with irregular borders.",
+            "The skin displays variegated pink and dark-brown pigmentation centrally.",
+            "The skin presents a raised nodule with uneven surface.",
+            "The skin exhibits blurred margins and surrounding light-brown smudging.",
+            "The skin appears mottled with scattered irregular brown dots.",
+            "The skin reveals a focal crust within a pigmented area.",
+            "The skin shows radial streaks extending from the lesion.",
+            "The skin demonstrates asymmetrical color distribution with darker periphery.",
+            "The skin displays interrupted network and irregular blotches.",
+            "The skin appears with an erythematous halo surrounding plaque.",
+            "The skin presents irregular notches and a jagged outline.",
+            "The skin exhibits surface scale overlying pink-brown pigmentation.",
+            "The skin shows focal ulceration with shiny moist base.",
+            "The skin reveals multiple colors including tan, pink, and black.",
+            "The skin appears thickened with a central depressed area.",
+            "The skin displays dotted vessels scattered unevenly across lesion.",
+            "The skin presents a bleeding point within the patch.",
+            "The skin shows milky-white veil obscuring underlying pattern.",
+            "The skin exhibits satellites of pigment beyond main lesion.",
+            "The skin appears inflamed with surrounding swelling and redness."
+        ]
+    }
+}

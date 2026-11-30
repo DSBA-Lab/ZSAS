@@ -1,0 +1,4307 @@
+{
+    "train": {
+        "thyroid": []
+    },
+    "test": {
+        "thyroid": [
+            {
+                "img_path": "tn3k/test/defect/0000.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0000.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0001.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0001.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0002.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0002.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0003.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0003.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0004.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0004.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0005.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0005.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0006.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0006.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0007.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0007.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0008.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0008.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0009.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0009.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0010.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0010.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0011.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0011.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0012.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0012.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0013.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0013.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0014.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0014.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0015.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0015.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0016.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0016.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0017.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0017.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0018.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0018.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0019.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0019.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0020.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0020.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0021.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0021.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0022.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0022.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0023.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0023.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0024.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0024.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0025.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0025.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0026.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0026.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0027.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0027.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0028.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0028.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0029.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0029.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0030.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0030.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0031.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0031.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0032.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0032.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0033.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0033.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0034.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0034.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0035.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0035.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0036.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0036.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0037.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0037.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0038.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0038.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0039.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0039.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0040.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0040.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0041.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0041.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0042.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0042.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0043.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0043.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0044.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0044.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0045.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0045.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0046.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0046.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0047.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0047.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0048.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0048.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0049.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0049.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0050.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0050.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0051.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0051.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0052.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0052.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0053.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0053.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0054.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0054.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0055.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0055.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0056.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0056.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0057.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0057.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0058.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0058.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0059.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0059.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0060.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0060.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0061.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0061.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0062.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0062.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0063.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0063.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0064.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0064.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0065.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0065.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0066.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0066.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0067.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0067.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0068.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0068.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0069.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0069.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0070.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0070.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0071.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0071.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0072.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0072.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0073.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0073.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0074.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0074.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0075.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0075.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0076.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0076.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0077.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0077.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0078.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0078.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0079.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0079.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0080.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0080.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0081.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0081.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0082.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0082.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0083.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0083.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0084.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0084.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0085.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0085.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0086.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0086.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0087.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0087.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0088.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0088.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0089.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0089.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0090.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0090.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0091.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0091.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0092.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0092.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0093.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0093.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0094.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0094.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0095.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0095.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0096.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0096.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0097.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0097.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0098.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0098.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0099.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0099.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0100.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0100.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0101.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0101.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0102.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0102.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0103.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0103.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0104.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0104.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0105.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0105.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0106.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0106.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0107.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0107.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0108.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0108.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0109.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0109.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0110.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0110.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0111.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0111.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0112.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0112.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0113.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0113.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0114.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0114.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0115.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0115.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0116.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0116.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0117.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0117.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0118.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0118.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0119.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0119.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0120.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0120.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0121.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0121.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0122.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0122.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0123.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0123.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0124.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0124.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0125.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0125.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0126.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0126.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0127.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0127.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0128.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0128.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0129.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0129.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0130.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0130.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0131.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0131.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0132.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0132.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0133.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0133.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0134.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0134.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0135.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0135.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0136.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0136.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0137.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0137.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0138.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0138.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0139.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0139.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0140.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0140.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0141.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0141.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0142.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0142.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0143.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0143.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0144.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0144.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0145.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0145.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0146.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0146.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0147.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0147.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0148.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0148.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0149.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0149.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0150.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0150.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0151.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0151.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0152.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0152.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0153.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0153.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0154.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0154.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0155.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0155.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0156.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0156.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0157.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0157.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0158.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0158.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0159.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0159.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0160.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0160.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0161.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0161.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0162.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0162.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0163.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0163.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0164.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0164.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0165.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0165.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0166.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0166.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0167.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0167.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0168.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0168.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0169.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0169.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0170.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0170.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0171.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0171.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0172.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0172.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0173.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0173.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0174.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0174.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0175.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0175.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0176.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0176.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0177.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0177.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0178.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0178.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0179.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0179.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0180.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0180.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0181.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0181.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0182.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0182.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0183.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0183.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0184.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0184.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0185.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0185.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0186.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0186.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0187.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0187.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0188.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0188.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0189.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0189.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0190.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0190.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0191.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0191.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0192.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0192.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0193.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0193.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0194.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0194.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0195.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0195.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0196.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0196.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0197.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0197.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0198.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0198.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0199.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0199.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0200.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0200.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0201.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0201.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0202.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0202.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0203.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0203.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0204.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0204.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0205.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0205.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0206.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0206.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0207.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0207.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0208.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0208.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0209.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0209.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0210.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0210.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0211.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0211.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0212.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0212.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0213.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0213.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0214.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0214.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0215.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0215.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0216.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0216.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0217.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0217.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0218.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0218.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0219.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0219.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0220.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0220.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0221.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0221.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0222.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0222.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0223.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0223.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0224.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0224.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0225.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0225.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0226.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0226.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0227.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0227.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0228.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0228.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0229.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0229.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0230.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0230.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0231.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0231.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0232.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0232.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0233.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0233.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0234.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0234.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0235.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0235.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0236.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0236.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0237.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0237.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0238.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0238.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0239.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0239.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0240.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0240.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0241.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0241.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0242.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0242.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0243.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0243.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0244.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0244.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0245.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0245.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0246.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0246.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0247.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0247.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0248.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0248.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0249.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0249.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0250.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0250.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0251.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0251.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0252.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0252.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0253.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0253.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0254.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0254.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0255.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0255.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0256.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0256.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0257.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0257.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0258.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0258.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0259.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0259.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0260.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0260.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0261.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0261.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0262.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0262.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0263.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0263.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0264.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0264.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0265.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0265.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0266.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0266.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0267.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0267.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0268.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0268.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0269.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0269.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0270.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0270.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0271.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0271.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0272.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0272.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0273.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0273.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0274.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0274.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0275.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0275.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0276.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0276.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0277.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0277.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0278.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0278.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0279.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0279.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0280.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0280.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0281.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0281.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0282.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0282.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0283.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0283.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0284.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0284.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0285.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0285.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0286.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0286.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0287.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0287.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0288.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0288.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0289.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0289.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0290.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0290.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0291.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0291.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0292.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0292.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0293.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0293.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0294.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0294.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0295.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0295.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0296.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0296.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0297.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0297.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0298.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0298.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0299.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0299.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0300.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0300.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0301.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0301.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0302.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0302.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0303.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0303.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0304.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0304.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0305.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0305.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0306.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0306.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0307.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0307.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0308.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0308.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0309.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0309.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0310.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0310.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0311.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0311.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0312.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0312.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0313.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0313.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0314.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0314.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0315.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0315.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0316.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0316.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0317.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0317.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0318.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0318.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0319.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0319.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0320.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0320.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0321.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0321.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0322.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0322.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0323.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0323.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0324.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0324.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0325.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0325.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0326.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0326.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0327.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0327.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0328.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0328.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0329.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0329.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0330.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0330.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0331.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0331.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0332.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0332.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0333.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0333.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0334.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0334.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0335.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0335.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0336.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0336.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0337.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0337.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0338.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0338.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0339.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0339.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0340.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0340.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0341.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0341.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0342.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0342.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0343.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0343.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0344.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0344.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0345.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0345.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0346.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0346.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0347.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0347.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0348.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0348.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0349.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0349.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0350.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0350.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0351.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0351.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0352.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0352.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0353.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0353.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0354.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0354.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0355.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0355.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0356.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0356.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0357.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0357.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0358.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0358.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0359.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0359.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0360.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0360.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0361.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0361.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0362.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0362.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0363.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0363.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0364.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0364.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0365.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0365.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0366.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0366.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0367.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0367.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0368.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0368.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0369.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0369.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0370.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0370.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0371.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0371.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0372.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0372.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0373.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0373.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0374.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0374.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0375.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0375.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0376.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0376.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0377.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0377.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0378.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0378.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0379.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0379.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0380.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0380.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0381.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0381.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0382.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0382.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0383.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0383.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0384.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0384.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0385.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0385.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0386.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0386.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0387.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0387.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0388.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0388.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0389.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0389.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0390.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0390.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0391.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0391.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0392.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0392.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0393.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0393.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0394.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0394.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0395.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0395.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0396.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0396.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0397.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0397.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0398.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0398.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0399.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0399.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0400.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0400.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0401.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0401.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0402.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0402.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0403.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0403.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0404.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0404.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0405.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0405.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0406.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0406.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0407.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0407.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0408.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0408.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0409.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0409.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0410.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0410.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0411.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0411.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0412.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0412.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0413.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0413.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0414.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0414.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0415.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0415.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0416.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0416.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0417.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0417.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0418.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0418.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0419.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0419.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0420.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0420.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0421.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0421.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0422.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0422.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0423.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0423.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0424.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0424.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0425.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0425.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0426.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0426.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0427.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0427.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0428.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0428.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0429.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0429.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0430.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0430.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0431.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0431.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0432.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0432.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0433.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0433.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0434.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0434.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0435.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0435.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0436.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0436.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0437.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0437.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0438.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0438.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0439.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0439.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0440.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0440.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0441.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0441.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0442.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0442.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0443.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0443.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0444.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0444.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0445.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0445.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0446.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0446.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0447.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0447.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0448.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0448.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0449.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0449.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0450.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0450.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0451.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0451.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0452.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0452.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0453.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0453.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0454.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0454.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0455.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0455.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0456.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0456.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0457.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0457.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0458.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0458.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0459.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0459.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0460.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0460.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0461.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0461.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0462.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0462.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0463.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0463.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0464.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0464.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0465.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0465.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0466.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0466.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0467.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0467.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0468.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0468.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0469.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0469.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0470.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0470.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0471.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0471.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0472.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0472.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0473.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0473.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0474.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0474.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0475.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0475.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0476.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0476.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0477.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0477.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0478.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0478.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0479.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0479.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0480.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0480.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0481.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0481.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0482.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0482.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0483.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0483.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0484.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0484.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0485.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0485.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0486.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0486.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0487.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0487.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0488.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0488.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0489.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0489.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0490.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0490.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0491.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0491.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0492.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0492.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0493.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0493.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0494.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0494.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0495.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0495.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0496.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0496.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0497.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0497.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0498.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0498.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0499.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0499.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0500.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0500.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0501.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0501.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0502.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0502.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0503.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0503.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0504.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0504.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0505.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0505.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0506.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0506.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0507.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0507.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0508.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0508.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0509.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0509.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0510.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0510.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0511.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0511.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0512.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0512.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0513.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0513.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0514.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0514.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0515.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0515.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0516.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0516.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0517.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0517.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0518.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0518.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0519.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0519.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0520.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0520.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0521.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0521.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0522.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0522.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0523.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0523.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0524.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0524.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0525.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0525.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0526.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0526.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0527.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0527.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0528.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0528.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0529.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0529.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0530.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0530.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0531.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0531.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0532.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0532.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0533.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0533.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0534.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0534.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0535.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0535.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0536.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0536.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0537.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0537.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0538.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0538.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0539.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0539.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0540.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0540.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0541.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0541.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0542.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0542.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0543.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0543.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0544.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0544.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0545.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0545.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0546.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0546.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0547.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0547.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0548.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0548.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0549.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0549.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0550.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0550.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0551.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0551.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0552.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0552.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0553.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0553.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0554.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0554.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0555.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0555.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0556.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0556.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0557.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0557.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0558.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0558.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0559.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0559.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0560.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0560.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0561.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0561.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0562.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0562.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0563.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0563.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0564.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0564.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0565.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0565.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0566.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0566.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0567.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0567.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0568.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0568.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0569.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0569.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0570.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0570.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0571.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0571.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0572.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0572.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0573.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0573.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0574.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0574.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0575.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0575.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0576.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0576.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0577.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0577.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0578.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0578.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0579.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0579.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0580.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0580.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0581.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0581.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0582.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0582.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0583.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0583.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0584.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0584.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0585.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0585.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0586.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0586.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0587.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0587.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0588.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0588.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0589.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0589.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0590.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0590.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0591.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0591.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0592.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0592.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0593.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0593.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0594.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0594.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0595.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0595.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0596.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0596.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0597.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0597.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0598.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0598.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0599.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0599.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0600.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0600.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0601.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0601.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0602.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0602.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0603.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0603.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0604.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0604.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0605.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0605.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0606.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0606.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0607.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0607.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0608.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0608.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0609.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0609.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0610.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0610.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0611.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0611.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0612.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0612.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            },
+            {
+                "img_path": "tn3k/test/defect/0613.jpg",
+                "mask_path": "tn3k/ground_truth/defect/0613.jpg",
+                "cls_name": "thyroid",
+                "specie_name": "defect",
+                "anomaly": 1
+            }
+        ]
+    }
+}

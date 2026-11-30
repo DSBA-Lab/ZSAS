@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon shows smooth mucosal lining with no visible lesions.",
+            "The colon displays uniform texture and normal vascular pattern.",
+            "The colon exhibits healthy pinkish mucosa with gentle folds.",
+            "The colon has clear lumen with mild mucosal reflection.",
+            "The colon presents regular haustral pattern without irregularities.",
+            "The colon reveals intact epithelium with subtle surface glistening.",
+            "The colon demonstrates consistent wall thickness and normal contour.",
+            "The colon shows no polyps or masses in the visual field.",
+            "The colon appears clean with minimal residual fluid.",
+            "The colon maintains normal coloration and surface sheen.",
+            "The colon features evenly distributed haustra and smooth surface.",
+            "The colon displays intact mucosa with slight mucous coating.",
+            "The colon has regular folds and no signs of inflammation.",
+            "The colon shows well-defined mucosal ridges and normal tone.",
+            "The colon presents clear visualization with no obstructions.",
+            "The colon exhibits normal peristalsis with visible wave motion.",
+            "The colon has uniform light reflection across its surface.",
+            "The colon displays no ulcerations or erosions on inspection.",
+            "The colon shows intact lining with mild natural curvature.",
+            "The colon reveals no bleeding or discoloration in view."
+        ],
+        "Abnormal": [
+            "The colon contains a large, rounded polyp with irregular surface.",
+            "The colon shows a protruding mass with lobulated edges.",
+            "The colon exhibits a white, raised lesion with granular texture.",
+            "The colon has a sessile growth with central depression.",
+            "The colon displays a cauliflower-like growth in the lumen.",
+            "The colon reveals a nodular lesion with uneven surface.",
+            "The colon shows a circumscribed mass with hyperreflective border.",
+            "The colon contains a pedunculated polyp with thick stalk.",
+            "The colon exhibits a friable, irregularly shaped growth.",
+            "The colon has a whitish, exophytic lesion with rough surface.",
+            "The colon displays a mucosal thickening with loss of normal folds.",
+            "The colon shows a sessile tumor with central ulceration.",
+            "The colon reveals a raised lesion with erythematous base.",
+            "The colon contains a polypoid mass with vascular congestion.",
+            "The colon exhibits a bulky growth with disrupted mucosa.",
+            "The colon has a granular, elevated area with loss of luster.",
+            "The colon displays a large, pedunculated mass with frayed edge.",
+            "The colon shows a lobulated growth with central necrosis.",
+            "The colon reveals a broad-based lesion with irregular margins.",
+            "The colon contains a whitish, cauliflower-shaped tumor."
+        ]
+    }
+}

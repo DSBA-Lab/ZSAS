@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a smooth and even pale tone.",
+            "The skin has a consistent texture without any marks.",
+            "The skin appears hydrated with a natural matte finish.",
+            "The skin displays uniform pigmentation across the entire area.",
+            "The skin is clear with no visible surface lesions.",
+            "The skin surface is soft and free of redness.",
+            "The skin looks healthy with a light peach hue.",
+            "The skin exhibits a normal and seamless surface grain.",
+            "The skin shows no signs of inflammation or swelling.",
+            "The skin is smooth with a few fine hairs.",
+            "The skin appears clear and lacks any colored spots.",
+            "The skin maintains a consistent light cream color tone.",
+            "The skin surface is flat and lacks any growths.",
+            "The skin shows a regular and healthy dermal pattern.",
+            "The skin is free of any rashes or blemishes.",
+            "The skin appears supple with no visible skin breaks.",
+            "The skin has a uniform color without dark patches.",
+            "The skin is smooth with no elevated surface areas.",
+            "The skin shows a natural and healthy glow throughout.",
+            "The skin is clean and devoid of any nodules."
+        ],
+        "Abnormal": [
+            "The skin shows a raised red circular skin lesion.",
+            "The skin features a localized area of deep redness.",
+            "The skin has a reddish oval bump on the surface.",
+            "The skin exhibits a circular patch of inflamed tissue.",
+            "The skin displays a red nodule with a smooth top.",
+            "The skin shows a concentrated red spot on the arm.",
+            "The skin has an elevated red plaque with blurred edges.",
+            "The skin exhibits a reddish discoloration in a round shape.",
+            "The skin shows a raised red bump amid pale skin.",
+            "The skin features a circular red lesion with skin hairs.",
+            "The skin displays an inflamed red spot on the surface.",
+            "The skin has a distinct red circular growth on it.",
+            "The skin shows a reddish bump with a smooth texture.",
+            "The skin exhibits a focal area of red skin inflammation.",
+            "The skin has a circular red mark on the epidermis.",
+            "The skin shows a raised red spot with uneven color.",
+            "The skin features an oval red lesion on the limb.",
+            "The skin displays a prominent red bump on the surface.",
+            "The skin has a circular red area of skin irritation.",
+            "The skin shows a reddish raised spot with pale surroundings."
+        ]
+    }
+}

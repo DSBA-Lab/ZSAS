@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a uniform pinkish tone with fine vellus hairs.",
+            "The skin displays a smooth surface with scattered tiny follicles.",
+            "The skin exhibits subtle vascular patterns without discoloration.",
+            "The skin has a translucent appearance with even pigmentation.",
+            "The skin reveals faint reticular lines and minimal texture variation.",
+            "The skin presents a homogenous color with no lesions.",
+            "The skin shows delicate capillary networks beneath the epidermis.",
+            "The skin appears pale with fine, regular surface texture.",
+            "The skin displays a soft, matte finish with no irregularities.",
+            "The skin has a consistent hue with minimal surface debris.",
+            "The skin reveals slight erythema around a hair follicle.",
+            "The skin shows a thin, even layer with no raised areas.",
+            "The skin exhibits a slightly shiny surface due to natural oils.",
+            "The skin has a few small, white keratin plugs in pores.",
+            "The skin displays a uniform translucency with no pigmentation.",
+            "The skin shows a few scattered, fine hairs without clumping.",
+            "The skin presents a clean, unblemished surface under magnification.",
+            "The skin reveals subtle epidermal ridges in a linear pattern.",
+            "The skin has a pale, bluish undertone with fine vascularity.",
+            "The skin shows a smooth, even surface with no scaling."
+        ],
+        "Abnormal": [
+            "The skin shows a dark brown, irregularly shaped pigmented lesion.",
+            "The skin displays a frayed, feathered border around a central area.",
+            "The skin exhibits a heterogeneous brown color with dark spots.",
+            "The skin has a raised, scaly surface with central crusting.",
+            "The skin reveals a translucent, glassy appearance with red dots.",
+            "The skin shows a central area of white scaling within a brown patch.",
+            "The skin displays a dark, asymmetric lesion with uneven borders.",
+            "The skin has a blurred, indistinct edge with radial streaks.",
+            "The skin exhibits a dark brown core with lighter peripheral zones.",
+            "The skin shows a rough, granular texture with surface debris.",
+            "The skin displays a pigmented area with a central ulceration.",
+            "The skin has a dark, oval lesion with irregular, jagged margins.",
+            "The skin reveals a brownish lesion with a shiny, reflective center.",
+            "The skin shows a dark, asymmetric patch with multiple colors.",
+            "The skin displays a lesion with a network of dark lines radiating.",
+            "The skin has a central dark area surrounded by lighter brown zones.",
+            "The skin exhibits a pigmented spot with a non-uniform border.",
+            "The skin shows a lesion with a grayish-white center and dark rim.",
+            "The skin displays a dark brown area with a halo of lighter skin.",
+            "The skin has a lesion with a central depression and raised edges."
+        ]
+    }
+}

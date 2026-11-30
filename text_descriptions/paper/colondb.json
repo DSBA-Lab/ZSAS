@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon has a smooth, pink mucosal surface.",
+            "The colon shows normal, healthy mucosal folds.",
+            "The colon displays a patent lumen with pink walls.",
+            "The colon presents a uniform and glistening mucosal lining.",
+            "The colon reveals a clear view of healthy tissue.",
+            "The colon's surface appears smooth and well-vascularized.",
+            "The colon exhibits a normal, undisturbed vascular pattern.",
+            "The colon's mucosal lining is intact and pink.",
+            "The colon has prominent and healthy haustral folds.",
+            "The colon appears clean with no debris present.",
+            "The colon shows a healthy pink color throughout.",
+            "The colon mucosa is moist and reflects light normally.",
+            "The colon is without any visible surface irregularities.",
+            "The colon features a consistent and healthy tissue texture.",
+            "The colon's inner wall is smooth and unremarkable.",
+            "The colon displays a typical pattern of blood vessels.",
+            "The colon lining appears uniform in color and texture.",
+            "The colon shows healthy tissue with distinct folds.",
+            "The colon's internal surface is smooth and pinkish-tan.",
+            "The colon presents with a normal anatomical appearance."
+        ],
+        "Abnormal": [
+            "The colon shows multiple raised polyps on the mucosa.",
+            "The colon has a large, ulcerated, and bleeding mass.",
+            "The colon displays diffuse redness and severe inflammation.",
+            "The colon is covered in small, scattered ulcerations.",
+            "The colon exhibits a friable mucosa that bleeds easily.",
+            "The colon contains a sessile polyp with an irregular surface.",
+            "The colon reveals a patch of discolored, nodular tissue.",
+            "The colon has a large blood clot adhering to it.",
+            "The colon shows an area of active arterial bleeding.",
+            "The colon is obstructed by a large, fungating tumor.",
+            "The colon displays numerous diverticular openings along its wall.",
+            "The colon has a severe stricture narrowing the lumen.",
+            "The colon's vascular pattern is obscured by inflammation.",
+            "The colon presents with extensive and deep ulcerations.",
+            "The colon shows a pedunculated polyp on a stalk.",
+            "The colon mucosa appears granular and intensely erythematous.",
+            "The colon is lined with patches of white exudate.",
+            "The colon contains a flat, slightly elevated mucosal lesion.",
+            "The colon has multiple aphthous ulcers on its surface.",
+            "The colon shows evidence of old, dark blood staining."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light coloration.",
+            "The skin shows fine vellus hairs evenly distributed and sparse.",
+            "The skin displays a consistent texture without visible irregularities.",
+            "The skin presents small, regular follicular openings across surface.",
+            "The skin has an even, uninterrupted pale background tone.",
+            "The skin reveals faint linear creases arranged naturally.",
+            "The skin maintains a smooth contour without raised lesions.",
+            "The skin exhibits consistent color with no focal changes.",
+            "The skin appears hydrated with a subtle surface sheen.",
+            "The skin shows symmetric features and evenly spaced pores.",
+            "The skin demonstrates unbroken continuity and smooth edges.",
+            "The skin appears flat, with hairs lying naturally.",
+            "The skin presents uniform thickness and regular surface pattern.",
+            "The skin reveals no discoloration, pits, or scaling.",
+            "The skin shows homogeneous pigmentation without darker spots.",
+            "The skin remains clear, with evenly oriented hair shafts.",
+            "The skin is smooth, featureless, and evenly colored.",
+            "The skin displays fine texture and uniform light reflectance.",
+            "The skin exhibits continuous pale tone around all hairs.",
+            "The skin presents stable coloration without mottling or freckling."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark brown pigmented patch.",
+            "The skin displays asymmetric borders around a mottled lesion.",
+            "The skin exhibits variegated colors from light to dark brown.",
+            "The skin presents a central pink area within pigmentation.",
+            "The skin reveals a thick pigment network with abrupt cutoff.",
+            "The skin shows fuzzy, ill-defined edges around the lesion.",
+            "The skin demonstrates peripheral streaks extending from the patch.",
+            "The skin contains coarse hairs traversing a pigmented area.",
+            "The skin exhibits darker rim with lighter central clearing.",
+            "The skin presents asymmetric distribution of dots and globules.",
+            "The skin shows clumped pigmentation with irregular density.",
+            "The skin reveals radial streaming along the lesion periphery.",
+            "The skin demonstrates irregular shape, neither round nor oval.",
+            "The skin displays patchy regression with pale scar-like center.",
+            "The skin exhibits abrupt color change at lesion margin.",
+            "The skin shows heterogeneous network thicker at lower edge.",
+            "The skin contains gray dots interspersed within brown pigmentation.",
+            "The skin presents lobulated contours with protruding pseudopods.",
+            "The skin reveals asymmetry of structure and color.",
+            "The skin shows a blotchy, smudged pigmented macule."
+        ]
+    }
+}

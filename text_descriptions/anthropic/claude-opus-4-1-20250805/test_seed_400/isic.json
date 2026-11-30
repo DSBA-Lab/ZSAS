@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a uniformly pigmented brown mole with regular borders.",
+            "The skin displays a symmetric mole with consistent brown coloration throughout.",
+            "The skin exhibits a well-defined mole with even pigmentation patterns.",
+            "The skin presents a round mole with homogeneous brown color distribution.",
+            "The skin contains a mole with smooth, regular peripheral margins.",
+            "The skin demonstrates a mole with uniform texture and coloration.",
+            "The skin reveals a symmetrical pigmented lesion with consistent borders.",
+            "The skin shows a mole with evenly distributed brown pigmentation.",
+            "The skin displays a circular mole with regular edge definition.",
+            "The skin exhibits a mole with consistent color intensity throughout.",
+            "The skin presents a well-circumscribed pigmented lesion with uniform appearance.",
+            "The skin contains a mole showing symmetric radial pigment distribution.",
+            "The skin demonstrates a round mole with homogeneous brown tones.",
+            "The skin reveals a mole with smooth transitional borders.",
+            "The skin shows a pigmented lesion with regular geometric shape.",
+            "The skin displays a mole with consistent peripheral pigmentation.",
+            "The skin exhibits a uniformly colored brown mole structure.",
+            "The skin presents a symmetric mole with even color gradation.",
+            "The skin contains a well-defined circular pigmented lesion.",
+            "The skin demonstrates a mole with regular concentric color zones."
+        ],
+        "Abnormal": [
+            "The skin shows a mole with irregular, asymmetric border configuration.",
+            "The skin displays multiple color variations within the pigmented lesion.",
+            "The skin exhibits a mole with notched, uneven peripheral borders.",
+            "The skin presents irregular pigment distribution with darker central areas.",
+            "The skin contains a lesion with asymmetric shape and coloration.",
+            "The skin demonstrates abrupt color transitions within the mole structure.",
+            "The skin reveals uneven pigmentation with multiple brown shade variations.",
+            "The skin shows a mole with irregular radiating pigment streaks.",
+            "The skin displays asymmetric pigment concentration in the lesion center.",
+            "The skin exhibits a mole with poorly defined, blurred borders.",
+            "The skin presents irregular color patterns throughout the pigmented area.",
+            "The skin contains a lesion with uneven peripheral pigment distribution.",
+            "The skin demonstrates a mole with asymmetric structural features.",
+            "The skin reveals irregular border definition with fuzzy edges.",
+            "The skin shows heterogeneous pigmentation within the mole structure.",
+            "The skin displays a lesion with irregular geometric configuration.",
+            "The skin exhibits uneven color intensity across the mole surface.",
+            "The skin presents a mole with asymmetric pigment clustering patterns.",
+            "The skin contains irregular border notching and color variation.",
+            "The skin demonstrates non-uniform pigment density throughout the lesion."
+        ]
+    }
+}

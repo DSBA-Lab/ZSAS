@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with evenly distributed fine hairs.",
+            "The skin shows a small symmetric light-brown macule.",
+            "The skin displays a uniform tan macule with symmetry.",
+            "The skin reveals a sharply bordered, evenly pigmented nevus.",
+            "The skin has sparse vellus hairs crossing a mole.",
+            "The skin presents homogeneous pigmentation without peripheral distortion.",
+            "The skin demonstrates regular network under clear dermoscopic illumination.",
+            "The skin shows well-hydrated surface lacking visible scale.",
+            "The skin features a circular mole with even color.",
+            "The skin exhibits symmetric borders around a light nevus.",
+            "The skin presents a freckle with consistent brown tone.",
+            "The skin shows intact epidermis and fine follicular openings.",
+            "The skin reveals evenly spaced hairs over pale background.",
+            "The skin displays a flat macule, edges smooth.",
+            "The skin has no crusting, ulceration, or bleeding.",
+            "The skin shows gradual color fade into surrounding area.",
+            "The skin demonstrates stable uniform pigmentation under magnification.",
+            "The skin presents a reticular pattern, evenly distributed.",
+            "The skin has a neat, round, well-defined lesion.",
+            "The skin exhibits clear surrounding tissue without redness."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, asymmetric darkly pigmented patch.",
+            "The skin displays variegated colors with blotchy brown and black.",
+            "The skin reveals jagged borders and abrupt peripheral projections.",
+            "The skin has blue-white veil over central area.",
+            "The skin presents atypical streaks radiating beyond lesion margin.",
+            "The skin exhibits ulceration with adherent hemorrhagic crust.",
+            "The skin shows irregular dots and globules of pigment.",
+            "The skin features multiple colors, including gray and white.",
+            "The skin displays shiny white lines crossing pigmented structure.",
+            "The skin reveals eccentric hyperpigmented focus with surrounding regression.",
+            "The skin shows scattered peppering and scar-like depigmentation.",
+            "The skin exhibits inflamed erythematous halo around dark lesion.",
+            "The skin has bleeding points and fragile surface.",
+            "The skin presents crusted erosion with surrounding yellow exudate.",
+            "The skin shows irregular network with broken reticular lines.",
+            "The skin features mixed colors within one lesion.",
+            "The skin exhibits central ulcer with black necrotic base.",
+            "The skin displays crusted fissures and surrounding hyperkeratosis.",
+            "The skin has irregularly distributed milky-red areas.",
+            "The skin shows chaotic pattern lacking clear symmetry."
+        ]
+    }
+}

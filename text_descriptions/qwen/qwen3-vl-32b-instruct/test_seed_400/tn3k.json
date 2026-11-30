@@ -1,0 +1,48 @@
+{
+    "thyroid": {
+        "Normal": [
+            "The thyroid appears as a homogenous, medium-gray, oval-shaped structure.",
+            "The thyroid shows uniform echotexture with clear borders.",
+            "The thyroid displays symmetrical lobes with no visible nodules.",
+            "The thyroid has smooth contours and consistent internal density.",
+            "The thyroid exhibits normal size and shape with even echogenicity.",
+            "The thyroid is well-defined with no cystic or solid masses.",
+            "The thyroid maintains regular architecture without hypoechoic areas.",
+            "The thyroid shows normal parenchymal pattern and uniform grayscale.",
+            "The thyroid is symmetric with no focal lesions or distortions.",
+            "The thyroid presents with typical echogenicity and no calcifications.",
+            "The thyroid has a consistent texture throughout both lobes.",
+            "The thyroid demonstrates normal vascularity without abnormal flow.",
+            "The thyroid is located centrally with no displacement or swelling.",
+            "The thyroid appears normal in thickness and echogenicity.",
+            "The thyroid shows no evidence of hypoechoic or hyperechoic foci.",
+            "The thyroid maintains a smooth surface and regular margins.",
+            "The thyroid exhibits typical ultrasound appearance without anomalies.",
+            "The thyroid is uniformly echogenic with no irregularities.",
+            "The thyroid has normal size and no signs of enlargement.",
+            "The thyroid displays a clear, well-delineated isthmus."
+        ],
+        "Abnormal": [
+            "The thyroid contains a large hypoechoic nodule with irregular margins.",
+            "The thyroid shows a solid mass with posterior acoustic shadowing.",
+            "The thyroid exhibits multiple cystic lesions with internal debris.",
+            "The thyroid has a mixed echogenicity nodule with calcifications.",
+            "The thyroid displays a hypoechoic area with microcalcifications.",
+            "The thyroid shows asymmetric enlargement with nodular texture.",
+            "The thyroid contains a hyperechoic focus with surrounding halo.",
+            "The thyroid has a large cystic lesion with thickened walls.",
+            "The thyroid exhibits irregular borders and heterogeneous echotexture.",
+            "The thyroid shows a solid nodule with increased vascularity.",
+            "The thyroid has a focal hypoechoic region with ill-defined edges.",
+            "The thyroid displays a complex cyst with internal septations.",
+            "The thyroid contains a large mass displacing surrounding structures.",
+            "The thyroid shows nodular thickening with coarse calcifications.",
+            "The thyroid exhibits a hyperechoic nodule with posterior enhancement.",
+            "The thyroid has a heterogeneous mass with irregular contours.",
+            "The thyroid displays a solid lesion with internal vascularity.",
+            "The thyroid shows a large cyst with internal echoes and debris.",
+            "The thyroid contains a nodule with rim calcification and shadowing.",
+            "The thyroid exhibits a hypoechoic mass with microcalcifications."
+        ]
+    }
+}

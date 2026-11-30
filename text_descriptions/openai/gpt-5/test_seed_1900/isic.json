@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with even coloration overall.",
+            "The skin shows uniform pores without visible lesions.",
+            "The skin is intact, hair shafts lying naturally.",
+            "The skin displays fine vellus hairs without inflammation.",
+            "The skin looks well-hydrated, with minimal surface scaling.",
+            "The skin has consistent tone and symmetrical features.",
+            "The skin reveals a small symmetric mole, uniform brown.",
+            "The skin exhibits regular follicular openings and smooth texture.",
+            "The skin presents no crusts, ulcers, or excoriations visible.",
+            "The skin shows even illumination and clear dermal network.",
+            "The skin holds a circular freckle with sharp margins.",
+            "The skin features normal pigmentation without variegated colors.",
+            "The skin appears pale but healthy, without focal lesions.",
+            "The skin displays soft shadows around fine hair strands.",
+            "The skin seems supple, without cracks or fissures.",
+            "The skin shows consistent reticular pattern under dermoscopy.",
+            "The skin contains a flat macule with uniform tan.",
+            "The skin reveals no bleeding, oozing, or crusting areas.",
+            "The skin bears evenly spaced follicles without plugging.",
+            "The skin reflects light smoothly across its surface."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark patch with asymmetry.",
+            "The skin displays variegated pigmentation with a blurred border.",
+            "The skin presents a central depigmented area within lesion.",
+            "The skin exhibits extension of pigment beyond lesion margin.",
+            "The skin shows thick irregular lines and atypical network.",
+            "The skin reveals radial streaming around a dark focus.",
+            "The skin demonstrates scattered dots and globules of black.",
+            "The skin has focal blue-white veil centrally.",
+            "The skin shows ulcerated surface with adherent crust.",
+            "The skin displays irregular jagged edges and notched outline.",
+            "The skin presents a bleeding point within pigmented area.",
+            "The skin exhibits white scar-like streaks across lesion.",
+            "The skin shows surrounding erythema with inflamed hair follicles.",
+            "The skin reveals crusted exudate atop a ragged plaque.",
+            "The skin demonstrates satellite brown dots outside primary patch.",
+            "The skin has stark asymmetry of color and structure.",
+            "The skin displays thick hair trapped within scaly lesion.",
+            "The skin presents multiple shades from tan to black.",
+            "The skin exhibits regression-like whitish areas and peppering.",
+            "The skin shows irregular vascular dots around pigmented patch."
+        ]
+    }
+}

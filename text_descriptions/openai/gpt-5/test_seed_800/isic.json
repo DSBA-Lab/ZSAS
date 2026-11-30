@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform color and texture.",
+            "The skin shows even pigmentation without focal lesions.",
+            "The skin displays fine vellus hairs without irritation.",
+            "The skin is well-hydrated with minimal surface lines.",
+            "The skin presents a symmetric light-brown nevus with sharp borders.",
+            "The skin demonstrates small regular freckles scattered evenly.",
+            "The skin reveals consistent tone across the observed area.",
+            "The skin shows intact epidermis without cracks or redness.",
+            "The skin exhibits normal hair follicles and unobstructed pores.",
+            "The skin appears pale-pink and evenly illuminated under dermoscopy.",
+            "The skin shows a delicate, regular pigment network.",
+            "The skin is free of scaling, crusts, or fissures.",
+            "The skin demonstrates uniform follicular openings without plugs.",
+            "The skin appears normal with clear, uninterrupted surface lines.",
+            "The skin presents faint, evenly spaced hair shafts.",
+            "The skin maintains homogeneous coloration throughout the field.",
+            "The skin reveals no nodules, ulcerations, or bleeding.",
+            "The skin is supple with preserved elasticity and turgor.",
+            "The skin displays thin hairs crossing a uniform background.",
+            "The skin exhibits a round, uniformly tan macule centrally."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark-brown patch with asymmetry.",
+            "The skin displays variegated pigmentation with multiple tan shades.",
+            "The skin presents a lesion with jagged, poorly defined margins.",
+            "The skin exhibits central hypopigmentation within a darker plaque.",
+            "The skin reveals radial streaming at the lesion periphery.",
+            "The skin shows scattered blue-gray dots and globules.",
+            "The skin contains irregular reticular network with broken lines.",
+            "The skin demonstrates a thick crust over erythematous base.",
+            "The skin has ulceration with surrounding hemorrhagic crusts.",
+            "The skin displays active bleeding from a pigmented nodule.",
+            "The skin appears swollen with tense, fluid-filled blisters.",
+            "The skin shows purulent pustules clustered around follicles.",
+            "The skin presents scaling plaques with overlying silvery flakes.",
+            "The skin exhibits excoriations crossing an inflamed patch.",
+            "The skin reveals a pearly papule with surface telangiectasia.",
+            "The skin forms a black, irregularly bordered macule.",
+            "The skin shows a rapidly enlarging nodular mass.",
+            "The skin demonstrates satellite papules around a central plaque.",
+            "The skin displays crusted erosions with serous exudate.",
+            "The skin has patchy depigmentation with white scar-like areas."
+        ]
+    }
+}

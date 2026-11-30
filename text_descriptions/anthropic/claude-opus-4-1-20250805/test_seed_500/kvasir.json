@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon shows smooth pink mucosal folds with regular vascular pattern.",
+            "The colon displays uniform pale pink mucosa with visible blood vessels.",
+            "The colon exhibits intact mucosal surface with clear light reflections.",
+            "The colon presents regular haustra with smooth intervening mucosa.",
+            "The colon demonstrates clean mucosal walls with normal vascular markings.",
+            "The colon reveals uniform coloration with regular fold patterns.",
+            "The colon shows glistening pink mucosa with normal light reflection.",
+            "The colon displays regular semicircular folds with smooth surfaces.",
+            "The colon exhibits clear visualization of submucosal blood vessels.",
+            "The colon presents uniform texture across the mucosal surface.",
+            "The colon demonstrates intact epithelial lining with regular contours.",
+            "The colon shows normal triangular folds with smooth edges.",
+            "The colon displays homogeneous pink coloration throughout the visible segment.",
+            "The colon reveals regular haustral markings with intact mucosa.",
+            "The colon exhibits smooth mucosal surface without irregularities.",
+            "The colon presents normal vascular branching patterns beneath mucosa.",
+            "The colon demonstrates regular fold intervals with uniform spacing.",
+            "The colon shows intact mucosal integrity with normal shine.",
+            "The colon displays typical colonic architecture with regular folds.",
+            "The colon reveals smooth transitions between haustral segments."
+        ],
+        "Abnormal": [
+            "The colon shows irregular reddened mucosa with patchy inflammation.",
+            "The colon displays multiple small erosions across the mucosal surface.",
+            "The colon exhibits areas of granular texture with altered coloration.",
+            "The colon presents focal erythematous patches disrupting normal pattern.",
+            "The colon demonstrates loss of normal vascular pattern visibility.",
+            "The colon reveals areas of mucosal friability and surface irregularity.",
+            "The colon shows scattered superficial ulcerations with surrounding inflammation.",
+            "The colon displays abnormal granularity replacing smooth mucosal texture.",
+            "The colon exhibits patchy areas of intense redness and swelling.",
+            "The colon presents irregular surface with loss of normal folds.",
+            "The colon demonstrates multiple erosive lesions throughout visible mucosa.",
+            "The colon shows diffuse inflammatory changes with mucosal edema.",
+            "The colon displays abnormal vascular prominence with engorged vessels.",
+            "The colon reveals areas of bleeding with adherent blood spots.",
+            "The colon exhibits loss of normal haustral pattern definition.",
+            "The colon presents granular appearance with inflammatory exudate deposits.",
+            "The colon demonstrates focal areas of mucosal denudation.",
+            "The colon shows irregular erythematous patches with indistinct borders.",
+            "The colon displays confluent areas of inflammation obscuring normal anatomy.",
+            "The colon reveals mucosal fragility with contact bleeding tendency."
+        ]
+    }
+}

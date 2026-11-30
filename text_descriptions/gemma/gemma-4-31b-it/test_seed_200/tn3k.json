@@ -1,0 +1,48 @@
+{
+    "thyroid": {
+        "Normal": [
+            "The thyroid shows a smooth and uniform echogenic texture.",
+            "The thyroid has a normal size and symmetric shape.",
+            "The thyroid borders appear well-defined and smooth in this view.",
+            "The thyroid tissue exhibits a consistent mid-level gray appearance.",
+            "The thyroid is positioned normally relative to the trachea.",
+            "The thyroid appears homogeneous throughout the entire gland structure.",
+            "The thyroid shows no visible nodules or internal cysts.",
+            "The thyroid capsule is thin and intact across the lobe.",
+            "The thyroid displays a standard anatomical layout on the scan.",
+            "The thyroid texture is fine and evenly distributed throughout.",
+            "The thyroid appears clear without any focal interruptions.",
+            "The thyroid lobe has a regular and smooth contour.",
+            "The thyroid shows normal vascular patterns in the tissue.",
+            "The thyroid is distinct from the surrounding soft tissues.",
+            "The thyroid exhibits a typical homogeneous echogenic pattern.",
+            "The thyroid size is within the standard physiological range.",
+            "The thyroid gland appears healthy with a smooth surface.",
+            "The thyroid shows no signs of enlargement or distortion.",
+            "The thyroid parenchyma appears uniform and without gaps.",
+            "The thyroid is well-centered in the ultrasound cross section."
+        ],
+        "Abnormal": [
+            "The thyroid contains a dark hypoechoic nodule in the lobe.",
+            "The thyroid shows a distinct circular cyst within the tissue.",
+            "The thyroid has an irregular and bumpy outer border.",
+            "The thyroid exhibits an inhomogeneous and patchy internal texture.",
+            "The thyroid appears enlarged with an asymmetrical lobe shape.",
+            "The thyroid contains several small hyperechoic focal spots.",
+            "The thyroid shows a large dark mass displacing the tissue.",
+            "The thyroid surface appears nodular and uneven in this view.",
+            "The thyroid exhibits an ill-defined margin near the capsule.",
+            "The thyroid contains a complex cyst with internal echoes.",
+            "The thyroid parenchyma shows scattered low-echo regions.",
+            "The thyroid is distorted by a prominent solid nodule.",
+            "The thyroid shows an abnormal increase in overall gland volume.",
+            "The thyroid texture is coarse and lacks uniformity.",
+            "The thyroid contains a well-defined dark oval lesion.",
+            "The thyroid has an irregular density across the lobe.",
+            "The thyroid exhibits multiple small cystic spaces inside.",
+            "The thyroid border is interrupted by a protruding mass.",
+            "The thyroid shows a focal area of decreased echogenicity.",
+            "The thyroid appears swollen with irregular internal contours."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon has a smooth, pink, and glistening mucosal lining.",
+            "The colon displays a clear and patent lumen without obstruction.",
+            "The colon shows a regular pattern of visible submucosal vessels.",
+            "The colon presents with well-defined and normal haustral folds.",
+            "The colon appears healthy with no visible lesions or masses.",
+            "The colon lining is intact and shows a uniform color.",
+            "The colon is free from any inflammation or areas of erythema.",
+            "The colon surface texture appears smooth and entirely consistent.",
+            "The colon lumen is open and clear of any growths.",
+            "The colon's vasculature is delicate and easily seen through mucosa.",
+            "The colon exhibits a pale pink, healthy-looking mucosal surface.",
+            "The colon is completely clear of any pathological findings.",
+            "The colon's surface reflects light in a normal, healthy manner.",
+            "The colon shows a continuous and unbroken mucosal surface.",
+            "The colon has a normal appearance with some clear fluid.",
+            "The colon walls appear flexible and distend normally.",
+            "The colon features a healthy, salmon-pink colored mucosal lining.",
+            "The colon is unremarkable with a symmetric haustral pattern.",
+            "The colon shows no evidence of ulceration or active bleeding.",
+            "The colon has a regular and symmetric luminal structure."
+        ],
+        "Abnormal": [
+            "The colon contains a raised, sessile polyp on its wall.",
+            "The colon shows a distinct, rounded mucosal growth protruding outwards.",
+            "The colon has a prominent, erythematous polypoid lesion.",
+            "The colon reveals a fleshy, pink nodular lesion.",
+            "The colon displays a large, dome-shaped mass on the mucosa.",
+            "The colon presents with a solitary, broad-based polypoid mass.",
+            "The colon has a well-circumscribed growth with a textured surface.",
+            "The colon exhibits an abnormal sessile lesion on its surface.",
+            "The colon mucosa is interrupted by a single raised nodule.",
+            "The colon wall features a distinct, pink protruding mass.",
+            "The colon has a localized area of abnormal tissue proliferation.",
+            "The colon shows a growth with an irregular surface pattern.",
+            "The colon contains an atypical, elevated lesion on the mucosa.",
+            "The colon presents with a clearly defined sessile polyp.",
+            "The colon displays a significant and noticeable polypoid structure.",
+            "The colon has a prominent mass with a granular surface.",
+            "The colon reveals a smooth, ovoid lesion on the wall.",
+            "The colon shows some mild inflammation around a mucosal growth.",
+            "The colon has an area containing a large, pink polyp.",
+            "The colon wall contains a significant abnormal tissue growth."
+        ]
+    }
+}

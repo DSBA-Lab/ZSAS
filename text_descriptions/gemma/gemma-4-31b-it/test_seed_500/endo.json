@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon wall appears smooth and pink in color.",
+            "The colon mucosa shows a healthy and glistening surface.",
+            "The colon lumen is open with clear vascular patterns.",
+            "The colon lining is uniform without any visible lesions.",
+            "The colon folds are regular and evenly spaced apart.",
+            "The colon surface is moist and devoid of inflammation.",
+            "The colon interior shows a natural and healthy pink hue.",
+            "The colon wall is thin and follows a smooth curve.",
+            "The colon mucosa displays a normal distribution of blood vessels.",
+            "The colon lining is intact with no signs of erosion.",
+            "The colon lumen is clear of any obstructive masses.",
+            "The colon surface appears clean and smooth under light.",
+            "The colon folds are soft and well-defined in appearance.",
+            "The colon tissue is pale pink and looks healthy.",
+            "The colon wall shows no evidence of redness or swelling.",
+            "The colon mucosa is smooth and reflects the light evenly.",
+            "The colon interior is wide and free of debris.",
+            "The colon lining is smooth and consistent throughout the view.",
+            "The colon wall shows a normal and healthy mucosal layer.",
+            "The colon lumen is patent with no abnormal growths."
+        ],
+        "Abnormal": [
+            "The colon wall shows large red inflammatory patches.",
+            "The colon mucosa contains several deep and bleeding ulcers.",
+            "The colon lumen is narrowed by a protruding polyp.",
+            "The colon surface is covered in thick white exudate.",
+            "The colon lining shows irregular and jagged tissue edges.",
+            "The colon wall is severely swollen and bright red.",
+            "The colon interior contains multiple small white nodules.",
+            "The colon mucosa exhibits a cobblestone appearance of tissue.",
+            "The colon lumen is obstructed by a large mass.",
+            "The colon surface shows spontaneous bleeding from the wall.",
+            "The colon lining is eroded with visible raw tissue.",
+            "The colon folds are thickened and abnormally distorted.",
+            "The colon wall displays deep longitudinal ulcers and fissures.",
+            "The colon mucosa is granular and lacks a smooth sheen.",
+            "The colon interior is filled with dark blood clots.",
+            "The colon surface shows multiple small erosive pits.",
+            "The colon wall is rigid and lacks normal flexibility.",
+            "The colon lining is covered in yellowish plaque deposits.",
+            "The colon lumen is constricted by severe mucosal swelling.",
+            "The colon tissue shows irregular white patches of inflammation."
+        ]
+    }
+}

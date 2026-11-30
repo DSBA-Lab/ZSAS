@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows uniform tone without visible lesions.",
+            "The skin appears smooth with evenly distributed fine hair.",
+            "The skin displays a symmetric light-brown freckle with clear borders.",
+            "The skin has small pores and consistent surface sheen.",
+            "The skin exhibits faint vellus hairs lying in natural directions.",
+            "The skin presents an even complexion without focal discoloration.",
+            "The skin demonstrates normal elasticity with gentle surface folds.",
+            "The skin reveals a regular round mole with distinct margin.",
+            "The skin shows mild dryness without cracks or flakes.",
+            "The skin appears well-hydrated with light reflective highlights.",
+            "The skin maintains consistent pigmentation across the visible area.",
+            "The skin displays natural creases following anatomical lines.",
+            "The skin shows sparse hair shafts without ingrown appearance.",
+            "The skin appears intact with no breaks or openings.",
+            "The skin exhibits a uniform pink hue under illumination.",
+            "The skin demonstrates evenly spaced follicles without blockage.",
+            "The skin presents freckles scattered symmetrically over pale background.",
+            "The skin shows a flat, evenly pigmented tan macule.",
+            "The skin reveals fine lines consistent with normal aging.",
+            "The skin appears clear with minimal sebaceous surface shine."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular dark patch with blurred borders.",
+            "The skin displays asymmetrical pigmentation with multiple brown shades.",
+            "The skin presents a central pale area within lesion.",
+            "The skin exhibits peripheral darker rim surrounding lighter center.",
+            "The skin reveals a jagged, notched edge around pigmentation.",
+            "The skin appears scaly with irregularly thickened keratin flakes.",
+            "The skin shows focal ulceration with overlying yellow crust.",
+            "The skin demonstrates active bleeding points at lesion margin.",
+            "The skin displays clustered vesicles on an erythematous base.",
+            "The skin presents widespread purplish bruising with irregular borders.",
+            "The skin exhibits a raised, firm nodule with central crust.",
+            "The skin shows lacy white streaks within pigmented area.",
+            "The skin reveals black dots and uneven network pigmentation.",
+            "The skin appears inflamed with diffuse bright redness surrounding.",
+            "The skin displays irregular hair loss over the lesion.",
+            "The skin presents a crusted fissure extending across surface.",
+            "The skin shows oozing serous fluid from excoriated area.",
+            "The skin demonstrates mottled hypopigmentation with scattered dark speckles.",
+            "The skin exhibits irregular blue-gray pigmentation within brown lesion.",
+            "The skin reveals a starburst pattern radiating from center."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform tone and hairs.",
+            "The skin shows a small symmetric brown macule.",
+            "The skin displays a round mole with even borders.",
+            "The skin has fine vellus hairs crossing evenly.",
+            "The skin exhibits consistent pigmentation without focal discoloration.",
+            "The skin presents a flat freckle with regular edge.",
+            "The skin looks hydrated with intact superficial texture.",
+            "The skin shows light pores and no scaling.",
+            "The skin has a soft shine and minimal lines.",
+            "The skin presents a tan nevus with uniform network.",
+            "The skin displays straight hairs emerging from follicular openings.",
+            "The skin appears pale pink and evenly colored.",
+            "The skin shows a smooth, round, well-defined lesion.",
+            "The skin has a clear, uninterrupted epidermal surface.",
+            "The skin exhibits mild, diffuse pigmentation without irregular spots.",
+            "The skin presents a centered hair growing through a mole.",
+            "The skin shows symmetric shading around a circular spot.",
+            "The skin displays fine lines following natural tension directions.",
+            "The skin appears unbroken with no crust or scales.",
+            "The skin has evenly distributed melanin across the area."
+        ],
+        "Abnormal": [
+            "The skin shows asymmetric brown lesion with irregular borders.",
+            "The skin displays variegated pigmentation with dark and light patches.",
+            "The skin has a central ulcer with crusted edges.",
+            "The skin exhibits bleeding points within a raised nodular plaque.",
+            "The skin presents irregular pigment network and blurred margins.",
+            "The skin appears erythematous with diffuse scaling and fissures.",
+            "The skin shows a black-blue area within brown patch.",
+            "The skin displays radial streaks extending beyond the lesion.",
+            "The skin has irregular dots and globules throughout.",
+            "The skin exhibits a depressed scar surrounded by hyperpigmentation.",
+            "The skin presents a pearly papule with surface telangiectasia.",
+            "The skin appears swollen with shiny, taut surface and redness.",
+            "The skin shows clustered vesicles on an erythematous base.",
+            "The skin displays pustules with surrounding yellow crust accumulation.",
+            "The skin has a jagged border and asymmetric shading.",
+            "The skin exhibits surface erosion with serous exudate present.",
+            "The skin presents multiple satellite papules around the plaque.",
+            "The skin appears lichenified with accentuated lines and thickening.",
+            "The skin shows hairless patch with atrophic shiny surface.",
+            "The skin displays irregular regression areas with white scar-like streaks."
+        ]
+    }
+}

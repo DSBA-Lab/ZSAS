@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light pigmentation.",
+            "The skin shows even tone and intact surface lines.",
+            "The skin has fine vellus hairs without visible irritation.",
+            "The skin presents consistent color across the observed area.",
+            "The skin texture looks supple, hydrated, and non-scaly.",
+            "The skin displays small pores and no focal lesions.",
+            "The skin demonstrates symmetric pigmentation with soft borders.",
+            "The skin remains flat, unbroken, and uniformly colored.",
+            "The skin appears pale pink with subtle vascular pattern.",
+            "The skin shows normal hair shafts without perifollicular redness.",
+            "The skin surface reflects light evenly without dryness.",
+            "The skin exhibits a regular network of fine lines.",
+            "The skin has stable freckles with smooth, clear margins.",
+            "The skin shows uniform brown macule with sharp edge.",
+            "The skin presents homogeneous pigmentation without color variegation.",
+            "The skin lies flat with no scaling or crust.",
+            "The skin appears well-moisturized with minimal visible pores.",
+            "The skin shows evenly distributed melanin across the lesion.",
+            "The skin demonstrates clear, continuous border around pigmented area.",
+            "The skin reveals symmetrical oval mole with uniform shade."
+        ],
+        "Abnormal": [
+            "The skin shows irregular brown patch with blurred borders.",
+            "The skin presents asymmetrical lesion with variegated pigmentation.",
+            "The skin displays jagged edges and uneven color distribution.",
+            "The skin has focal dark dots and streaks.",
+            "The skin reveals central crust with surrounding erythema.",
+            "The skin shows ulcerated area with adherent hemorrhagic crust.",
+            "The skin appears swollen with glossy, tense blister.",
+            "The skin demonstrates scaling plaques and perifollicular redness.",
+            "The skin exhibits blue-white veil over pigmented zone.",
+            "The skin presents irregular network with broken thick lines.",
+            "The skin shows satellite papules around the main lesion.",
+            "The skin bears a pinpoint bleeding spot within plaque.",
+            "The skin has nodular elevation with pearly surface.",
+            "The skin reveals irregular pigmentation with hypopigmented scar-like areas.",
+            "The skin shows radial streaks extending from dark focus.",
+            "The skin appears lichenified with accentuated skin markings.",
+            "The skin displays serpiginous border and diffuse erythema.",
+            "The skin demonstrates pustules atop an erythematous base.",
+            "The skin exhibits central erosion with moist exudate.",
+            "The skin shows reticular pigment interrupted by scarred areas."
+        ]
+    }
+}

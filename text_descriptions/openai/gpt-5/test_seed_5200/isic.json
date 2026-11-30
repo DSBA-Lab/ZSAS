@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows uniform tone with subtle surface lines.",
+            "The skin appears smooth with fine vellus hairs.",
+            "The skin displays a single light freckle centrally.",
+            "The skin has evenly distributed pores without redness.",
+            "The skin reflects soft light with minimal texture.",
+            "The skin shows a small symmetrical tan macule.",
+            "The skin appears hydrated with no visible scaling.",
+            "The skin displays faint hair follicles and normal color.",
+            "The skin shows gentle pores and consistent pigmentation.",
+            "The skin has a well-defined, evenly colored mole.",
+            "The skin appears pale with diffuse, uniform background.",
+            "The skin shows mild dryness without cracking.",
+            "The skin exhibits smooth texture and subtle pores.",
+            "The skin presents a tiny, round, light-brown spot.",
+            "The skin looks evenly perfused without focal discoloration.",
+            "The skin demonstrates soft creases along natural lines.",
+            "The skin shows fine vellus hairs around a macule.",
+            "The skin appears calm with no visible irritation.",
+            "The skin has consistent color gradients and translucency.",
+            "The skin displays a flat, sharply bordered freckle."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, asymmetrical dark lesion.",
+            "The skin exhibits diffuse redness with scattered small papules.",
+            "The skin has a crusted erosion with surrounding erythema.",
+            "The skin displays multiple vesicles on a reddened base.",
+            "The skin presents a bleeding fissure across the center.",
+            "The skin appears yellow throughout with generalized discoloration.",
+            "The skin shows a raised nodule with central ulceration.",
+            "The skin bears a linear laceration with dried blood.",
+            "The skin features purplish ecchymoses of varying sizes.",
+            "The skin demonstrates scaling plaques with silvery surface.",
+            "The skin reveals target-like lesions with dusky centers.",
+            "The skin shows honey-colored crusts over erythematous patches.",
+            "The skin has thickened lichenified plaques with exaggerated lines.",
+            "The skin exhibits serpiginous burrows with subtle excoriations.",
+            "The skin presents a variegated mole with blurred borders.",
+            "The skin appears cyanotic with diffuse bluish discoloration.",
+            "The skin displays clustered pustules with surrounding redness.",
+            "The skin shows a weeping ulcer with yellow exudate.",
+            "The skin reveals palpable wheals with central pallor.",
+            "The skin features a scaly annular plaque with clearing."
+        ]
+    }
+}

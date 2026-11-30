@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform color and pores.",
+            "The skin shows fine hairs over intact pale surface.",
+            "The skin displays even pigmentation without visible lesions.",
+            "The skin has clear margins around a symmetric mole.",
+            "The skin remains dry, non-glossy, and evenly toned.",
+            "The skin presents tiny follicles aligned in regular pattern.",
+            "The skin shows consistent color across the visible field.",
+            "The skin appears supple with no scaly patches.",
+            "The skin looks hydrated with a healthy matte sheen.",
+            "The skin demonstrates uniform texture without raised areas.",
+            "The skin exhibits straight hairs crossing a smooth background.",
+            "The skin features a light brown, evenly bordered macule.",
+            "The skin shows a regular reticular pattern without disruption.",
+            "The skin maintains symmetrical tones surrounding a central area.",
+            "The skin reveals gradual color transition without abrupt edges.",
+            "The skin demonstrates evenly spaced hair shafts over surface.",
+            "The skin appears intact with no crust or fissure.",
+            "The skin shows smooth borders encircling a uniform patch.",
+            "The skin holds consistent hue with minimal mottling.",
+            "The skin remains unbroken, soft, and evenly colored."
+        ],
+        "Abnormal": [
+            "The skin shows an asymmetric dark brown irregular patch.",
+            "The skin displays uneven pigmentation with multiple brown shades.",
+            "The skin has ragged borders around a pigmented lesion.",
+            "The skin reveals central clearing within a darker surrounding area.",
+            "The skin presents a blotchy macule with irregular edges.",
+            "The skin exhibits a variegated lesion crossing several hairs.",
+            "The skin shows a dense reticular network with breaks.",
+            "The skin appears mottled with darker foci and smudging.",
+            "The skin demonstrates a pigmented area with uneven density.",
+            "The skin shows a notched border and asymmetric shape.",
+            "The skin features dark streaks radiating from the lesion.",
+            "The skin displays scattered dots within a brown patch.",
+            "The skin reveals irregular color transition from center outward.",
+            "The skin shows focal hypopigmentation inside a darker plaque.",
+            "The skin presents an ill-defined border merging with background.",
+            "The skin appears darker centrally with surrounding flat pigmentation.",
+            "The skin exhibits eccentric darker clumps near lesion edge.",
+            "The skin shows a smudged margin lacking clear contour.",
+            "The skin displays abrupt pigment cutoffs within the patch.",
+            "The skin reveals scattered white structures amid brown network."
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light beige coloration.",
+            "The skin shows fine vellus hairs lying flat.",
+            "The skin displays a small symmetric light-brown macule.",
+            "The skin has evenly distributed pores without redness.",
+            "The skin surface looks hydrated with gentle sheen.",
+            "The skin presents faint freckles scattered evenly across the area.",
+            "The skin shows uniform pink tone without visible lesions.",
+            "The skin exhibits a circular mole with regular border.",
+            "The skin demonstrates evenly pigmented macule lacking asymmetry.",
+            "The skin contains sparse hairs emerging from clear follicles.",
+            "The skin reveals subtle physiologic vessels without clustering.",
+            "The skin shows an intact, nonflaky epidermal surface.",
+            "The skin presents a flat, tan macule with symmetry.",
+            "The skin appears evenly hydrated with minimal shine.",
+            "The skin bears a uniform cafe-au-lait patch.",
+            "The skin shows consistent pore size across photographed region.",
+            "The skin exhibits mild, even blush without discrete lesions.",
+            "The skin has a sharply demarcated, round brown nevus.",
+            "The skin demonstrates normal hair shafts crossing the field.",
+            "The skin displays consistent pigmentation with smooth transitions."
+        ],
+        "Abnormal": [
+            "The skin shows an irregularly pigmented asymmetric macule.",
+            "The skin exhibits a dark lesion with blurry borders.",
+            "The skin displays ulceration with a moist yellow base.",
+            "The skin presents multiple crusted erosions with surrounding erythema.",
+            "The skin shows scattered petechiae in irregular clusters.",
+            "The skin has scaling plaques with silvery flakes.",
+            "The skin reveals purulent pustules on an inflamed base.",
+            "The skin demonstrates a tense blister with clear fluid.",
+            "The skin shows linear excoriations with dried blood.",
+            "The skin appears jaundiced with diffuse yellow discoloration.",
+            "The skin has a nodular growth with central ulcer.",
+            "The skin exhibits satellite papules surrounding a moist plaque.",
+            "The skin shows irregular network with atypical globules.",
+            "The skin presents a bleeding lesion with overlying crust.",
+            "The skin displays livedo reticularis in mottled violet pattern.",
+            "The skin reveals indurated plaque with peau d’orange appearance.",
+            "The skin demonstrates edema with pitting on firm pressure.",
+            "The skin shows hypopigmented patches with sharp margins.",
+            "The skin has an irregularly bordered dark blue macule.",
+            "The skin exhibits telangiectasias radiating from central point."
+        ]
+    }
+}

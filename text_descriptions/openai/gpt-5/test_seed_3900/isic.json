@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with fine vellus hairs visible.",
+            "The skin shows a small symmetric brown mole centrally.",
+            "The skin has uniform pink tone without blotches.",
+            "The skin displays faint pores and subtle cross-hatching lines.",
+            "The skin presents even pigmentation and clear texture.",
+            "The skin exhibits a round nevus with regular borders.",
+            "The skin looks hydrated with minimal surface scaling.",
+            "The skin shows light freckles scattered evenly across.",
+            "The skin appears hair-bearing with evenly spaced follicles.",
+            "The skin demonstrates consistent color and smooth contour.",
+            "The skin reveals a well-defined, uniformly pigmented macule.",
+            "The skin contains a round, evenly colored brown lesion.",
+            "The skin is pink with a discrete central mole.",
+            "The skin shows natural sheen under bright illumination.",
+            "The skin demonstrates intact surface without erosions.",
+            "The skin reveals soft contours and minimal hair.",
+            "The skin appears evenly pink with subtle blush.",
+            "The skin shows a circular mole with crisp edge.",
+            "The skin displays normal hair shafts projecting outward.",
+            "The skin looks unbroken with no visible cracks."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, asymmetrical dark lesion.",
+            "The skin displays variegated pigmentation with uneven borders.",
+            "The skin exhibits jagged edges and peripheral pigment streaks.",
+            "The skin reveals a crusted ulcer with surrounding erythema.",
+            "The skin shows multiple hemorrhagic petechiae scattered widely.",
+            "The skin presents a swollen plaque with silvery scales.",
+            "The skin has tense blisters filled with clear fluid.",
+            "The skin demonstrates excoriations and linear scratch marks.",
+            "The skin appears jaundiced with diffuse yellow discoloration.",
+            "The skin shows lacy purple mottling and reticular discoloration.",
+            "The skin displays necrotic center with black eschar formation.",
+            "The skin reveals open lacerations with active bleeding.",
+            "The skin exhibits firm nodules with overlying ulceration.",
+            "The skin shows extensive bruising with blue-green hues.",
+            "The skin demonstrates diffuse scaling and flaky desquamation.",
+            "The skin presents serpiginous burrows with surrounding redness.",
+            "The skin has targetoid lesions with dusky centers.",
+            "The skin appears atrophic with fine wrinkling and telangiectasia.",
+            "The skin shows clustered vesicles on an erythematous base.",
+            "The skin displays hyperpigmented patches with irregular margins."
+        ]
+    }
+}

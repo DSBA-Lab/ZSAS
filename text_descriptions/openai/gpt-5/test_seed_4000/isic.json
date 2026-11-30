@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform light-pink coloration.",
+            "The skin shows even pigmentation without visible lesions.",
+            "The skin displays fine pores and consistent surface texture.",
+            "The skin has a small symmetric light-brown freckle.",
+            "The skin exhibits gentle sheen and intact epidermal patterning.",
+            "The skin reveals faint hair follicles evenly distributed.",
+            "The skin appears hydrated with minimal visible pore openings.",
+            "The skin shows a uniform tan patch with symmetry.",
+            "The skin maintains consistent color across the observed area.",
+            "The skin contains a sharply bordered, evenly pigmented macule.",
+            "The skin presents subtle texture lines without disruption.",
+            "The skin shows delicate surface lines, smoothly distributed.",
+            "The skin demonstrates a consistent reticular pigmentation pattern.",
+            "The skin appears evenly bronzed with sun-exposed uniformity.",
+            "The skin has no scaling, crusting, or fissures.",
+            "The skin rests flat without nodules or papules.",
+            "The skin bears a smooth, oval, homogeneous nevus.",
+            "The skin shows light freckles scattered in even pattern.",
+            "The skin reflects diffuse light with uniform brightness.",
+            "The skin exhibits mild dryness without flaking."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, asymmetrical brown patch.",
+            "The skin presents mottled pigmentation with blurred, uneven borders.",
+            "The skin displays clustered dark dots within a lesion.",
+            "The skin exhibits a jagged, variegated brown macule.",
+            "The skin shows focal blue-gray granules centrally.",
+            "The skin reveals a scaly, erythematous plaque with fissures.",
+            "The skin has a bleeding crust over a papule.",
+            "The skin demonstrates serpentine telangiectasias across a shiny patch.",
+            "The skin contains multiple pustules on an inflamed base.",
+            "The skin shows honey-colored crusting around clustered erosions.",
+            "The skin presents petechial dots scattered non-blanching.",
+            "The skin displays a tense, fluid-filled blister.",
+            "The skin exhibits reticular violaceous mottling in patches.",
+            "The skin reveals a firm, dome-shaped pearly nodule.",
+            "The skin has a crateriform ulcer with rolled edges.",
+            "The skin shows thick, hyperkeratotic scaling on plaques.",
+            "The skin demonstrates targetoid lesions with dusky centers.",
+            "The skin presents linear excoriations with surrounding erythema.",
+            "The skin displays clustered vesicles on an erythematous base.",
+            "The skin exhibits a black, crusted necrotic eschar."
+        ]
+    }
+}

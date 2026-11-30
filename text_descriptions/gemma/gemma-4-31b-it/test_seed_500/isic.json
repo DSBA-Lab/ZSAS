@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows a smooth and uniform light beige tone.",
+            "The skin surface is clear with a natural matte texture.",
+            "The skin appears healthy with an even pigment distribution.",
+            "The skin has a consistent color across the entire area.",
+            "The skin displays a soft and regular surface appearance.",
+            "The skin looks clear without any visible dark spots.",
+            "The skin shows a normal and healthy dermal texture.",
+            "The skin surface is free of any colored lesions.",
+            "The skin maintains a natural and steady skin tone.",
+            "The skin is smooth with no visible surface irregularities.",
+            "The skin appears pale and uniform in its coloration.",
+            "The skin shows a clean surface without any discoloration.",
+            "The skin has a consistent and healthy visual appearance.",
+            "The skin texture is regular across the visible field.",
+            "The skin appears smooth with a natural light shade.",
+            "The skin shows no signs of pigment concentration.",
+            "The skin is clear and possesses a natural glow.",
+            "The skin displays a standard and uniform color pattern.",
+            "The skin surface is plain and devoid of marks.",
+            "The skin has a soft and consistent light tone."
+        ],
+        "Abnormal": [
+            "The skin shows a dark brown irregular pigmented lesion.",
+            "The skin has a jagged dark spot with uneven edges.",
+            "The skin displays a concentrated area of dark brown pigment.",
+            "The skin contains a blotchy brown lesion with blurred borders.",
+            "The skin shows a dark brown spot with asymmetric shapes.",
+            "The skin features a localized area of deep brown discoloration.",
+            "The skin has an irregular dark brown mark on the surface.",
+            "The skin displays a patchy brown lesion with varying tones.",
+            "The skin shows a dark brown spot with uneven coloration.",
+            "The skin contains a brown lesion with a ragged outline.",
+            "The skin features a dark brown spot in the center.",
+            "The skin shows a pigmented area with an irregular border.",
+            "The skin has a dark brown lesion with mottled shading.",
+            "The skin displays a brown spot with an irregular form.",
+            "The skin shows a concentrated dark brown skin lesion.",
+            "The skin contains a brown spot with asymmetric pigmentation.",
+            "The skin features a dark brown area with blurred edges.",
+            "The skin shows a localized brown spot of irregular shape.",
+            "The skin has a dark brown lesion with uneven density.",
+            "The skin displays a brown patch with irregular outer edges."
+        ]
+    }
+}

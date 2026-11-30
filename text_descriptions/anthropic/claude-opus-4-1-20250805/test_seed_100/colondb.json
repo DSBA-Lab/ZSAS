@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon displays smooth, pink mucosal surfaces with visible vascular patterns.",
+            "The colon shows uniform haustra with regular folds throughout the lumen.",
+            "The colon exhibits a clean, glistening mucosa with normal light reflections.",
+            "The colon presents typical semicircular folds with even spacing between them.",
+            "The colon demonstrates healthy pink tissue with clear visible blood vessels.",
+            "The colon reveals normal peristaltic movement through its muscular walls.",
+            "The colon maintains a patent lumen with regular anatomical contours.",
+            "The colon shows intact mucosal lining with appropriate tissue coloration.",
+            "The colon displays regular haustral markings along the intestinal wall.",
+            "The colon exhibits normal vascular architecture beneath the mucosal surface.",
+            "The colon presents smooth, moist surfaces without any visible lesions.",
+            "The colon shows typical colonic folds with uniform pink coloration.",
+            "The colon demonstrates clear visualization of submucosal blood vessels.",
+            "The colon reveals normal triangular-shaped folds in the hepatic flexure.",
+            "The colon maintains regular caliber throughout the visualized segment.",
+            "The colon exhibits healthy mucosa with normal light reflection patterns.",
+            "The colon displays typical semilunar folds of the taeniae coli.",
+            "The colon shows normal mucosal texture without surface irregularities.",
+            "The colon presents regular haustra with smooth intervening segments.",
+            "The colon demonstrates intact epithelial lining with healthy pink color."
+        ],
+        "Abnormal": [
+            "The colon shows multiple raised polyps protruding into the lumen.",
+            "The colon exhibits areas of erythematous, inflamed mucosal tissue.",
+            "The colon displays irregular masses with abnormal surface textures.",
+            "The colon presents deep ulcerations with exposed submucosal layers.",
+            "The colon reveals strictured segments causing significant luminal narrowing.",
+            "The colon demonstrates friable mucosa with spontaneous contact bleeding.",
+            "The colon shows loss of haustra with lead-pipe appearance.",
+            "The colon exhibits pseudopolyps scattered throughout the mucosal surface.",
+            "The colon displays cobblestone pattern with deep linear ulcerations.",
+            "The colon presents yellowish-white exudate covering inflamed areas.",
+            "The colon reveals multiple diverticula protruding through the wall.",
+            "The colon shows edematous, swollen folds with loss of vascularity.",
+            "The colon exhibits dark, necrotic tissue with ischemic changes.",
+            "The colon demonstrates serpiginous ulcers with irregular, undermined edges.",
+            "The colon displays flat, depressed lesions with irregular borders.",
+            "The colon presents hemorrhagic spots scattered across the mucosa.",
+            "The colon reveals granular, nodular surface with loss of smoothness.",
+            "The colon shows circumferential thickening causing apple-core deformity.",
+            "The colon exhibits white plaques adherent to the mucosal surface.",
+            "The colon demonstrates tortuous, dilated vessels with vascular ectasia."
+        ]
+    }
+}

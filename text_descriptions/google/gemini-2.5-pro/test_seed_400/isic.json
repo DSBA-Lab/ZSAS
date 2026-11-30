@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin has a small, symmetrical brown nevus.",
+            "The skin shows a mole with a regular, defined border.",
+            "The skin presents a lesion with uniform light brown pigmentation.",
+            "The skin contains a nevus with a consistent reticular pattern.",
+            "The skin displays a round mole of a single, even color.",
+            "The skin has a flat, evenly colored macular lesion.",
+            "The skin is clear with a single, benign-looking nevus.",
+            "The skin shows a pigmented lesion with a smooth, sharp edge.",
+            "The skin's surface is smooth with a uniformly pigmented mole.",
+            "The skin shows a nevus of uniform color and symmetry.",
+            "The skin presents a nevus with a faint, regular network.",
+            "The skin's nevus has a symmetric shape and even coloration.",
+            "The skin has a uniformly tan-colored, flat pigmented lesion.",
+            "The skin shows a well-circumscribed nevus with one single shade.",
+            "The skin contains a small, oval mole with sharp borders.",
+            "The skin shows a lesion with symmetric and uniform features.",
+            "The skin has a uniformly pigmented papule with regular borders.",
+            "The skin's surface texture is consistent across the entire area.",
+            "The skin displays a mole with a homogenous brown appearance.",
+            "The skin contains a lesion with a regular, organized network."
+        ],
+        "Abnormal": [
+            "The skin has a lesion with an irregular, notched border.",
+            "The skin shows a mole with multiple shades of brown.",
+            "The skin presents an asymmetrical lesion with blotchy pigmentation.",
+            "The skin contains a nevus with a chaotic pigment network.",
+            "The skin displays a lesion with a central hypopigmented area.",
+            "The skin has a large, multicolored and asymmetrical pigmented lesion.",
+            "The skin shows a nevus with streaks at its periphery.",
+            "The skin's lesion has a blurred and indistinct border.",
+            "The skin presents a mole with black and dark brown dots.",
+            "The skin shows a lesion with an evolving, irregular shape.",
+            "The skin lesion exhibits an eccentric area of hyperpigmentation.",
+            "The skin has a mole with a disorganized reticular pattern.",
+            "The skin shows a lesion with a faded, scalloped border.",
+            "The skin's nevus has both macular and papular components.",
+            "The skin presents a lesion with asymmetric color distribution.",
+            "The skin has an atypical nevus with structural disorganization.",
+            "The skin contains a lesion with a blue-white veil structure.",
+            "The skin shows a nevus with a peripheral rim of globules.",
+            "The skin's lesion presents with an irregular, blotchy pigment network.",
+            "The skin has a mole with areas of pigment regression."
+        ]
+    }
+}

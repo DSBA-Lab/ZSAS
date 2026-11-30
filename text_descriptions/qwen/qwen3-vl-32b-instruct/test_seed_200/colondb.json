@@ -1,0 +1,48 @@
+{
+    "colon": {
+        "Normal": [
+            "The colon displays smooth pink mucosa with visible vascular pattern.",
+            "The colon shows uniform texture and consistent coloration throughout.",
+            "The colon exhibits normal folds and gentle luminal curvature.",
+            "The colon has a moist surface with mild reflective highlights.",
+            "The colon presents with intact epithelium and no lesions.",
+            "The colon reveals subtle longitudinal ridges and healthy mucosa.",
+            "The colon appears clear with no signs of inflammation or ulceration.",
+            "The colon demonstrates regular haustral markings and normal tone.",
+            "The colon shows mild mucus coating and intact surface.",
+            "The colon has a well-defined lumen and no abnormal growths.",
+            "The colon displays even pigmentation and no discoloration.",
+            "The colon exhibits gentle undulations and no focal irregularities.",
+            "The colon presents with typical mucosal folds and no bleeding.",
+            "The colon shows no polyps or masses along the visible wall.",
+            "The colon maintains a consistent diameter and smooth contour.",
+            "The colon reveals normal peristalsis and intact lining.",
+            "The colon has a translucent appearance with underlying vessels.",
+            "The colon displays minimal secretions and no exudate.",
+            "The colon shows intact mucosa with no erosions or breaks.",
+            "The colon exhibits uniform lighting and no shadowed areas."
+        ],
+        "Abnormal": [
+            "The colon shows a raised, irregular lesion with dark center.",
+            "The colon exhibits a friable area with visible bleeding.",
+            "The colon has a dark, round ulceration with surrounding erythema.",
+            "The colon displays a polypoid growth protruding into lumen.",
+            "The colon shows patchy redness and mucosal disruption.",
+            "The colon presents with a crater-like defect and granular base.",
+            "The colon exhibits thickened folds and loss of normal contour.",
+            "The colon has a white exudate covering part of the mucosa.",
+            "The colon shows a large, irregular mass obstructing the lumen.",
+            "The colon displays diffuse erythema and loss of vascular pattern.",
+            "The colon has a blackened area suggesting necrosis or ischemia.",
+            "The colon exhibits multiple small erosions with surrounding edema.",
+            "The colon shows a circumferential narrowing with inflamed mucosa.",
+            "The colon presents with a friable, velvety surface and bleeding.",
+            "The colon has a sharply demarcated ulcer with raised edges.",
+            "The colon displays a sessile lesion with granular texture.",
+            "The colon exhibits a large, irregularly shaped polyp.",
+            "The colon shows a focal area of mucosal atrophy and thinning.",
+            "The colon has a dark, non-bleeding spot with surrounding pallor.",
+            "The colon presents with a distorted lumen and rigid wall."
+        ]
+    }
+}

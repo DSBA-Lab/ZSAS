@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears evenly colored with smooth, uniform texture.",
+            "The skin shows a symmetrical, round mole with sharp border.",
+            "The skin displays a light freckle with consistent pigmentation.",
+            "The skin has fine hairs lying flat without irritation.",
+            "The skin exhibits uniform pores and no visible lesions.",
+            "The skin presents a smooth surface without scaling or crust.",
+            "The skin tone remains even across the examined area.",
+            "The skin shows clear margins around a homogeneous nevus.",
+            "The skin appears hydrated with a healthy, consistent sheen.",
+            "The skin reveals a flat, uniformly tan macule.",
+            "The skin presents intact epidermis without redness or swelling.",
+            "The skin exhibits consistent pigmentation and regular follicle openings.",
+            "The skin shows smooth contour with balanced, diffuse illumination.",
+            "The skin contains a small, symmetric birthmark with uniform color.",
+            "The skin appears unbroken, with hairs spaced evenly throughout.",
+            "The skin demonstrates stable coloration without focal darkening anywhere.",
+            "The skin shows no crusts, scales, vesicles, or papules.",
+            "The skin reveals a well-demarcated, uniformly brown mole.",
+            "The skin appears smooth with evenly distributed fine lines.",
+            "The skin has consistent texture and a continuous border."
+        ],
+        "Abnormal": [
+            "The skin shows an asymmetric dark patch with irregular borders.",
+            "The skin displays variegated brown tones within one lesion.",
+            "The skin has a central pale area inside pigmentation.",
+            "The skin presents blurred edges surrounding a mottled mole.",
+            "The skin exhibits a thick, irregular reticular network pattern.",
+            "The skin reveals scattered dark dots at the periphery.",
+            "The skin shows radial streaks extending from the lesion.",
+            "The skin demonstrates uneven pigmentation with abrupt tonal transitions.",
+            "The skin appears crusted with intermittent surface scaling and fissures.",
+            "The skin has long hairs crossing an irregular pigmented area.",
+            "The skin presents a notched border with asymmetric contours.",
+            "The skin displays peppering granules within a regressed center.",
+            "The skin reveals focal ulceration with a serous crust.",
+            "The skin shows erythematous halo surrounding the pigmented patch.",
+            "The skin exhibits irregular peripheral globules of varying sizes.",
+            "The skin demonstrates a multilobulated lesion lacking clear symmetry.",
+            "The skin appears bruised with purple discoloration and petechiae.",
+            "The skin has an elevated, firm nodule with hyperkeratosis.",
+            "The skin shows serpentine vessels overlying a brown plaque.",
+            "The skin presents irregular color islands including black foci."
+        ]
+    }
+}

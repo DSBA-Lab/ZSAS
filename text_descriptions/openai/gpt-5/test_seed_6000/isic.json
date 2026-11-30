@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin shows smooth texture with faint fine hairs.",
+            "The skin displays a small symmetric light brown mole.",
+            "The skin has even tone without focal discoloration.",
+            "The skin reveals soft sheen and minimal pores.",
+            "The skin shows uniform pigmentation across surrounding area.",
+            "The skin presents fine lines and gentle dryness.",
+            "The skin exhibits a round, sharply bordered tan macule.",
+            "The skin carries a solitary freckle with smooth edge.",
+            "The skin appears pale with evenly distributed follicles.",
+            "The skin shows consistent color under bright illumination.",
+            "The skin demonstrates symmetric shading around central mole.",
+            "The skin bears a flat, uniform brown speck.",
+            "The skin surface looks intact without visible breaks.",
+            "The skin shows delicate vellus hairs surrounding mole.",
+            "The skin presents a homogenous light tan background.",
+            "The skin contains a neat, round, evenly colored spot.",
+            "The skin has crisp mole margins without irregularities.",
+            "The skin reflects mild dryness with fine scaling.",
+            "The skin appears hair bearing with unobstructed follicular openings.",
+            "The skin shows evenly spaced superficial lines and pores."
+        ],
+        "Abnormal": [
+            "The skin shows an irregular, notched dark brown lesion.",
+            "The skin displays asymmetric borders with variegated pigmentation.",
+            "The skin has a central blue black focus.",
+            "The skin presents radial streaks extending from the mole.",
+            "The skin exhibits surrounding erythema and subtle swelling.",
+            "The skin shows a crusted area with dried blood.",
+            "The skin reveals ulceration at the lesion center.",
+            "The skin demonstrates irregular pigment network with blotches.",
+            "The skin bears a raised, nodular dark spot.",
+            "The skin appears shiny with stretched, edematous surface.",
+            "The skin shows multiple satellite pigmented dots nearby.",
+            "The skin displays irregular color with gray areas.",
+            "The skin has bleeding at the lesion margin.",
+            "The skin presents peeling scale surrounding the dark patch.",
+            "The skin exhibits a jagged edge with asymmetry.",
+            "The skin shows a starburst pattern of pigmentation.",
+            "The skin reveals a halo of lighter depigmentation.",
+            "The skin demonstrates fissures and superficial cracking lines.",
+            "The skin bears excoriations crossing the pigmented area.",
+            "The skin appears jaundiced with diffuse yellow discoloration."
+        ]
+    }
+}

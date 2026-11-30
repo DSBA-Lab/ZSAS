@@ -1,0 +1,48 @@
+{
+    "thyroid": {
+        "Normal": [
+            "The thyroid shows uniform echogenicity throughout both lobes.",
+            "The thyroid displays smooth, well-defined capsular borders bilaterally.",
+            "The thyroid demonstrates homogeneous gray echotexture on ultrasound imaging.",
+            "The thyroid exhibits symmetrical lobes with regular contours.",
+            "The thyroid presents clear demarcation from surrounding neck structures.",
+            "The thyroid shows normal size with preserved architecture.",
+            "The thyroid displays even echogenic pattern without focal lesions.",
+            "The thyroid demonstrates intact capsule with smooth margins.",
+            "The thyroid exhibits uniform parenchymal texture throughout the gland.",
+            "The thyroid shows preserved normal vascular flow patterns.",
+            "The thyroid displays bilateral lobes with homogeneous appearance.",
+            "The thyroid demonstrates regular outline without contour irregularities.",
+            "The thyroid presents symmetrical configuration with uniform echogenicity.",
+            "The thyroid shows smooth anterior and posterior borders.",
+            "The thyroid exhibits normal echotexture without internal disruption.",
+            "The thyroid displays clear visualization of surrounding tissue planes.",
+            "The thyroid demonstrates preserved normal glandular architecture throughout.",
+            "The thyroid shows homogeneous medium-level gray echogenicity pattern.",
+            "The thyroid exhibits well-preserved capsular integrity circumferentially.",
+            "The thyroid displays normal isthmus connecting both lobes."
+        ],
+        "Abnormal": [
+            "The thyroid shows multiple hypoechoic nodular lesions internally.",
+            "The thyroid demonstrates irregular, lobulated outer contour margins.",
+            "The thyroid exhibits heterogeneous echotexture with mixed echogenicity.",
+            "The thyroid displays focal hypoechoic area within parenchyma.",
+            "The thyroid shows enlarged dimensions with bulging contours.",
+            "The thyroid demonstrates coarse, heterogeneous internal echo pattern.",
+            "The thyroid exhibits irregular capsular boundary with infiltration.",
+            "The thyroid displays multiple cystic areas throughout parenchyma.",
+            "The thyroid shows asymmetric enlargement of one lobe.",
+            "The thyroid demonstrates disrupted normal architecture with heterogeneity.",
+            "The thyroid exhibits focal hyperechoic lesion with shadowing.",
+            "The thyroid displays diffusely decreased echogenicity throughout gland.",
+            "The thyroid shows irregular nodule with microcalcifications present.",
+            "The thyroid demonstrates loss of normal capsular definition.",
+            "The thyroid exhibits complex cystic and solid components.",
+            "The thyroid displays infiltrative margins into surrounding tissues.",
+            "The thyroid shows markedly heterogeneous echotexture with nodularity.",
+            "The thyroid demonstrates irregular hypoechoic mass with invasion.",
+            "The thyroid exhibits multiple punctate hyperechoic foci scattered.",
+            "The thyroid displays diffuse glandular enlargement with heterogeneity."
+        ]
+    }
+}

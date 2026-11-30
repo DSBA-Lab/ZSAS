@@ -1,0 +1,48 @@
+{
+    "skin": {
+        "Normal": [
+            "The skin appears smooth with uniform, even coloration.",
+            "The skin shows fine vellus hairs lying flat.",
+            "The skin has consistent pores without visible blockage.",
+            "The skin displays faint, symmetric freckles and moles.",
+            "The skin reflects light with a gentle, healthy sheen.",
+            "The skin shows evenly distributed superficial blood vessels.",
+            "The skin presents uniform texture without rough patches.",
+            "The skin reveals normal lines and shallow creases.",
+            "The skin appears well-hydrated with minimal dry flaking.",
+            "The skin demonstrates even pigmentation across surrounding area.",
+            "The skin shows tiny, regular follicles and openings.",
+            "The skin presents stable color without focal discoloration.",
+            "The skin bears a sparse distribution of light freckles.",
+            "The skin surface looks intact, smooth, and continuous.",
+            "The skin displays mild gloss with uniform matte regions.",
+            "The skin shows faint blush with gentle vascular pattern.",
+            "The skin contains evenly spaced hair follicles without plugging.",
+            "The skin exhibits natural pores of consistent size.",
+            "The skin appears pale-pink with diffuse, uniform tone.",
+            "The skin shows a continuous epidermal sheen, no breaks."
+        ],
+        "Abnormal": [
+            "The skin shows clustered yellow lobules with crown vessels.",
+            "The skin displays central brown granules with asymmetric borders.",
+            "The skin exhibits multiple comedo-like openings with white halos.",
+            "The skin reveals pink telangiectasias branching irregularly across plaque.",
+            "The skin demonstrates focal crusting with adherent yellow scale.",
+            "The skin presents a nonuniform pigment network with gaps.",
+            "The skin shows mottled brown dots within pale background.",
+            "The skin appears erythematous with tortuous superficial vessels.",
+            "The skin has scattered milia-like cysts and openings.",
+            "The skin features a central area of peppering.",
+            "The skin shows focal erosion with pinpoint bleeding.",
+            "The skin demonstrates irregular blurred border around lesion.",
+            "The skin exhibits clustered papules coalescing into plaque.",
+            "The skin reveals shiny, translucent lobules with surface depressions.",
+            "The skin presents uneven thickness with overlying hyperkeratosis.",
+            "The skin shows scattered brown globules of variable size.",
+            "The skin appears atrophic with fine, wrinkled surface.",
+            "The skin displays focal ulceration with surrounding redness.",
+            "The skin exhibits purplish ecchymosis with diffuse discoloration.",
+            "The skin reveals yellow crusts covering eroded papules."
+        ]
+    }
+}
