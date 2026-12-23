@@ -1,20 +1,23 @@
 /* ZSAS project page.
-   Deep navy ink on a cool paper, amber for our method, blue for normal and red for abnormal.
-   One family (Archivo); its width axis separates display, text and small labels. */
+   Warm black ink on white, amber for our method, blue for normal and red for abnormal.
+   SUIT ExtraBold for headings and Pretendard for text, both served from assets/fonts. */
+
+@font-face { font-family: "SUIT"; src: url("../fonts/SUIT-ExtraBold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("../fonts/PretendardVariable.subset.91.woff2") format("woff2"); font-weight: 45 920; font-display: swap; }
 
 :root {
-  --paper: #f5f7fa;
+  --paper: #ffffff;
   --surface: #ffffff;
-  --sunk: #ebeff4;
-  --ink: #0f2439;
-  --ink-2: #44556b;
-  --ink-3: #5f6e81;
-  --rule: #d3dae3;
-  --rule-soft: #e3e8ee;
-  --link: #245992;
-  --answer: #de9419;
-  --answer-soft: #fef0d3;
-  --answer-ink: #7d5000;
+  --sunk: #f4f1ec;
+  --ink: #1d1a16;
+  --ink-2: #4f4a42;
+  --ink-3: #6f6a61;
+  --rule: #ddd8cf;
+  --rule-soft: #ebe7e0;
+  --link: #9a4f00;
+  --answer: #e8890c;
+  --answer-soft: #fff0d9;
+  --answer-ink: #a85a00;
   --on-answer: #1a1200;
   --ordinary: #4375b6;
   --ordinary-soft: #e4edf8;
@@ -22,35 +25,36 @@
   --rare: #ba4448;
   --rare-soft: #f9e6e5;
   --rare-ink: #9a3237;
-  --bar: #9fb4cc;
+  --bar: #cdc6b9;
   --raised: #ffffff;
-  --focus: #245992;
+  --focus: #a85a00;
   --shadow: 0 1px 2px rgba(15, 36, 57, 0.06), 0 12px 32px -16px rgba(15, 36, 57, 0.22);
   --lift: 0 1px 2px rgba(15, 36, 57, 0.16);
   /* figures are drawn on white and keep a white plate in both themes; labels on images are always light on dark */
   --plate: #ffffff;
-  --plate-ink: #0f2439;
+  --plate-ink: #1d1a16;
   --plate-rule: #c9d1db;
   --on-image: #ffffff;
   --scrim: rgba(12, 22, 36, 0.72);
   --scrim-fade: rgba(8, 16, 28, 0.82);
   --knob-ring: rgba(15, 36, 57, 0.32);
   --backdrop: rgba(8, 16, 28, 0.78);
+  --accent: var(--answer);
   --wide: 116%;
   --narrow: 92%;
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --paper: #0c1624;
-  --surface: #121f31;
-  --sunk: #0f1a2a;
-  --ink: #e8edf4;
-  --ink-2: #a9b7c8;
-  --ink-3: #8293a8;
-  --rule: #26374d;
-  --rule-soft: #1b2a3e;
-  --link: #99bcdf;
+  --paper: #15120e;
+  --surface: #1e1a14;
+  --sunk: #19160f;
+  --ink: #f1ede6;
+  --ink-2: #c2bbae;
+  --ink-3: #978f81;
+  --rule: #3a342a;
+  --rule-soft: #2a251d;
+  --link: #f6c170;
   --answer: #f4b94a;
   --answer-soft: #3a2d12;
   --answer-ink: #f9c55c;
@@ -60,12 +64,13 @@
   --rare: #ed7e72;
   --rare-soft: #3a1d1e;
   --rare-ink: #f3a097;
-  --bar: #3c5674;
-  --raised: #22344c;
-  --focus: #99bcdf;
+  --bar: #5d5545;
+  --raised: #332c21;
+  --focus: #f6c170;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 16px 36px -18px rgba(0, 0, 0, 0.7);
   --lift: 0 1px 2px rgba(0, 0, 0, 0.4);
   color-scheme: dark;
+  --on-answer: #1a1200;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -77,7 +82,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Archivo", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  font-family: "Pretendard", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.62;
   font-feature-settings: "tnum" 1, "lnum" 1;

@@ -1,0 +1,39 @@
+/* Result tables (assets/js/results.js). Loaded after site.css, which holds the base table styles and the colours. */
+
+/* the best value of a column: a tint, bold figures and a check */
+:root { --best-soft: color-mix(in srgb, var(--answer) 20%, var(--surface)); }
+tbody tr td.best { background: var(--best-soft) !important; color: var(--ink); }
+td.best::before { content: "✓"; content: "✓" / "best"; margin-right: 0.3em; color: var(--answer-ink); }
+
+/* header: the letter with its sort mark, then the metric and its direction */
+#cmp-table th button.sort, #ds-table th button.sort { display: inline-grid; grid-template-columns: auto auto; justify-content: end; align-items: center;
+  column-gap: 0.3rem; text-align: right; }
+#cmp-table .sort > span:first-child, #ds-table .sort > span:first-child { font-size: 0.92rem; font-weight: 700; color: var(--ink); }
+#cmp-table .sort::after, #ds-table .sort::after { grid-area: 1 / 2; }
+.goal { position: relative; grid-area: 2 / 1 / auto / span 2; margin-top: 0.1rem; font-size: 0.75rem; font-weight: 500; color: var(--ink-3); }
+#cmp-table .ibar { width: var(--share); }
+#ds-table .sd { color: var(--ink-3); }
+
+@media (max-width: 60rem) {
+  #cmp-table .barcell { min-width: 6rem; width: 16%; }
+}
+
+@media (max-width: 40rem) {
+  /* all columns fit a phone: letters only, tight cells, and the bar moves under the method name */
+  #cmp-table, #ds-table { font-size: 0.8rem; }
+  #cmp-table th, #cmp-table td, #ds-table th, #ds-table td { padding: 0.6rem 0.22rem; }
+  #cmp-table th:first-child, #ds-table th:first-child { padding-left: 0.6rem; }
+  #cmp-table tr > :nth-last-child(2), #ds-table tr > :last-child { padding-right: 0.6rem; }
+  #cmp-table .barcell { display: none; }
+  #cmp-table tbody th::after { content: ""; display: block; width: var(--share); height: 3px; margin-top: 0.25rem; border-radius: 0 2px 2px 0; background: var(--bar); }
+  #cmp-table tr.ours th::after { background: var(--answer); }
+  #cmp-table .full, #ds-table .full { display: none; }
+  #cmp-table th button.sort, #ds-table th button.sort { min-height: 2.6rem; align-content: end; column-gap: 0.15rem; white-space: normal; }
+  #cmp-table th:not([aria-sort]) .sort::after, #ds-table th:not([aria-sort]) .sort::after { display: none; }
+  #ds-table tbody th { white-space: normal; }
+  #ds-table th.sub .sort > span:first-child { font-size: 0.8rem; }
+  #ds-table .sd { display: block; font-size: 0.72rem; }
+  #cmp-table td.best { position: relative; }   /* the check goes under the number and takes no width */
+  #cmp-table td.best::before { position: absolute; right: 0.22rem; bottom: 1px; margin: 0; font-size: 0.65rem; line-height: 1; }
+  #cmp-table tr > td.best:nth-last-child(2)::before { right: 0.6rem; }
+}

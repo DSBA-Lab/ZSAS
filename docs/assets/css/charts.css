@@ -1,15 +1,15 @@
 /* Charts of the ZSAS project page (assets/js/charts.js).
-   Colours come from the custom properties of site.css: amber for ZSAS, blue for the method it is compared with,
-   and a muted blue-grey for every other method. The .seg control, .tablewrap and .visually-hidden are site.css rules. */
+   Teal for ZSAS, orange for the method it is compared with, a neutral grey for every other method. The marks use steps of
+   the brand teal that pass the palette checks (lightness, chroma, colour vision, contrast) on #ffffff and on #102b2b.
+   Text and surfaces come from site.css, as do the .seg control, .tablewrap and .visually-hidden; td.best is in results.css. */
 
 .chart {
-  --chart-ours: var(--answer);
-  --chart-ref: var(--ordinary);
-  --chart-other: color-mix(in srgb, var(--bar) 62%, var(--ink-3));
+  --chart-ours: #d9730d;
+  --chart-ref: #008573;
+  --chart-other: #8b99a7;
   margin: 2rem 0 0;
 }
-/* the page's dark blue is too grey for a small mark; this step keeps the hue and passes the chroma check */
-:root[data-theme="dark"] .chart { --chart-ref: #5d9be8; }
+:root[data-theme="dark"] .chart { --chart-ours: #d97a2b; --chart-ref: #1fae9b; --chart-other: #687684; }
 
 .chart-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 0.7rem;
   padding: clamp(0.9rem, 2.2vw, 1.4rem); min-width: 0; }
@@ -18,7 +18,7 @@
 .chart-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.7rem 1.4rem; margin: 0 0 0.8rem; }
 .chart-controls:empty, .chart-legend:empty { display: none; }
 .chart-field { border: 0; padding: 0; margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 0.3rem; }
-.chart-lab { font-size: 0.8rem; font-weight: 600; color: var(--ink-3); font-stretch: var(--narrow); }
+.chart-lab { font-size: 0.8rem; font-weight: 600; color: var(--ink-3); }
 .chart-field .seg { display: inline-flex; }
 .chart-field .seg label { padding: 0.34rem 0.7rem; font-size: 0.86rem; }
 .chart-field select { appearance: none; -webkit-appearance: none; background: var(--sunk); border: 1px solid transparent;
@@ -53,6 +53,7 @@
 .chart-key.ref { background: var(--chart-ref); }
 .chart-key.tick { width: 2px; height: 0.9rem; border-radius: 0; background: var(--chart-ours); }
 .chart-key.rule { width: 2px; height: 0.9rem; border-radius: 0; background: var(--ink-3); }
+.chart-check { color: var(--answer-ink); font-weight: 750; }
 .chart-readout { margin: 0.7rem 0 0; min-height: 3.1em; font-size: 0.92rem; line-height: 1.5; color: var(--ink-2); max-width: 60rem; }
 .chart-readout b { color: var(--ink); font-weight: 640; }
 .chart-readout .chart-key { margin: 0 0.3rem 0 0; vertical-align: 0.02em; }
@@ -62,11 +63,11 @@
 .chart-plot { min-width: 0; }
 .chart-pair { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1rem clamp(1.5rem, 4vw, 3rem); align-items: start; }
 .chart-panel { min-width: 0; }
-.chart-sub { margin: 0 0 0.5rem; font-size: 0.92rem; font-weight: 640; color: var(--ink); }
-.chart-svg { display: block; max-width: 100%; overflow: visible; font-stretch: var(--narrow); }
+.chart-sub { margin: 0 0 0.5rem; font: 800 1rem/1.3 SUIT, Pretendard, sans-serif; color: var(--ink); }
+.chart-svg { display: block; max-width: 100%; overflow: visible; }
 .chart-svg text { font-size: 12.5px; fill: var(--ink-2); }
 .chart-svg .label { fill: var(--ink); font-size: 13px; }
-.chart-svg .group { fill: var(--ink-3); font-size: 11.5px; font-weight: 650; letter-spacing: 0.05em; text-transform: uppercase; }
+.chart-svg .group { fill: var(--ink-3); font-size: 12.5px; font-weight: 650; }
 .chart-svg .val { fill: var(--ink); font-weight: 600; }
 .chart-svg .sub { fill: var(--ink-3); font-weight: 500; }
 /* behind a value that would sit on a reference line: the colour of whatever is behind the row */
@@ -106,8 +107,11 @@
 .chart-data thead th { color: var(--ink-3); font-weight: 600; font-size: 0.8rem; border-bottom-color: var(--rule); }
 .chart-data tbody th { font-weight: 600; color: var(--ink); }
 .chart-data tbody tr:last-child th, .chart-data tbody tr:last-child td { border-bottom: 0; }
-.chart-data tr.is-ours th, .chart-data tr.is-ours td { background: var(--answer-soft); }
+.chart-data tr.is-ours th, .chart-data tr.is-ours td, .chart-data td.is-ours { background: var(--answer-soft); }
 
+@media (max-width: 40rem) {
+  .chart-data th:first-child { white-space: normal; min-width: 6.5rem; max-width: 9rem; }
+}
 @media (max-width: 46rem) {
   .chart-pair { grid-template-columns: minmax(0, 1fr); }
 }

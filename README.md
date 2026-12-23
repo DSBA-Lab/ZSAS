@@ -1,28 +1,60 @@
-# ZSAS
+<div align="center">
 
-**Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts**
+<img src="docs/assets/img/mark.svg" width="62" alt="ZSAS">
 
-Junyeong Son<sup>1*</sup>, Woojun Lee<sup>2*</sup>, Siyul Sung<sup>1</sup>, Pilsung Kang<sup>2†</sup><br>
-<sup>1</sup>Korea University, <sup>2</sup>Seoul National University · DSBA Lab<br>
-<sup>*</sup>Equal contribution, <sup>†</sup>Corresponding author
+<h1>Zero-Shot Anomaly Segmentation<br>With Class-Specific Text Prompts</h1>
 
-IEEE Transactions on Automation Science and Engineering, 2026
+<b>IEEE Transactions on Automation Science and Engineering, 2026</b> &nbsp;·&nbsp; Official PyTorch implementation
 
-[Paper](https://doi.org/10.1109/TASE.2026.3752260) · [Project page](https://dsba-lab.github.io/ZSAS/) · [Weights](https://huggingface.co/datasets/dsba-lab/ZSAS)
+<b>Junyeong Son<sup>1&#42;</sup> &nbsp;&nbsp; <a href="https://woojunlee.me">Woojun Lee</a><sup>2&#42;</sup> &nbsp;&nbsp; Siyul Sung<sup>1</sup> &nbsp;&nbsp; <a href="https://orcid.org/0000-0001-7663-3937">Pilsung Kang</a><sup>2†</sup></b>
 
-ZSAS segments anomalies in classes it has never seen. A multimodal large language model (MLLM) writes text prompts for
-each class, and a frozen CLIP compares them with the patch features of the image. Only small adapters in the first
-layers of the two CLIP encoders are trained, on an auxiliary dataset that shares no class with the test data.
+<sup>1</sup>Korea University &nbsp;&nbsp; <sup>2</sup><a href="https://dsba.snu.ac.kr/"><img src="docs/assets/img/dsba-logo.svg" width="22" height="22" alt="" align="absmiddle"> <b>DSBA Lab</b></a>, Seoul National University
 
-- **Class-specific text prompts.** From the class name and one reference image, the MLLM writes 20 sentences about the
-  normal appearance of the class and 20 about its anomalies. This costs about $0.007 per class with GPT-5, and the
-  prompts are reused for every image of the class.
+<sub>* Equal contribution &nbsp;&nbsp; † Corresponding author</sub>
+
+<b><a href="https://doi.org/10.1109/TASE.2026.3752260">Paper</a></b> &nbsp;·&nbsp;
+<b><a href="https://dsba-lab.github.io/ZSAS/">Project page</a></b> &nbsp;·&nbsp;
+<b><a href="#citation">Citation</a></b>
+
+</div>
+
+**TL;DR** ZSAS segments anomalies in classes it was never trained on. A multimodal large language model (MLLM) writes
+text prompts for each class, and a frozen CLIP with small adapters matches them to image patches.
+
+<p align="center">
+  <a href="https://dsba-lab.github.io/ZSAS/#maps"><img src="docs/assets/img/maps-strip.webp" width="100%" alt="Test images above the anomaly maps of ZSAS for a hazelnut, wood, a capsule, a woven texture, a skin lesion and a thyroid scan"></a>
+  <br>
+  <sub>Test images (top) and ZSAS anomaly maps (bottom) from MVTec AD, DTD-Synthetic, ISIC and TN3K.
+  <a href="https://dsba-lab.github.io/ZSAS/#maps">Compare with four other methods</a></sub>
+</p>
+
+## Class-specific text prompts
+
+Class-agnostic prompts reuse the same templates for every class. ZSAS gives the MLLM the class name and one reference image,
+and it writes 20 sentences about the normal appearance of the class and 20 about its anomalies.
+
+| | Prompt for the class hazelnut |
+| --- | --- |
+| Class-agnostic | a photo of damaged hazelnut |
+| **Class-specific (Ours)** | The hazelnut shows a long crack exposing kernel. |
+
+- **Low prompt cost.** Writing the prompts costs about $0.007 per class with GPT-5, and they are reused for every image
+  of the class. [Browse the released prompts](https://dsba-lab.github.io/ZSAS/#prompts).
 - **Residual adapters with alternating learning.** Adapters are added to image layers 1-6 and text layers 1-3 through
   residual connections. The text and image adapters are updated in alternate epochs, and CLIP itself stays frozen.
 - **Eleven industrial and medical datasets.** Among the compared methods, ZSAS has the highest mAD on the average of the
   two domains (57.7) and on the medical datasets (56.1), at 218 ms and 2,280 MB of GPU memory per image.
+  [See the results](https://dsba-lab.github.io/ZSAS/#results).
 
-![Overview](docs/assets/img/fig/overview.webp)
+<details>
+<summary><b>Training and inference</b></summary>
+<br>
+
+![Overview of ZSAS](docs/assets/img/fig/overview.webp)
+
+[Step through the method on the project page](https://dsba-lab.github.io/ZSAS/#method).
+
+</details>
 
 ## Installation
 
@@ -285,7 +317,7 @@ update the image adapters. At inference the anomaly map of each phase is compute
 The code in this repository is released under the [MIT License](LICENSE). The code in `open_clip/` and `dataset/` keeps
 its own license ([open_clip/LICENSE](open_clip/LICENSE), [dataset/LICENSE](dataset/LICENSE)). The CLIP weights are
 OpenAI's, and each dataset keeps the license of its source. This repository includes neither, only the file lists of
-the datasets. The dataset images shown on the project page come from the test sets of the datasets named there.
+the datasets. The dataset images shown in this README and on the project page come from the test sets of the datasets named there.
 
 ZSAS builds on [OpenCLIP](https://github.com/mlfoundations/open_clip). The dataset loaders and layouts follow
 [AnomalyCLIP](https://github.com/zqhang/AnomalyCLIP) and [AdaCLIP](https://github.com/caoyunkang/AdaCLIP).

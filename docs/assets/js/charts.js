@@ -34,6 +34,7 @@
     var r = r1(v);
     return (r > 0 ? "+" : r < 0 ? "−" : "") + Math.abs(r).toFixed(1);
   }
+  function named(m) { return m === OURS ? OURS + " (Ours)" : m; }
   function thousands(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
 
   /* The frame of a chart: controls, then a card with legend, plot, read-out and a table view of the same numbers. */
@@ -77,13 +78,13 @@
       clear(parts.legend);
       items.forEach(function (it) {
         var li = h("li");
-        li.appendChild(h("i", "chart-key " + it.key));
+        li.appendChild(it.key === "check" ? h("b", "chart-check", "✓") : h("i", "chart-key " + it.key));
         li.appendChild(document.createTextNode(it.text));
         parts.legend.appendChild(li);
       });
     };
-    /* table(caption, ["Dataset", ...], [{cells: [...], ours: bool}, ...]) */
-    parts.table = function (caption, head, rows) {
+    /* table(caption, ["Dataset", ...], [{cells: [...], ours: bool, best: [column, ...]}, ...], column of ZSAS) */
+    parts.table = function (caption, head, rows, oursCol) {
       clear(wrap);
       var t = h("table");
       t.appendChild(h("caption", "visually-hidden", caption));
@@ -97,6 +98,8 @@
         r.cells.forEach(function (c, i) {
           var cell = h(i ? "td" : "th", null, c);
           if (!i) cell.scope = "row";
+          if (i && i === oursCol) cell.className = "is-ours";
+          if (r.best && r.best.indexOf(i) >= 0) cell.classList.add("best");
           row.appendChild(cell);
         });
         tbody.appendChild(row);
@@ -271,7 +274,8 @@
         var refName = base === BEST ? ranked.filter(function (x) { return x.name !== OURS; })[0].name : base;
         return {
           key: d.name, label: d.name, group: d.domain, vals: vals, ours: vals[OURS_AT], refName: refName, ref: vals[D.methods.indexOf(refName)], ranked: ranked,
-          describe: d.name + ", " + METRICS[metric].name + ". " + ranked.map(function (x) { return x.name + " " + f1(x.v); }).join(", ") + "."
+          top: vals[OURS_AT] === ranked[0].v,
+          describe: d.name + ", " + METRICS[metric].name + ". " + ranked.map(function (x) { return named(x.name) + " " + f1(x.v); }).join(", ") + "."
         };
       });
     }
@@ -286,11 +290,15 @@
     }
     function update() {
       var list = rows();
-      ui.key([{ key: "ours", text: OURS }, { key: "ref", text: base === BEST ? "The best of the other five on that dataset" : base }, { key: "", text: "The other four methods" }]);
-      ui.table(METRICS[metric].name + " of six methods on each dataset, in percent", ["Dataset"].concat(D.methods),
-        D.datasets.map(function (d) { return { cells: [d.name].concat(d.rows.map(function (r) { return f1(r[metric]); })) }; }));
+      ui.key([{ key: "ours", text: named(OURS) }, { key: "ref", text: base === BEST ? "The best of the other five on that dataset" : base }, { key: "", text: "The other four methods" },
+        { key: "check", text: OURS + " is the highest of the six" }]);
+      ui.table(METRICS[metric].name + " of six methods on each dataset, in percent", ["Dataset"].concat(D.methods.map(named)),
+        D.datasets.map(function (d) {
+          var vals = d.rows.map(function (r) { return r[metric]; }), top = Math.max.apply(null, vals);
+          return { cells: [d.name].concat(vals.map(f1)), best: vals.map(function (v, i) { return v === top ? i + 1 : 0; }).filter(Boolean) };
+        }), OURS_AT + 1);
       cfg.rows = list;
-      cfg.x.title = METRICS[metric].name + " (%)";
+      cfg.x.title = METRICS[metric].name + " (%), ↑ higher is better";
       cfg.label = METRICS[metric].name + " of six zero-shot anomaly segmentation methods on eleven datasets. " + OURS + " is compared with " +
         (base === BEST ? "the best of the other five on each dataset." : base + ".");
       summary(list);
@@ -299,7 +307,7 @@
     var cfg = {
       x: { min: 0, max: 100, ticks: [0, 25, 50, 75, 100] },
       head: function (narrow) { return narrow ? "Difference" : "Difference, " + OURS + " − " + (base === BEST ? "best other" : base); },
-      right: function (narrow) { return narrow ? 50 : 58; },
+      right: function (narrow) { return narrow ? 62 : 70; },
       render: function (g, r, cy, X, W) {
         r.vals.forEach(function (v, i) {
           if (i !== OURS_AT && D.methods[i] !== r.refName) g.appendChild(s("circle", { "class": "dot", cx: X(v), cy: cy, r: 3.5 }));
@@ -307,7 +315,7 @@
         g.appendChild(s("line", { "class": "link", x1: X(r.ref), x2: X(r.ours), y1: cy, y2: cy }));
         g.appendChild(s("circle", { "class": "dot ref ring", cx: X(r.ref), cy: cy, r: 5.5 }));
         g.appendChild(s("circle", { "class": "dot ours ring", cx: X(r.ours), cy: cy, r: 5.5 }));
-        g.appendChild(s("text", { "class": "val", x: W - 6, y: cy + 4.5, "text-anchor": "end" }, signed(r.ours - r.ref)));
+        g.appendChild(s("text", { "class": "val", x: W - 6, y: cy + 4.5, "text-anchor": "end" }, (r.top ? "✓ " : "") + signed(r.ours - r.ref)));
       },
       onActive: function (r) {
         if (!r) return summary(cfg.rows);
@@ -316,7 +324,7 @@
           var cell = [];
           if (x.name === OURS) cell.push({ key: "ours" });
           else if (x.name === r.refName) cell.push({ key: "ref" });
-          cell.push(x.name + " ", { b: f1(x.v) });
+          cell.push(named(x.name) + " ", { b: (x.v === r.ranked[0].v ? "✓ " : "") + f1(x.v) });
           items.push({ nowrap: cell });
           if (i < r.ranked.length - 1) items.push(" · ");
         });
@@ -395,7 +403,7 @@
     ui.plot.appendChild(pair);
 
     function facts(m) {
-      var out = m.name + ". ";
+      var out = named(m.name) + ". ";
       out += m.latency != null ? m.latency + " milliseconds per image. " : "No exact latency in the paper. ";
       out += "Industrial mAD " + f1(m.mAD) + ". " + f1(m.vramGB) + " gigabytes of GPU memory" + (m.vramMB ? ", " + thousands(m.vramMB) + " megabytes" : "") + ".";
       return out;
@@ -411,7 +419,7 @@
       if (vram) vram.mark(name);
       if (!name) return summary();
       var m = E.filter(function (x) { return x.name === name; })[0];
-      var items = [{ b: m.name }, ": ", m.latency != null ? { nowrap: [{ b: m.latency + " ms" }, " per image"] } : "no exact latency in the paper", " · ",
+      var items = [{ b: named(m.name) }, ": ", m.latency != null ? { nowrap: [{ b: m.latency + " ms" }, " per image"] } : "no exact latency in the paper", " · ",
         { nowrap: ["industrial mAD ", { b: f1(m.mAD) }] }, " · ", { nowrap: [{ b: f1(m.vramGB) + " GB" }, " of GPU memory" + (m.vramMB ? " (" + thousands(m.vramMB) + " MB)" : "")] }];
       ui.say(items);
     }
@@ -432,8 +440,8 @@
       [0, 200, 400, 600].forEach(function (t) {
         svg.appendChild(s("text", { "class": "tick", x: X(t), y: y1 + 18, "text-anchor": "middle" }, String(t)));
       });
-      svg.appendChild(s("text", { "class": "axis", x: 2, y: 12 }, "Industrial mAD (%), axis from 40"));
-      svg.appendChild(s("text", { "class": "axis", x: x1, y: y1 + 37, "text-anchor": "end" }, "Latency (ms per image)"));
+      svg.appendChild(s("text", { "class": "axis", x: 2, y: 12 }, "Industrial mAD (%) ↑, axis from 40"));
+      svg.appendChild(s("text", { "class": "axis", x: x1, y: y1 + 37, "text-anchor": "end" }, "Latency (ms per image) ↓"));
       svg.appendChild(s("text", { "class": "hint", x: x0 + 8, y: y0 + 14 }, "↖ faster and more accurate"));
 
       points = [];
@@ -443,7 +451,7 @@
         var node = s("g", { "class": "point" + (ours ? " is-ours" : ""), tabindex: i === focusAt ? 0 : -1, role: "img", "aria-label": facts(m), "data-key": m.name });
         node.appendChild(s("circle", { "class": "halo", cx: cx, cy: cy, r: 15 }));
         node.appendChild(s("circle", { "class": "dot ring" + (ours ? " ours" : ""), cx: cx, cy: cy, r: ours ? 7 : 6 }));
-        node.appendChild(s("text", { "class": ours ? "val" : "label", x: cx + (leftSide ? -12 : 12), y: cy + 4.5, "text-anchor": leftSide ? "end" : "start" }, m.name));
+        node.appendChild(s("text", { "class": ours ? "val" : "label", x: cx + (leftSide ? -12 : 12), y: cy + 4.5, "text-anchor": leftSide ? "end" : "start" }, named(m.name)));
         node.appendChild(s("circle", { "class": "hit", cx: cx, cy: cy, r: 20 }));
         node.addEventListener("pointerenter", function () { show(m.name); });
         node.addEventListener("pointerdown", function () { show(m.name); });
@@ -478,9 +486,9 @@
     vram = rowChart(plotB, {
       label: "Maximum GPU memory of six methods in gigabytes.",
       rows: E.slice().sort(function (p, q) { return q.vramGB - p.vramGB || (p.name === OURS ? -1 : 1); }).map(function (m) {
-        return { key: m.name, label: m.name, ours: m.name === OURS, gb: m.vramGB, describe: facts(m) };
+        return { key: m.name, label: named(m.name), ours: m.name === OURS, gb: m.vramGB, describe: facts(m) };
       }),
-      x: { min: 0, max: 22, ticks: [0, 5, 10, 15, 20], zero: 0, title: "Maximum GPU memory (GB)" },
+      x: { min: 0, max: 22, ticks: [0, 5, 10, 15, 20], zero: 0, title: "GPU memory (GB), ↓ lower is better" },
       left: function (narrow) { return narrow ? 98 : 104; },
       right: function () { return 40; },
       render: function (g, r, cy, X) {
@@ -489,11 +497,15 @@
       },
       onActive: function (r) { show(r ? r.key : null); }
     });
-    ui.key([{ key: "ours", text: OURS }, { key: "", text: "The other methods" }]);
+    ui.key([{ key: "ours", text: named(OURS) }, { key: "", text: "The other methods" }]);
+    /* the smallest memory is read from the MB values, since two methods round to the same GB */
+    function least(key) { return Math.min.apply(null, E.filter(function (m) { return m[key] != null; }).map(function (m) { return m[key]; })); }
+    var fast = least("latency"), small = least("vramMB"), high = Math.max.apply(null, E.map(function (m) { return m.mAD; }));
     ui.table("Latency, industrial mAD and maximum GPU memory with the same backbone and input size",
-      ["Method", "Latency (ms per image)", "Industrial mAD (%)", "GPU memory (GB)", "GPU memory (MB)"],
+      ["Method", "Latency (ms per image) ↓", "Industrial mAD (%) ↑", "GPU memory (GB) ↓", "GPU memory (MB) ↓"],
       E.map(function (m) {
-        return { ours: m.name === OURS, cells: [m.name, m.latency != null ? String(m.latency) : "not stated", f1(m.mAD), f1(m.vramGB), m.vramMB ? thousands(m.vramMB) : "not stated"] };
+        var best = [m.latency === fast && 1, m.mAD === high && 2, m.vramMB === small && 3, m.vramMB === small && 4].filter(Boolean);
+        return { ours: m.name === OURS, best: best, cells: [named(m.name), m.latency != null ? String(m.latency) : "not stated", f1(m.mAD), f1(m.vramGB), m.vramMB ? thousands(m.vramMB) : "not stated"] };
       }));
     summary();
   }
@@ -517,7 +529,7 @@
     function summary() {
       var c = current(), d = r1(c.values[MAD] - full.values[MAD]);
       ui.say([{ b: title() + ": mAD " + f1(c.values[MAD]) + " on VisA" }, c === full ? ". Switch a component off to see what it contributes." :
-        ", " + f1(-d) + " points below the full method (" + f1(full.values[MAD]) + "). The amber line in each row marks the full method."]);
+        ", " + f1(-d) + " points below the full method (" + f1(full.values[MAD]) + "). The upright line in each row marks the full method."]);
     }
     function rows() {
       var c = current();
@@ -530,7 +542,7 @@
     }
     var cfg = {
       label: "Ablation on VisA. Six metrics for the selected combination of components, against the full method.",
-      x: { min: 0, max: 100, ticks: [0, 25, 50, 75, 100], zero: 0, title: "Percent, on VisA with the weights trained on MVTec AD", short: "Percent, on VisA" },
+      x: { min: 0, max: 100, ticks: [0, 25, 50, 75, 100], zero: 0, title: "Percent, on VisA with the weights trained on MVTec AD, ↑ higher is better", short: "Percent, on VisA, ↑ higher is better" },
       head: function (narrow) { return narrow ? "Value" : "Value, change from full"; },
       right: function (narrow) { return narrow ? 46 : 96; },
       left: function () { return 78; },
@@ -579,9 +591,10 @@
     inputs[2].setAttribute("aria-describedby", hint.id);
     box.appendChild(hint);
     ui.controls.appendChild(box);
-    ui.table("Ablation on VisA with the weights trained on MVTec AD, in percent", ["Setting"].concat(names, METRICS.map(function (m) { return m.name; })),
+    ui.table("Ablation on VisA with the weights trained on MVTec AD, in percent", ["Setting"].concat(names, METRICS.map(function (m) { return m.name + " ↑"; })),
       A.map(function (c) {
-        return { ours: c === full, cells: [title(c.parts)].concat(c.parts.map(function (p) { return p ? "yes" : "no"; }), c.values.map(f1)) };
+        var best = c.values.map(function (v, k) { return v === Math.max.apply(null, A.map(function (q) { return q.values[k]; })) ? k + 4 : 0; }).filter(Boolean);
+        return { ours: c === full, best: best, cells: [title(c.parts)].concat(c.parts.map(function (p) { return p ? "yes" : "no"; }), c.values.map(f1)) };
       }));
     update();
   }

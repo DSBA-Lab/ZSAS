@@ -1,0 +1,34 @@
+/* Controls and small-screen layout of the interactive overview. Loaded after site.css. */
+.flow { --flow-primary: #a85a00; }
+:root[data-theme="dark"] .flow { --flow-primary: #a85a00; }   /* the label of the button is white in both themes */
+.flow-plate { container-type: inline-size; }
+.flow-svg { width: calc(100% * var(--zoom, 1)); min-width: 0; max-width: none; }   /* at zoom 1 the complete diagram fits the page */
+.flow-scroll.is-zoomed { max-height: 80vh; overflow: auto; }
+.flow-scroll.is-zoomed:focus-visible { outline: 2px solid var(--focus); outline-offset: -3px; }
+
+.flow-controls { display: flex; flex: none; flex-wrap: wrap; gap: 0.5rem; }
+.flow-play, .flow-btn { height: 2.4rem; font: inherit; font-size: 0.88rem; font-weight: 600; line-height: 1.2; white-space: nowrap; cursor: pointer; }
+.flow-play { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; width: auto; min-width: 5.8rem; padding: 0 0.95rem;
+  border-radius: 0.5rem; background: var(--flow-primary); color: #ffffff; }
+.flow-play:hover { background: color-mix(in srgb, var(--flow-primary) 86%, #000000); }
+.flow-play svg { width: 0.85rem; height: 0.85rem; }
+.flow-zoom { display: inline-flex; }
+.flow-btn { min-width: 2.4rem; padding: 0 0.7rem; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); }
+.flow-btn + .flow-btn { margin-left: -1px; }
+.flow-btn:first-child { border-radius: 0.5rem 0 0 0.5rem; }
+.flow-btn:last-child { border-radius: 0 0.5rem 0.5rem 0; }
+.flow-btn:hover { background: var(--sunk); }
+.flow-btn:focus-visible { position: relative; }
+.flow-btn[aria-pressed="true"] { background: color-mix(in srgb, var(--flow-primary) 12%, var(--surface)); }
+.flow-btn[aria-disabled="true"] { background: var(--surface); color: var(--ink-3); opacity: 0.6; cursor: default; }
+
+@container (max-width: 60rem) {
+  .flow-bar { flex-direction: column; align-items: stretch; gap: 0.9rem; }
+  .flow-track { flex: none; }
+  .flow-steps .lab { display: block; }
+}
+@container (max-width: 34rem) {
+  .flow-rail { display: none; }
+  .flow-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem 0.2rem; }
+  .flow-steps .dot { width: 1.9rem; height: 1.9rem; font-size: 0.8rem; }
+}

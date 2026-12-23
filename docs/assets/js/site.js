@@ -10,7 +10,6 @@
     return n;
   };
   var clear = function (n) { while (n.firstChild) n.removeChild(n.firstChild); };
-  var f1 = function (v) { return v.toFixed(1); };
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var MAPS = "assets/img/maps/";
   var tile = function (sample, method) { return MAPS + sample + "-" + method + ".webp"; };
@@ -34,7 +33,7 @@
 
   $("copy").addEventListener("click", function () {
     var btn = this, text = $("bibtex").textContent;
-    var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy"; }, 1600); };
+    var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy BibTeX"; }, 1600); };
     var select = function () {                     // fallback: select the entry and copy it the old way
       var r = document.createRange(); r.selectNodeContents($("bibtex"));
       var s = getSelection(); s.removeAllRanges(); s.addRange(r);
@@ -68,141 +67,39 @@
     input.addEventListener("input", set); set();
     return { set: function (v) { input.value = v; set(); } };
   }
-  var heroReveal = reveal($("hero-reveal"));
+  reveal($("hero-reveal"));
   reveal($("map-reveal"));
-  if (!reduced) {                                  // one sweep on load shows that the divider moves
-    var t0 = null, from = 100, to = 50;
-    heroReveal.set(from);
-    var step = function (t) {
-      if (t0 === null) t0 = t;
-      var k = Math.min(1, (t - t0) / 1100), e = 1 - Math.pow(1 - k, 3);
-      heroReveal.set(from + (to - from) * e);
-      if (k < 1) requestAnimationFrame(step);
+  // hero example: the class sets the image, the map and the sentences; the side sets what is right of the divider
+  (function hero() {
+    var S = window.ZSAS_SAMPLE, key = "hazelnut", side = "ours";
+    var fill = function (id, list) {
+      var ul = $(id); clear(ul);
+      list.forEach(function (t) { ul.appendChild(el("li", "", t)); });
     };
-    setTimeout(function () { requestAnimationFrame(step); }, 350);
-  }
-  document.querySelectorAll('input[name="hero-side"]').forEach(function (i) {
-    i.addEventListener("change", function () {
-      $("hero-over").src = tile("hazelnut", i.value);
-      $("hero-over").alt = "The same hazelnut with the " + (i.value === "gt" ? "ground truth mask" : "anomaly map of ZSAS") + " on the right of the divider.";
-      $("hero-tag").textContent = i.value === "gt" ? "Ground truth" : "ZSAS";
+    function draw() {
+      var s = S[key], gt = side === "gt";
+      $("hero-base").src = tile(key, "image"); $("hero-base").alt = s.label + ", input image";
+      $("hero-over").src = tile(key, side);
+      $("hero-over").alt = s.label + ", " + (gt ? "ground truth mask" : "anomaly map of ZSAS") + " on the right of the divider";
+      $("hero-tag").textContent = gt ? "Ground truth" : "ZSAS (Ours)";
+      $("hero-name").textContent = s.word;
+      fill("hero-normal", s.normal); fill("hero-abnormal", s.abnormal.slice(0, 3));
+      $("hero-note").textContent = "Six of the 40 sentences GPT-5 wrote for the class " + s.word + " of " + s.dataset + ", from its name and one reference image.";
+    }
+    Object.keys(S).forEach(function (k) {
+      var label = el("label"), input = el("input");
+      input.type = "radio"; input.name = "hero-class"; input.value = k; input.checked = k === key;
+      label.appendChild(input); label.appendChild(document.createTextNode(S[k].label));
+      input.addEventListener("change", function () { key = k; draw(); });
+      $("hero-classes").appendChild(label);
     });
-  });
+    document.querySelectorAll('input[name="hero-side"]').forEach(function (i) {
+      i.addEventListener("change", function () { side = i.value; draw(); });
+    });
+    draw();
+  })();
 
   /* ---------------------------------------------------------------- tables */
-  // A table whose numeric columns sort on a click of their header.
-  // cols: [{ label, title, get(row), text(row), cls }]; a column without get is not sortable.
-  function sortable(table, cols, opts) {
-    var state = { col: opts.sort == null ? -1 : opts.sort, dir: -1 };
-    var rows = [];
-    var thead = table.createTHead(), tbody = table.createTBody();
-    var hr = thead.insertRow();
-    var ths = cols.map(function (c, k) {
-      var th = el("th", c.cls || "");
-      th.scope = "col";
-      if (c.get) {
-        var b = el("button", "sort", c.label);
-        b.type = "button";
-        if (c.title) b.title = c.title;
-        b.addEventListener("click", function () {
-          if (state.col === k) state.dir = -state.dir; else { state.col = k; state.dir = -1; }
-          draw();
-        });
-        th.appendChild(b);
-      } else th.textContent = c.label;
-      hr.appendChild(th);
-      return th;
-    });
-    function draw() {
-      var shown = rows.slice();
-      if (state.col >= 0) {
-        var get = cols[state.col].get;
-        shown.sort(function (a, b) { return state.dir * (get(a) - get(b)); });
-      }
-      ths.forEach(function (th, k) {
-        if (k === state.col) th.setAttribute("aria-sort", state.dir < 0 ? "descending" : "ascending");
-        else th.removeAttribute("aria-sort");
-      });
-      if (opts.head) opts.head(ths, state);
-      var best = cols.map(function (c) {
-        return opts.best && c.get && rows.length ? Math.max.apply(null, rows.map(c.get)) : null;
-      });
-      clear(tbody);
-      shown.forEach(function (r) {
-        var tr = tbody.insertRow();
-        if (opts.rowClass) tr.className = opts.rowClass(r) || "";
-        cols.forEach(function (c, k) {
-          var td = k === 0 ? el("th") : el("td", c.cls || "");
-          if (k === 0) td.scope = "row";
-          if (c.node) td.appendChild(c.node(r, state));
-          else td.textContent = c.text ? c.text(r) : f1(c.get(r));
-          if (best[k] != null && c.get(r) === best[k]) td.classList.add("best");
-          tr.appendChild(td);
-        });
-      });
-    }
-    return { set: function (next) { rows = next; draw(); }, state: state };
-  }
-
-  // method comparison: one table, three domains
-  (function comparison() {
-    var M = D.metrics, domain = "overall";
-    var cols = [{ label: "Method", text: function (r) { return r[0]; } }];
-    M.forEach(function (m, k) {
-      cols.push({ label: m, title: D.metricNames[m], get: function (r) { return r[k + 1]; } });
-    });
-    var metric = function (state) { return state.col >= 1 && state.col <= M.length ? state.col : M.length; };
-    cols.push({
-      label: "", cls: "barcell",
-      node: function (r, state) {
-        var k = metric(state), rows = D.comparison[domain].rows;
-        var max = Math.max.apply(null, rows.map(function (q) { return q[k]; }));
-        var bar = el("span", "ibar");
-        bar.style.width = (100 * r[k] / max).toFixed(1) + "%";
-        return bar;
-      }
-    });
-    var table = sortable($("cmp-table"), cols, {
-      sort: M.length, best: true,
-      rowClass: function (r) { return r[0] === D.ours ? "ours" : ""; },
-      head: function (ths, state) { ths[ths.length - 1].textContent = D.metricNames[M[metric(state) - 1]]; }
-    });
-    var show = function (d) {
-      domain = d;
-      table.set(D.comparison[d].rows);
-      $("cmp-note").textContent = D.comparison[d].note;
-    };
-    document.querySelectorAll('input[name="domain"]').forEach(function (i) {
-      i.addEventListener("change", function () { show(i.value); });
-      if (i.checked) domain = i.value;
-    });
-    show(domain);
-  })();
-
-  // ZSAS on each dataset
-  (function perDataset() {
-    var M = D.metrics;
-    var cols = [{ label: "Dataset", text: function (r) { return r[0]; } }];
-    M.forEach(function (m, k) {
-      cols.push({ label: m, title: D.metricNames[m], get: function (r) { return r[k + 2]; } });
-    });
-    cols.push({
-      label: "mAD, 30 runs", title: "Mean and standard deviation of mAD over 30 independent CSTP sets", cls: "sub",
-      get: function (r) { return r[8]; },
-      text: function (r) { return f1(r[8]) + " ± " + f1(r[9]); }
-    });
-    var table = sortable($("ds-table"), cols, {});
-    var show = function (d) {
-      table.set(D.datasets.filter(function (r) { return d === "all" || r[1] === d; }));
-    };
-    var start = "all";
-    document.querySelectorAll('input[name="dsdomain"]').forEach(function (i) {
-      i.addEventListener("change", function () { show(i.value); });
-      if (i.checked) start = i.value;
-    });
-    show(start);
-  })();
-
   // prompt cost: a plain table
   (function plain() {
     var cost = $("cost-table").createTBody();
@@ -322,7 +219,7 @@
       var label = el("label", m.key === "ours" ? "ours" : ""), input = el("input"), img = el("img");
       input.type = "radio"; input.name = "method"; input.value = m.key; input.checked = m === method;
       img.alt = ""; img.width = 480; img.height = 480; img.loading = "lazy";
-      label.appendChild(input); label.appendChild(img); label.appendChild(el("span", "", m.label));
+      label.appendChild(input); label.appendChild(img); label.appendChild(el("span", "", m.label + (m.key === "ours" ? " (Ours)" : "")));
       input.addEventListener("change", function () { method = m; draw(); });
       methods.appendChild(label);
       tiles.push({ m: m, img: img });
@@ -336,7 +233,7 @@
       $("map-base").alt = sample.label + ", input image";
       $("map-over").src = tile(sample.key, method.key);
       $("map-over").alt = sample.label + ", " + (method.key === "gt" ? "ground truth mask" : "anomaly map of " + method.label);
-      $("map-tag").textContent = method.label;
+      $("map-tag").textContent = method.label + (method.key === "ours" ? " (Ours)" : "");
       tiles.forEach(function (t) { t.img.src = tile(sample.key, t.m.key); });
       var meta = $("map-meta");
       clear(meta);
